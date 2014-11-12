@@ -1,6 +1,5 @@
-# The EbolaMapper wiki
 
-## Documentation for deployers that needs to be written
+# Documentation for deployers that needs to be written
 - [ ]  How end-users can instruct a Web browser to make the visualization work off-line
 - [ ] How to Style via CSS
   - in http://vis.stanford.edu/files/2011-D3-InfoVis.pdf:

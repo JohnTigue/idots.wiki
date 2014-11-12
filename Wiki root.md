@@ -10,19 +10,7 @@ There are many ebola visualization but very, very few that can be considered exc
 
 The above is the short term goal: help immediately with the ebola outbreak that started in 2014. After that is done, clearly, this project will be retargeted with the goal of leaving in ready the open source tools to help with the next epidemic i.e. this should not be a one-off ebola specific project. 
 
-# Documentation for deployers that needs to be written
-- [ ]  How end-users can instruct a Web browser to make the visualization work off-line
-- [ ] How to Style via CSS
-  - in http://vis.stanford.edu/files/2011-D3-InfoVis.pdf:
-    - "Toolkit-specific scenegraph abstractions diminish compatibility and expressiveness: elements cannot be styled using external stylesheets, and graphical effects such as dashed strokes and composite filters may be unusable even if supported natively."
-    - So sounds like CSS styling should be powerful
-- [ ] How to localize to a language
-- [ ] How to use your own data
-  - how to add a data URL to the dropdown in the UI
-  - how to specify as an URL param
-  - how to format a data feed
-     
-- [ ] How to export maps
-  - screen shots
-  - print to PDF (D3.js's SGV is good for this)
-  - print to paper (D3.js's SGV is good for this)
+# How you can help
+Does this sound interesting? Well, get some caffeine and check out the [[To Do List]]. 
+
+Need more motivation? Check out [the Ebolalobe project's Web site](http://ebolalobe.com) which could use some blogger love. Contact me, John Tigue, if you want to get set up with a Wordpress account there.

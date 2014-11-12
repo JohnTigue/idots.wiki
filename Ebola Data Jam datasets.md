@@ -52,6 +52,9 @@ http://services1.arcgis.com/ZGrptGlLV2IILABw/arcgis/rest/services/EbolaCountries
 ##### 3. Esri Disaster Response Program
 http://eboladata.org/dataset/esri-disaster-response-program
 
+Some good visualizations. E.g.
+http://www.esri.com/services/disaster-response/drought-famine-disease/ebola-outbreak-cases
+
 Not free enough with the license:
 "Do not copy or reuse without permission from Direct Relief: http://www.directrelief.org/about/faqs/"
 

@@ -1,9 +1,24 @@
 ## JFT
-**JFT** is John Tigue (that is, me talking to myself)
+(**JFT** is for John F. Tigue, that is, me talking to myself)
+
 - [ ] Start moving all this into issue tracking for this project.
 - [ ] Add in files for [offlining](http://mislav.uniqpath.com/diveintohtml5/offline.html)
+
+## Data wrangling
+See [[Datasets on the Web]] for much more detail.
+- [ ] define APIs
+- [ ] collect and curate data
+  - [ ] ensure open data license
+  - [ ] establish machinery for keeping data fresh
  
-## Documentation for deployers that needs to be written
+## Documentation for deployers
+These items are roughly sorted such that first is end-user stuff, then deployer needs, then developer.
+
+- [ ] Exporting
+How to export maps to
+  - screen shots (derp)
+  - print to PDF (D3.js's SGV is good for this)
+  - print to paper (D3.js's SGV is good for this)
 
 - [ ]  HTML5 offline application instructions
 How end-users can instruct a Web browser to make the visualization work off-line. There are lots of situations where **EbolaMapper** could be useful when/where there is not connection to the Internet. This tool has been designed to work in such situations, using nothing but HTML5 tech built into modern Web browsers.
@@ -27,8 +42,3 @@ How to localize to a language.
   - [ ] use your own data
     - how to format a data feed with the APIs
      
-- [ ] Exporting
-How to export maps to
-  - screen shots (derp)
-  - print to PDF (D3.js's SGV is good for this)
-  - print to paper (D3.js's SGV is good for this)

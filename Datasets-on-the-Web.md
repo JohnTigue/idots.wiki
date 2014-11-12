@@ -1,3 +1,13 @@
+# Motivation
+The goal of this **EbolaMapper** project is to have open source code (Apache 2.0 licensed) which can interactively visualize ebola outbreak data (and, later, other epidemics) in Web browsers. By definition, folks are free to do whatever they like with Apache 2.0 licensed code. For example, say, a national health ministry wishes to visualize their private info: they can deploy **EbolaMapper** privately and knock themselves out, it's no one else's business. 
+
+On the other hand, [Ebolalobe](http://ebolalobe.com) will host [open data](http://en.wikipedia.org/wiki/Open_data) (a.k.a. essentially public domain) feeds of ebola outbreak data via Web service APIs. That data will be available for anyone to do with as they wish. 
+
+Ebolalobe will also have demos of **EbolaMapper**. Those demos will read from the data sources on ebolalobe.com (and hopefully other sites as well, we'll see). It is hoped that [Ebolalobe](http://ebolalobe.com) will become a community site for folks interesting in making and using outbreak visualizations, with a showcase of visualizations using **EbolaMapper** code or simply the data via the APIs.
+
+So, with the above in mind,we need to find open datasets and format them via Web service APIs such that **EbolaMapper** can read them. 
+
+# Datasets
 This page is the main jumping off hub to discovered datasets and lists of datasets. This is also where to find links to this project's analysis of said datasets, on other pages of this wiki
 
 1. http://eboladata.org/dataset

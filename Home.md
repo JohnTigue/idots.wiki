@@ -13,4 +13,4 @@ The above is the short term goal: help immediately with the ebola outbreak that 
 # How you can help
 Does this sound interesting? Well, get some caffeine and check out the [[To Do List]]. 
 
-Need more motivation? Check out [the Ebolalobe project's Web site](http://ebolalobe.com) which could use some blogger love. Contact me, John Tigue, if you want to get set up with a Wordpress account there.
+Need more motivation? Check out [the Ebolalobe project's Web site](http://ebolalobe.com) which could use some blogger love. Contact me, John Tigue, if you want to get set up with a Wordpress account there. (By the way, if you see "**JFT**" in this project those are John F. Tigue's initials) 

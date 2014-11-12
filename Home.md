@@ -11,6 +11,6 @@ There are many ebola visualization but very, very few that can be considered exc
 The above is the short term goal: help immediately with the ebola outbreak that started in 2014. After that is done, clearly, this project will be retargeted with the goal of leaving in ready the open source tools to help with the next epidemic i.e. this should not be a one-off ebola specific project. 
 
 # How you can help
-Does this sound interesting? Well, get some caffeine and check out the [[To Do List]]. 
+Does this sound interesting? Well, get some caffeine and check out the [[To Do List]] for an overview where things are, and aren't. Of course, [the issue tracker](https://github.com/JohnTigue/EbolaMapper/issues) is where the nitty gritty details get hashed out.
 
 Need more motivation? Check out [the Ebolalobe project's Web site](http://ebolalobe.com) which could use some blogger love. Contact me, John Tigue, if you want to get set up with a Wordpress account there. (By the way, if you see "**JFT**" in this project those are John F. Tigue's initials) 

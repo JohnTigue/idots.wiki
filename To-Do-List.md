@@ -1,9 +1,3 @@
-## JFT
-(**JFT** is for John F. Tigue, that is, me talking to myself)
-
-- [ ] Start moving all this into issue tracking for this project.
-- [ ] Add in files for [offlining](http://mislav.uniqpath.com/diveintohtml5/offline.html)
-
 ## Data wrangling
 See [[Datasets on the Web]] for much more detail.
 - [ ] define APIs

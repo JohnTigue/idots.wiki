@@ -2,11 +2,6 @@ The Ebola Data Jam event took place on Saturday, October 18, 2014 in NYC. The ev
 
 Sounds like 81 folks were involved. Seems one of their artifacts was a curates list of some data sources. They collected 14 datasets. They are listed at http://eboladata.org/dataset 
 
-The goal of this EbolaMaper project is to have open source code (Apache 2.0 licensed) which can visualize ebola outbreak data. Folks are free to do whatever they like with Apache 2.0 licensed code. For example, say, a national health ministry wishes to visualize their private info: they can knock themselves out, it's no one else's business. 
-
-On the other hand, [Ebolalobe](http://ebolalobe.com) will host [open data](http://en.wikipedia.org/wiki/Open_data) (a.k.a. essentially public domain) feeds of ebola outbreak data. That data will be available for anyone to do with as they wish. 
-
-Ebolalobe will also have demos of EbolaMapper. Those demos will read from the data sources on ebolalobe.com (and hopefully other sites as well, we'll see). So, we need to find open datasets and format them such that EbolaMapper can read them. 
  
 # Datasets
 Here are the names give to the 14 datasets mentioned on http://eboladata.org/dataset 

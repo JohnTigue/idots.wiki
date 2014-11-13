@@ -12,7 +12,7 @@ This page is the main jumping off hub to discovered datasets and lists of datase
 
 1. The Humanitarian Data Exchange  
    https://data.hdx.rwlabs.org/dataset/rowca-ebola-cases  
-   This is the first quality data JFT found. "Quality" means good enough to feed to a visualizer.
+   This is the first quality data JFT found. "Quality" means good enough to feed to a visualizer. Just as important "License Public Domain / No Restrictions"
 
 2. Ebola Data Jam  
    http://eboladata.org/dataset  

@@ -16,8 +16,8 @@ How to export maps to
   - print to PDF (D3.js's SGV is good for this)
   - print to paper (D3.js's SGV is good for this)
 
-- [ ] Screencasting  
-See [[Screencasting]]
+- [ ] Videographics  
+See [[Videographics]] a.k.a. screeencasting a talk while fiddling with EbolaMapper. 
 
 
 - [ ]  HTML5 offline application instructions  

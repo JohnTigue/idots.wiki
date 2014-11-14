@@ -21,3 +21,7 @@ This page is the main jumping off hub to discovered datasets and lists of datase
 3. data.gov  
 https://catalog.data.gov/dataset?q=ebola  
 No analysis of this search result yet but a quick glance leads one to think there is significant overlap with what the eboladata.org effort has curated.
+
+4. "That" spreadsheet  
+[A spreadsheet of ebola outbreak data](https://docs.google.com/spreadsheets/d/1t-CA4FCupjXDC6rM5_aKCd_LnpO0MwPd1PCrNxwiYoM)  
+During the Reconstructors roundtable hangout Claudia Williams of the White House mentioned a Google Docs spreadsheet with ebola outbreak data and the URLs the data came from. I think this is it

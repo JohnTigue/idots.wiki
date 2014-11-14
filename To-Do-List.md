@@ -27,9 +27,5 @@ How to localize to a language.
   - [ ] French and English should come out of the box, as proof this work. [JFT: I think these are the 2 biggest written languages in West Africa.]
 
 - [ ] The data APIs
-  - [ ] How to read from any URL which has the right APIs
-    - how to add a data URL to the dropdown in the UI
-    - how to specify as an URL param
-  - [ ] use your own data
-    - how to format a data feed with the APIs
+See [[EbolaMapper APIs]]
      

@@ -15,7 +15,7 @@ How to export maps to
   - print to paper (D3.js's SGV is good for this)
 
 - [ ]  HTML5 offline application instructions  
-See [[Offlining]]
+See [[Offline Mode]]
 
 - [ ] White label instructions  
 See [[White Label]]

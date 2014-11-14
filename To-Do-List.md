@@ -23,9 +23,9 @@ See [[Offline Mode]]
 See [[White Label]]
 
 - [ ] Localization
-How to localize to a language.
-  - [ ] French and English should come out of the box, as proof this work. [JFT: I think these are the 2 biggest written languages in West Africa.]
+How to localize to a language.  
+French and English should come out of the box, as proof this work. [JFT: I think these are the 2 biggest written languages in West Africa.]
 
-- [ ] The data APIs
+- [ ] The data APIs  
 See [[EbolaMapper APIs]]
      

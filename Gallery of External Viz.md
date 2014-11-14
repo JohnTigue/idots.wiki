@@ -10,46 +10,79 @@ This collection is maintained in order to:
 
 ## Interactive
 <table>
-  <tr height='305' valign='top'>
-    <td width='305'>Website<br/>
-      <a src=''><img src='' width='300' /></a>
+  <tr height='193' valign='top'>
+    <td width='193'>WHO<br/>
+      <a href='https://who-ocr.github.io/ebola-data/'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/whos-ebola-data-241x300.png' width='188' /></a>
     </td>
-    <td width='305'>Website<br/>
-      <a src=''><img src='' width='300' /></a>
+    <td width='193'>PBS Frontline<br/>
+      <a href='http://www.pbs.org/wgbh/pages/frontline/health-science-technology/ebola-outbreak/map-how-the-ebola-outbreak-spread-through-africa/'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/frontline-1-300x241.png' width='188' /></a>
     </td>
-    <td width='305'>Website<br/>
-      <a src=''><img src='' width='300' /></a>
-    </td>
-  </tr>
-  <tr height='305' valign='top'>
-    <td width='305'>Website<br/>
-      <a src=''><img src='' width='300' /></a>
-    </td>
-    <td width='305'>Website<br/>
-      <a src=''><img src='' width='300' /></a>
-    </td>
-    <td width='305'>Website<br/>
-      <a src=''><img src='' width='300' /></a>
+    <td width='193'>Healthmap<br/>
+      <a href='http://healthmap.org/ebola/#timeline'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/healthmap-org-289x300.png' width='188' /></a>
     </td>
   </tr>
-  
+  <tr height='193' valign='top'>
+    <td width='193'>Website<br/>
+      <a href=''><img src='' width='188' /></a>
+    </td>
+    <td width='193'>Website<br/>
+      <a href=''><img src='' width='188' /></a>
+    </td>
+    <td width='193'>Website<br/>
+      <a href=''><img src='' width='188' /></a>
+    </td>
+  </tr>
+  <tr height='193' valign='top'>
+    <td width='193'>Website<br/>
+      <a href=''><img src='' width='188' /></a>
+    </td>
+    <td width='193'>Website<br/>
+      <a href=''><img src='' width='188' /></a>
+    </td>
+    <td width='193'>Website<br/>
+      <a href=''><img src='' width='188' /></a>
+    </td>
+  </tr>
 </table>
 
 ## Not so Interactive
+
+
 <table>
-  <tr height='305' valign='top'>
-    <td width='305'>Website<br/>
-      <a src=''><img src='' width='300' /></a>
+  <tr height='193' valign='top'>
+    <td width='193'>The Economist<br/>
+      <a href='http://www.economist.com/blogs/graphicdetail/2014/11/ebola-graphics'><img src='http://cdn.static-economist.com/sites/default/files/imagecache/original-size/images/2014/11/blogs/graphic-detail/20141108_wom475_0.png' width='188' /></a>
     </td>
-    <td width='305'>Website<br/>
-      <a src=''><img src='' width='300' /></a>
+    <td width='193'>Website<br/>
+      <a href=''><img src='' width='188' /></a>
     </td>
-    <td width='305'>Website<br/>
-      <a src=''><img src='' width='300' /></a>
+    <td width='193'>Website<br/>
+      <a href=''><img src='' width='188' /></a>
+    </td>
+  </tr>
+  <tr height='193' valign='top'>
+    <td width='193'>Website<br/>
+      <a href=''><img src='' width='188' /></a>
+    </td>
+    <td width='193'>Website<br/>
+      <a href=''><img src='' width='188' /></a>
+    </td>
+    <td width='193'>Website<br/>
+      <a href=''><img src='' width='188' /></a>
+    </td>
+  </tr>
+  <tr height='193' valign='top'>
+    <td width='193'>Website<br/>
+      <a href=''><img src='' width='188' /></a>
+    </td>
+    <td width='193'>Website<br/>
+      <a href=''><img src='' width='188' /></a>
+    </td>
+    <td width='193'>Website<br/>
+      <a href=''><img src='' width='188' /></a>
     </td>
   </tr>
 </table>
-
 
 Clearly, this page's format is an homage to (read: copy cat rip of) the  
 [D3.js Gallery](https://github.com/mbostock/d3/wiki/Gallery).

@@ -1,6 +1,7 @@
 How to read from any URL which has the right APIs
 =================================================
-**TBD**
+**TBD [issue #3](https://github.com/JohnTigue/EbolaMapper/issues/3)**
+
 - how to add a data URL to the dropdown in the UI
 - how to specify as an URL param
 - how to use your own data

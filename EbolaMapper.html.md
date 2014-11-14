@@ -1,0 +1,1 @@
+EbolaMapper.html is simply a single page app which hosts the EbolaMapper widget.

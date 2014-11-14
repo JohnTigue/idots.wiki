@@ -6,7 +6,7 @@ For discussing the ebola outbreak, [[EbolaMapper.html]] is perfect for this purp
 
 How to produce videographic screencasts
 ---------------------------------------
-**TBD** [issue #5]()
+**TBD [issue #5](https://github.com/JohnTigue/EbolaMapper/issues/5)**  
 The section needs to have a brief write-up, mostly consisting of links to good tutorials on the Web. There should also be a demo or two i.e. links to videographics produced and uploaded to both YouTube and Vimeo.
 
 

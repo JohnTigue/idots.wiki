@@ -6,6 +6,12 @@ Why? Because folks have already done the work of compiling outbreak data into CS
 
 [D3 assumes](https://github.com/mbostock/d3/wiki/CSV) that CSV data will comply with [IEFT RFC 4180](http://tools.ietf.org/html/rfc4180) Common Format and MIME Type for Comma-Separated Values (CSV) Files
 
+- [ ] [D3 docs say](https://github.com/mbostock/d3/wiki/CSV)  
+The mime type of the request will be "text/csv"  
+Well, OK but what about if EbolaMapper.html is passed around by USB stick and loaded via file:// URLs? How do we get around that?
+
+- [ ] Should probably have one of those optional accessors for typing the data as the datafeed is parsed.
+
 JSON
 ----
 Why?

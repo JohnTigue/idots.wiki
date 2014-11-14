@@ -1,3 +1,13 @@
+How to read from any URL which has the right APIs
+=================================================
+**TBD**
+- how to add a data URL to the dropdown in the UI
+- how to specify as an URL param
+- how to use your own data
+  - how to format a data feed with the APIs
+
+Formats
+=======
 This is the data format for outbreak info that **EbolaMapper** can read.
 
 CSV

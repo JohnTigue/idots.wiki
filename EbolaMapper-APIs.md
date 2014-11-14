@@ -8,7 +8,7 @@ Why? Because folks have already done the work of compiling outbreak data into CS
 
 - [ ] [D3 docs say](https://github.com/mbostock/d3/wiki/CSV)  
 The mime type of the request will be "text/csv"  
-Well, OK but what about if EbolaMapper.html is passed around by USB stick and loaded via file:// URLs? How do we get around that?
+Well, OK but what about if EbolaMapper.html is passed around by USB stick and loaded via file:// URLs? How do we get around that? Perhaps https://github.com/mbostock/d3/wiki/Requests#d3_text
 
 - [ ] Should probably have one of those optional accessors for typing the data as the datafeed is parsed.
 

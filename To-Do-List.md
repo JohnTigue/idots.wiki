@@ -17,11 +17,8 @@ How to export maps to
 - [ ]  HTML5 offline application instructions  
 See [[Offlining]]
 
-- [ ] White label instructions
-How to Style via CSS
-  - in http://vis.stanford.edu/files/2011-D3-InfoVis.pdf:
-    - "Toolkit-specific scenegraph abstractions diminish compatibility and expressiveness: elements cannot be styled using external stylesheets, and graphical effects such as dashed strokes and composite filters may be unusable even if supported natively."
-    - So sounds like CSS styling should be powerful
+- [ ] White label instructions  
+See [[White Label]]
 
 - [ ] Localization
 How to localize to a language.

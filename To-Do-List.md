@@ -1,3 +1,5 @@
+This is a high level summary of what needs to be done. For nitty-gritty details see [the issues tracker](https://github.com/JohnTigue/EbolaMapper/issues)
+
 ## Data wrangling
 See [[Datasets on the Web]] for much more detail.
 - [ ] define APIs

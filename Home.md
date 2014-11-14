@@ -1,4 +1,4 @@
-This is the wiki for **EbolaMapper**, a Web page widget for visualizing the ebola outbreak. 
+This is the wiki for **EbolaMapper**, a Web page widget and related tools for visualizing the ebola outbreak. 
 
 # Goal
 

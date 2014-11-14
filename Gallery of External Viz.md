@@ -7,23 +7,26 @@ This collection is maintained in order to:
 3. Be a loose to do list of micro-features to implement (ergo, some linked-to pages are not explicitly related to the ebola outbreak but nonetheless have nice interactive viz ideas worth considering).
 4. Provide eye candy to this project.
 
+Visualizations on the Web can be classified as interactive or static. The split is not quite binary; is a zoomable map really “interactive”?
 
+I want to produce both interactive and static viz, with hopefully the former being used to generate the latter. SVG is good for exporting static raster images to file or paper. D3.js uses SVG, so interactive D3.js-based visualizations should be able to export excellent static maps and charts (we will see). Some users of this information will be on limited machines so bandwidth-light static info should be readily available.
 ## Interactive
+The best examples are listed first.
 <table>
   <tr height='193' valign='top'>
+    <td width='193'>NYTimes<br/>
+      <a href='http://www.nytimes.com/interactive/2014/07/31/world/africa/ebola-virus-outbreak-qa.html'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/nyt.png' width='188' /></a>
+    </td>
     <td width='193'>WHO<br/>
       <a href='https://who-ocr.github.io/ebola-data/'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/whos-ebola-data-241x300.png' width='188' /></a>
-    </td>
-    <td width='193'>PBS Frontline<br/>
-      <a href='http://www.pbs.org/wgbh/pages/frontline/health-science-technology/ebola-outbreak/map-how-the-ebola-outbreak-spread-through-africa/'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/frontline-1-300x241.png' width='188' /></a>
     </td>
     <td width='193'>Healthmap<br/>
       <a href='http://healthmap.org/ebola/#timeline'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/healthmap-org-289x300.png' width='188' /></a>
     </td>
   </tr>
   <tr height='193' valign='top'>
-    <td width='193'>Website<br/>
-      <a href=''><img src='' width='188' /></a>
+    <td width='193'>PBS Frontline<br/>
+      <a href='http://www.pbs.org/wgbh/pages/frontline/health-science-technology/ebola-outbreak/map-how-the-ebola-outbreak-spread-through-africa/'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/frontline-1-300x241.png' width='188' /></a>
     </td>
     <td width='193'>Website<br/>
       <a href=''><img src='' width='188' /></a>
@@ -47,14 +50,13 @@ This collection is maintained in order to:
 
 ## Not so Interactive
 
-
 <table>
   <tr height='193' valign='top'>
     <td width='193'>The Economist<br/>
       <a href='http://www.economist.com/blogs/graphicdetail/2014/11/ebola-graphics'><img src='http://cdn.static-economist.com/sites/default/files/imagecache/original-size/images/2014/11/blogs/graphic-detail/20141108_wom475_0.png' width='188' /></a>
     </td>
-    <td width='193'>Website<br/>
-      <a href=''><img src='' width='188' /></a>
+    <td width='193'>The Economist<br/>
+      <a href='http://www.economist.com/news/international/21632520-rich-countries-are-deluged-data-developing-ones-are-suffering-drought'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/osm-of-monrovia.png' width='188' /></a>
     </td>
     <td width='193'>Website<br/>
       <a href=''><img src='' width='188' /></a>
@@ -83,6 +85,3 @@ This collection is maintained in order to:
     </td>
   </tr>
 </table>
-
-Clearly, this page's format is an homage to (read: copy cat rip of) the  
-[D3.js Gallery](https://github.com/mbostock/d3/wiki/Gallery).

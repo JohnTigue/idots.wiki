@@ -28,7 +28,7 @@ How to localize to a language. See [[Localization]] page.
 - [ ] The data APIs  
 See [[EbolaMapper APIs]]
      
-
+##
 ## Catalog data sources
 This is much less fun but more important in the end. This has proven to be a major time sink. It has also made very clear how important it is to not have this happen in the future. There needs to be APIs.
 See [[Random Datasets on the Web]] for much more detail.

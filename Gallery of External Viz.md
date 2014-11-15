@@ -1,15 +1,5 @@
 This page is a collection of Ebola outbreak visualizations found on the Web. All viz listed on this page are **NOT** based on **EbolaMapper**. For visualizations based on **EbolaMapper** see [[Gallery of EbolaMapper Viz]].
 
-This collection is maintained in order to:
-
-1. Have a centralized place on the web which provides a quick survey of what other folks have pulled of.
-2. Set the bar for what EbolaMapper has to do better than.
-3. Be a loose to do list of micro-features to implement (ergo, some linked-to pages are not explicitly related to the ebola outbreak but nonetheless have nice interactive viz ideas worth considering).
-4. Provide eye candy to this project.
-
-Visualizations on the Web can be classified as interactive or static. The split is not quite binary; is a zoomable map really “interactive”?
-
-I want to produce both interactive and static viz, with hopefully the former being used to generate the latter. SVG is good for exporting static raster images to file or paper. D3.js uses SVG, so interactive D3.js-based visualizations should be able to export excellent static maps and charts (we will see). Some users of this information will be on limited machines so bandwidth-light static info should be readily available.
 ## Interactive
 The best examples are listed first.
 <table>
@@ -85,3 +75,16 @@ The best examples are listed first.
     </td>
   </tr>
 </table>
+
+Goal
+----
+This collection is maintained in order to:
+
+1. Have a centralized place on the web which provides a quick survey of what other folks have pulled of.
+2. Set the bar for what EbolaMapper has to do better than.
+3. Be a loose to do list of micro-features to implement (ergo, some linked-to pages are not explicitly related to the ebola outbreak but nonetheless have nice interactive viz ideas worth considering).
+4. Provide eye candy to this project.
+
+Visualizations on the Web can be classified as interactive or static. The split is not quite binary; is a zoomable map really “interactive”?
+
+I want to produce both interactive and static viz, with hopefully the former being used to generate the latter. SVG is good for exporting static raster images to file or paper. D3.js uses SVG, so interactive D3.js-based visualizations should be able to export excellent static maps and charts (we will see). Some users of this information will be on limited machines so bandwidth-light static info should be readily available.

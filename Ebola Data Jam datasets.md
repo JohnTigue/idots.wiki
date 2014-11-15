@@ -4,8 +4,11 @@ Sounds like 81 folks were involved. Seems one of their artifacts was a curates l
 
  
 # Datasets
-Here are the names give to the 14 datasets mentioned on http://eboladata.org/dataset 
+Here are the names given to the datasets listed on http://eboladata.org/dataset 
 
+1. ReliefWeb
+2. Ebola Treatment Centres, Isolation Wards, Hospitals and Transit Centres
+3. Caitlin Rivers' GitHub
 1. Liberia Ministry of Health & Social Welfare
 2. NetHope Open Humanitarian Data Repository
 3. Esri Disaster Response Program
@@ -26,15 +29,24 @@ Here are the names give to the 14 datasets mentioned on http://eboladata.org/dat
 
 The EbolaMapper widget will need datasources (i.e. the app and the data are separate things, with the data source being specified via an HTTP URL). We'll need to come up with an API aka data structure to that data but first let's see which of the above 14 are candidates for feeding to EbolaMapper.
 
-The following are quick notes on each of the 14 data sources
+The following are quick notes on each of the data sources
 
-##### 1. Liberia Ministry of Health & Social Welfare
+##### ReliefWeb
+**TBD**  
+
+##### Ebola Treatment Centres, Isolation Wards, Hospitals and Transit Centres
+**TBD**  
+
+##### Caitlin Rivers' GitHub
+**This looks promising**
+
+##### Liberia Ministry of Health & Social Welfare
 **Ignore for now**  
 http://eboladata.org/dataset/liberia-ministry-health-social-welfare
 
 These are PDFs. Some are data rich and contain maps, graphs, and table. But there must be more direct ways to get at the raw data than ripping up PDFs.
 
-##### 2. NetHope Open Humanitarian Data Repository
+##### NetHope Open Humanitarian Data Repository
 **Possibly useful**.  
 http://eboladata.org/dataset/nethope-open-humanitarian-data-repository
 
@@ -46,7 +58,7 @@ http://services1.arcgis.com/ZGrptGlLV2IILABw/arcgis/rest/services/EbolaCountries
 
 http://services1.arcgis.com/ZGrptGlLV2IILABw/arcgis/rest/services/EbolaCountriesUpdatedAugust15/FeatureServer/0?f=pjson
 
-##### 3. Esri Disaster Response Program
+##### Esri Disaster Response Program
 **Ignore**  
 http://eboladata.org/dataset/esri-disaster-response-program
 
@@ -61,30 +73,29 @@ OpenStreetMaps
 E.g.
 http://www.esri.com/services/disaster-response/drought-famine-disease/ebola-outbreak-cases
 
-
-##### 4. Ebola in Liberia
+##### Ebola in Liberia
 **TBD**  
-##### 5. Sierra Leone official regional statistics
+##### Sierra Leone official regional statistics
 **TBD**  
-##### 6. Liberia official regional statistics
+##### Liberia official regional statistics
 **TBD**  
-##### 7. Liberia official economic data
+##### Liberia official economic data
 **TBD**  
-##### 8. Liberia official trade data
+##### Liberia official trade data
 **TBD**  
-##### 9. Worldwide Flights
+##### Worldwide Flights
 **TBD**  
-##### 10. Non-Governmental Organizations Responding to Ebola
+##### Non-Governmental Organizations Responding to Ebola
 **TBD**  
-##### 11. Sub-national time series data on Ebola cases and deaths in Guinea, Liberia, Sierra Leone, Nigeria and Senegal since March 2014  
+##### Sub-national time series data on Ebola cases and deaths in Guinea, Liberia, Sierra Leone, Nigeria and Senegal since March 2014  
 **USE THIS ONE**  
 http://eboladata.org/dataset/sub-national-time-series-data-ebola-cases-and-deaths-guinea-liberia-sierra-leone-nigeria-and  
 JFT(2014-11-14): Wow, this is the name of the HDX dataset I finally settled on using. Sadly there was no link to be found on eboladata.org. Well, a week later: https://data.hdx.rwlabs.org/dataset/rowca-ebola-cases
 
-##### 12. Democratic Republic of Congo Indicators
+##### Democratic Republic of Congo Indicators
 **TBD**  
-##### 13. CrisisNet Ebola data
+##### CrisisNet Ebola data
 **TBD**  
-##### 14. World Health Organisation - Ebola data
+##### World Health Organisation - Ebola data
 **TBD**  
 

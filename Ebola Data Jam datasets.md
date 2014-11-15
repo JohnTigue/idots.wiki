@@ -43,7 +43,8 @@ _TBD_
 
 ##### Caitlin Rivers' GitHub
 **_This looks promising_**
-http://eboladata.org/dataset/caitlin-rivers-github
+http://eboladata.org/dataset/caitlin-rivers-github  
+The github links are CSVs. The DataMart stuff has APIs but required login, passed.
 
 ##### Liberia Ministry of Health & Social Welfare
 _Ignore for now_  

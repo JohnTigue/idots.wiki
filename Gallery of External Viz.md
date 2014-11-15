@@ -62,7 +62,7 @@ The best examples are listed first.
     <td width='193'><br/>
       <a href=''><img src='' width='188' /></a>
     </td>
-    <td width='193'>Website<br/>
+    <td width='193'><br/>
       <a href=''><img src='' width='188' /></a>
     </td>
   </tr>

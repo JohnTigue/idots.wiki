@@ -17,6 +17,8 @@ Potential user of **EbolaMapper** include:
 - NGOs who need highly engaging tools with which to promote their causes
 - Local individuals: (this is the one near and dear to my heart) those special individuals on the ground in the heat of things who get things started all by their lonesome. In this context, that would be someone realizing there is trouble afoot and they want to get the word out.
 
+Note: these tools were initially developed for the West Africa Ebola Outbreak of 2014. As such they are specifically designed to work in situations where connectivity to the Internet is limited, which is actually one of the features that sharply differentiates this project from other excellent visualizations tools which all require a connection to dynamic Web servers.
+
 # Goal
 **EbolaMapper** is the proof-of-concept, front-end, Web browser-based, white label widget for [single page apps](http://en.wikipedia.org/wiki/Single-page_application) that can read and visualize outbreak data found on the Web. Turns out a major task of [the Ebolalobe project](http://ebolalobe.com) is to define the outbreak data APIs, curate the outbreak data, and the provide/host the data as a Web service. **EbolaMapper** is initially a tool for validating the data from the Web service.
 

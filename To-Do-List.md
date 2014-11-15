@@ -7,18 +7,14 @@ If you find any cool visualizations, we are maintaining a gallery. Please link t
 
 If you have any comments about this the issue is [#4](https://github.com/JohnTigue/EbolaMapper/issues/4).
 
-## Documentation for users, including deployers
+## Documentation needed
 These items are roughly sorted such that first is end-user stuff, then deployer needs, then developer.
 
 - [ ] Exporting
-How to export maps to
-  - screen shots (derp)
-  - print to PDF (D3.js's SGV is good for this)
-  - print to paper (D3.js's SGV is good for this)
+How to export infographics out of **EbolaMapper**. See [[Export]]
 
 - [ ] Videographics  
 See [[Videographics]] a.k.a. screeencasting a talk while fiddling with EbolaMapper. 
-
 
 - [ ]  HTML5 offline application instructions  
 See [[Offline Mode]]
@@ -27,18 +23,14 @@ See [[Offline Mode]]
 See [[White Label]]
 
 - [ ] Localization
-How to localize to a language.  
-French and English should come out of the box, as proof this work. [JFT: I think these are the 2 biggest written languages in West Africa.]
+How to localize to a language. See [[Localization]] page.  
 
 - [ ] The data APIs  
 See [[EbolaMapper APIs]]
      
 
-## Data wrangling
+## Catalog data sources
+This is much less fun but more important in the end. This has proven to be a major time sink. It has also made very clear how important it is to not have this happen in the future. There needs to be APIs.
 See [[Random Datasets on the Web]] for much more detail.
-- [ ] define APIs
-- [ ] collect and curate data
-  - [ ] ensure open data license
-  - [ ] establish machinery for keeping data fresh
  
 

@@ -7,24 +7,26 @@ The best examples are listed first.
     <td width='193'>NYTimes<br/>
       <a href='http://www.nytimes.com/interactive/2014/07/31/world/africa/ebola-virus-outbreak-qa.html'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/nyt.png' width='188' /></a>
     </td>
+    <td width='193'>Google Public Data<br/>
+      <a href='http://www.google.com/publicdata/explore?ds=eq10po6kah9si_&ctype=m&strail=false&bcs=d&nselm=s&met_s=cases_cum&scale_s=lin&ind_s=false&ifdim=district&tunit=D&pit=1412892000000&hl=en&dl=en&ind=false&xMax=-5.891764156250019&xMin=-18.94352196875002&yMax=4.0345925292218&yMin=11.99141057995339&mapType=t&icfg=eq10po6kah9si_%253A2%253Adistrict%26%264:-71:-40:%7Ceq10po6kah9si_%253A2%253Adistrict%26%2611:24:-45:&iconSize=0.47'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/google-pd-viewer.png' width='188' /></a>
+    </td>
     <td width='193'>WHO<br/>
       <a href='https://who-ocr.github.io/ebola-data/'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/whos-ebola-data-241x300.png' width='188' /></a>
     </td>
+  </tr>
+  <tr height='193' valign='top'>
     <td width='193'>Healthmap<br/>
       <a href='http://healthmap.org/ebola/#timeline'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/healthmap-org-289x300.png' width='188' /></a>
     </td>
-  </tr>
-  <tr height='193' valign='top'>
     <td width='193'>PBS Frontline<br/>
       <a href='http://www.pbs.org/wgbh/pages/frontline/health-science-technology/ebola-outbreak/map-how-the-ebola-outbreak-spread-through-africa/'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/frontline-1-300x241.png' width='188' /></a>
     </td>
-    <td width='193'>Website<br/>
-      <a href=''><img src='' width='188' /></a>
-    </td>
-    <td width='193'>Website<br/>
+    <td width='193'><br/>
       <a href=''><img src='' width='188' /></a>
     </td>
   </tr>
+
+<!--
   <tr height='193' valign='top'>
     <td width='193'>Website<br/>
       <a href=''><img src='' width='188' /></a>
@@ -36,6 +38,7 @@ The best examples are listed first.
       <a href=''><img src='' width='188' /></a>
     </td>
   </tr>
+-->
 </table>
 
 ## Not so interactive

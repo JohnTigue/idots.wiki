@@ -47,22 +47,22 @@ This page is a collection of Ebola outbreak visualizations found on the Web. All
     <td width='193'>The Economist<br/>
       <a href='http://www.economist.com/blogs/graphicdetail/2014/11/ebola-graphics'><img src='http://cdn.static-economist.com/sites/default/files/imagecache/original-size/images/2014/11/blogs/graphic-detail/20141108_wom475_0.png' width='188' /></a>
     </td>
-    <td width='193'>MSF<br/>
-      <a href='http://www.msf.org/article/ebola-online-briefing-now-available-public'><img src='http://www.msf.org/sites/msf.org/files/2014-11-12_14_19_18-ebola_-_chapter_1_history_and_status.png' width='188' /></a>
+    <td width='193'>National Geographic<br/>
+      <a href='http://news.nationalgeographic.com/news/2014/09/140925-mapping-the-spread-of-ebola/'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/nat-geo.png' width='188' /></a>
     </td>
-    <td width='193'>The Economist<br/>
-      <a href='http://www.economist.com/news/international/21632520-rich-countries-are-deluged-data-developing-ones-are-suffering-drought'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/osm-of-monrovia.png' width='188' /></a>
+    <td width='193'>CDC<br/>
+      <a href='http://www.cdc.gov/vhf/ebola/outbreaks/2014-west-africa/distribution-map.html'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/cdc.png' width='188' /></a>
     </td>
   </tr>
   <tr height='193' valign='top'>
     <td width='193'>Views of the World<br/>
       <a href='http://www.viewsoftheworld.net/?p=4160'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/views-of-the-world-dot-net.png' width='188' /></a>
     </td>
-    <td width='193'>CDC<br/>
-      <a href='http://www.cdc.gov/vhf/ebola/outbreaks/2014-west-africa/distribution-map.html'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/cdc.png' width='188' /></a>
+    <td width='193'>The Economist<br/>
+      <a href='http://www.economist.com/news/international/21632520-rich-countries-are-deluged-data-developing-ones-are-suffering-drought'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/osm-of-monrovia.png' width='188' /></a>
     </td>
-    <td width='193'><br/>
-      <a href=''><img src='' width='188' /></a>
+    <td width='193'>MSF<br/>
+      <a href='http://www.msf.org/article/ebola-online-briefing-now-available-public'><img src='http://www.msf.org/sites/msf.org/files/2014-11-12_14_19_18-ebola_-_chapter_1_history_and_status.png' width='188' /></a>
     </td>
   </tr>
 <!--

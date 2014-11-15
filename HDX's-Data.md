@@ -11,3 +11,5 @@ https://data.hdx.rwlabs.org/dataset/rowca-ebola-cases
 
 The data is available as an Excell spreadsheet, Data Ebola (Public).xlsx. So, I still need to figure out how to get that information easily and automatically available via HTTP but I am hoping this has something to do with solving that problem:
 https://github.com/luiscape/hdx-datastorer-ebola-cases
+
+See Issues #6 through #9 for more details.

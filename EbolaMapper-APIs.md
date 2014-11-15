@@ -1,5 +1,4 @@
-How to read from any URL which has the right APIs
-=================================================
+# Configuring EbolaMapper's data feeds
 **TBD [issue #3](https://github.com/JohnTigue/EbolaMapper/issues/3)**
 
 - how to add a data URL to the dropdown in the UI
@@ -7,27 +6,28 @@ How to read from any URL which has the right APIs
 - how to use your own data
   - how to format a data feed with the APIs
 
-Formats
-=======
+# Formats
 This is the data format for outbreak info that **EbolaMapper** can read.
 
-CSV
----
-Why? Because folks have already done the work of compiling outbreak data into CSV files.
+## CSV
+Why? The most important reason is to make it easy for users to deploy. 
 
-[D3 assumes](https://github.com/mbostock/d3/wiki/CSV) that CSV data will comply with [IEFT RFC 4180](http://tools.ietf.org/html/rfc4180) Common Format and MIME Type for Comma-Separated Values (CSV) Files
+Some of the humanitarian folks have already done the work of compiling outbreak data into CSV files. 
+CSV is very easy to produce with many end-user tools. So, this is the easiest way for many folks to feed data to **EbolaMapper**. 
 
-- [ ] [D3 docs say](https://github.com/mbostock/d3/wiki/CSV)  
-The mime type of the request will be "text/csv"  
-Well, OK but what about if EbolaMapper.html is passed around by USB stick and loaded via file:// URLs? How do we get around that? Perhaps https://github.com/mbostock/d3/wiki/Requests#d3_text
+The info needed to make outbreak viz is rather simple and CSV suffices. D3.js have CSV consuming capability built-in. 
 
-- [ ] Should probably have one of those optional accessors for typing the data as the datafeed is parsed.
+[D3 assumes](https://github.com/mbostock/d3/wiki/CSV) that CSV data will comply with [IEFT RFC 4180](http://tools.ietf.org/html/rfc4180) Common Format and MIME Type for Comma-Separated Values (CSV) Files.
 
-JSON
-----
+- [ ] Relevant issue which should be tested via a naive tester trying to deploy **EbolaMapper** [Issue #6](https://github.com/JohnTigue/EbolaMapper/issues/6)
+
+### How to structure the CSV file
+**TBD [Issue #7](https://github.com/JohnTigue/EbolaMapper/issues/7)**
+
+## JSON
 Why?
-Not sure yet but this just seems natural. There should be a JSON API/data-struct for outbreak data. This feels like it should be one of the major deliverables...
+Not sure yet but this just seems natural. 
+**TBD [Issue #8](https://github.com/JohnTigue/EbolaMapper/issues/8)**
 
-XML
----
+## XML
 Why? One would expect this format to come out of the WHO data stores but none was found.

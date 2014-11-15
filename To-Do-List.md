@@ -1,6 +1,6 @@
 This is a high level summary of what needs to be done. For nitty-gritty details see [the issues tracker](https://github.com/JohnTigue/EbolaMapper/issues).
 
-If you want to jump in and help then these topics are sorted roughly with the lower intensity and possibly more entertaining tasks first.
+If you want to jump in and help then these topics are sorted roughly with the lower intensity and possibly more entertaining tasks listed first.
 
 ## Catalog of ebola visualizations on the Web
 If you find any cool visualizations, we are maintaining a gallery. Please link to them at [[Gallery of External Viz]].

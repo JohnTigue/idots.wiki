@@ -38,7 +38,7 @@ The best examples are listed first.
   </tr>
 </table>
 
-## Not so Interactive
+## Not so interactive
 
 <table>
   <tr height='193' valign='top'>
@@ -48,8 +48,8 @@ The best examples are listed first.
     <td width='193'>The Economist<br/>
       <a href='http://www.economist.com/news/international/21632520-rich-countries-are-deluged-data-developing-ones-are-suffering-drought'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/osm-of-monrovia.png' width='188' /></a>
     </td>
-    <td width='193'>Website<br/>
-      <a href=''><img src='' width='188' /></a>
+    <td width='193'>MSF<br/>
+      <a href='http://www.msf.org/article/ebola-online-briefing-now-available-public'><img src='http://www.msf.org/sites/msf.org/files/2014-11-12_14_19_18-ebola_-_chapter_1_history_and_status.png' width='188' /></a>
     </td>
   </tr>
   <tr height='193' valign='top'>

@@ -13,7 +13,10 @@ This page is the main jumping off hub to discovered datasets and lists of datase
 1. The Humanitarian Data Exchange  
 https://data.hdx.rwlabs.org/dataset/rowca-ebola-cases  
 License: public domain
-This is the first quality data JFT found. "Quality" means good enough to feed to a visualizer.
+This is the first quality data JFT found. "Quality" means good enough to feed to a visualizer. This is a Excell file (XSLX). On 2014-11-14, JFT downloaded this and used it for development purposes.
+
+> Methodology: Compilation of figures released by various sources including the WHO, national health ministries and other sources.
+> Caveats / Comments: Dataset compiled manually. Links to the original sources are in each record of the dataset.
 
 2. Ebola Data Jam  
 http://eboladata.org/dataset  

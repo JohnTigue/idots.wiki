@@ -1,6 +1,6 @@
 This is the wiki for **EbolaMapper**, a Web page widget and related tools for visualizing the ebola outbreak. 
 
-# Ways EbolaMapper can be used
+# Uses
 - Deploy to your Web site   
 **EbolaMapper** is easily styled and customized.
 - [[Create videographic screencasts|Videographics]]  
@@ -10,8 +10,14 @@ Load it up, full screen it, focus the UI on what you want to discuss, and record
 - Fork it  
 this project is in the public domain
 
-# Goal
+# Users
+Potential user of **EbolaMapper** include:
+- News organizations large and small
+- Governments large and small
+- NGOs who need highly engaging tools with which to promote their causes
+- Local individuals: (this is the one near and dear to my heart) those special individuals on the ground in the heat of things who get things started all by their lonesome. In this context, that would be someone realizing there is trouble afoot and they want to get the word out.
 
+# Goal
 **EbolaMapper** is the proof-of-concept, front-end, Web browser-based, white label widget for [single page apps](http://en.wikipedia.org/wiki/Single-page_application) that can read and visualize outbreak data found on the Web. Turns out a major task of [the Ebolalobe project](http://ebolalobe.com) is to define the outbreak data APIs, curate the outbreak data, and the provide/host the data as a Web service. **EbolaMapper** is initially a tool for validating the data from the Web service.
 
 **EbolaMapper** is not just supposed to be some lame, minimal proof-of-concept. It is intended to be the very best of its breed. That is to say the global Web game on epidemic visualization needs to be seriously stepped up and **EbolaMapper** is intended to be the pace car. 

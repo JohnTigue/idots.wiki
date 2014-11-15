@@ -1,7 +1,6 @@
 This page is a collection of Ebola outbreak visualizations found on the Web. All viz listed on this page are **NOT** based on **EbolaMapper**. For visualizations based on **EbolaMapper** see [[Gallery of EbolaMapper Viz]].
 
 ## Interactive
-The best examples are listed first.
 <table>
   <tr height='193' valign='top'>
     <td width='193'>NYTimes<br/>
@@ -21,8 +20,8 @@ The best examples are listed first.
     <td width='193'>PBS Frontline<br/>
       <a href='http://www.pbs.org/wgbh/pages/frontline/health-science-technology/ebola-outbreak/map-how-the-ebola-outbreak-spread-through-africa/'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/frontline-1-300x241.png' width='188' /></a>
     </td>
-    <td width='193'><br/>
-      <a href=''><img src='' width='188' /></a>
+    <td width='193'>HDX<br/>
+      <a href='https://data.hdx.rwlabs.org/ebola'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/hdx-dashboard.png' width='188' /></a>
     </td>
   </tr>
 

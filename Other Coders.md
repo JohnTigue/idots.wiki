@@ -10,8 +10,11 @@ Seems like he has been working on ebola mapping starting in 2014-08, and many of
 For example, [in 2014-08 he started working](https://github.com/luiscape/Ebola-Narrative/network) on [an ebola narrative](http://simonbjohnson.github.io/Ebola-Narrative/). It's D3.js-based and runs via file:// URLs so it should be easily offlined, which is one of the things I am interested in.
 
 # Simon Johnson
-github: [SimonbJohnson](https://github.com/SimonbJohnson)  
-home page: https://simonbjohnson.github.io/  
-organization: British Red Cross
+Github: [SimonbJohnson](https://github.com/SimonbJohnson)  
+Home page: https://simonbjohnson.github.io/  
+Twitter: https://twitter.com/Simon_B_Johnson  
+Organization: British Red Cross
 
 He has worked on [multiple visualizations and dashboards of the 2014 Ebola Outbreak](https://simonbjohnson.github.io/). He seems to have worked with Luis Capelo on [The Ebola Narrative](http://simonbjohnson.github.io/Ebola-Narrative/) and is currently maintaining it.
+
+Judging by [his twitter feed](https://twitter.com/Simon_B_Johnson) he's be paying attention to the data problem since mid 2014-08. He [tweeted his first ebola visualization](https://twitter.com/Simon_B_Johnson/status/506422860018380800) on 2014-09-01. 

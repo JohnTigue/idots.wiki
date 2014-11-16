@@ -9,7 +9,7 @@ Seems like he has been working on ebola mapping starting in 2014-08, and many of
 
 For example, [in 2014-08 he started working](https://github.com/luiscape/Ebola-Narrative/network) on [an ebola narrative](http://simonbjohnson.github.io/Ebola-Narrative/). It's D3.js-based and runs via file:// URLs so it should be easily offlined, which is one of the things I am interested in.
 
-# Simon B. Johnson
+# Simon Johnson
 github: [SimonbJohnson](https://github.com/SimonbJohnson)  
 home page: https://simonbjohnson.github.io/  
 organization: British Red Cross

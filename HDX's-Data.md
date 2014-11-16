@@ -13,3 +13,6 @@ The data is available as an Excell spreadsheet, Data Ebola (Public).xlsx. So, I 
 https://github.com/luiscape/hdx-datastorer-ebola-cases
 
 See Issues #6 through #9 for more details.
+
+Seems that HDX may simply be a well fronted instance of CKAN:
+https://github.com/luiscape/hdx-datastorer-ebola-cases/blob/master/code/update-resource.py

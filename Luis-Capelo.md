@@ -1,3 +1,0 @@
-Luis Capelo, a.k.a. [luiscape](https://github.com/luiscape?tab=repositories), seems like he has been working on ebola mapping starting in 2014-08, and many of [his repositories](https://github.com/luiscape?tab=repositories) should be checked out further as he seems to have been cranking out various screen scrapers to gather ebola data from around the web.
-
-For example, [in 2014-08 he started working](https://github.com/luiscape/Ebola-Narrative/network) on [an ebola narrative](http://simonbjohnson.github.io/Ebola-Narrative/). It's D3.js-based and runs via file:// URLs so it should be easily offlined, which is one of the things I am interested in.

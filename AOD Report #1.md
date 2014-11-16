@@ -1,6 +1,6 @@
 This Report was prepared by John Tigue ahead of the Africa Open Data meetup conference call of 2014-12-05.
 
-This github wiki and software repository provide analysis of Web visualizations of the Ebola 2014 outbreak and, in response, software which is hoped will accelerate the diffusion across the Web of high-quality visualizations of the 2014 Ebola Outbreak and, arguably more valuably, prepare for future outbreaks. 
+This github wiki and software repository provide analysis of Web visualizations of the Ebola 2014 outbreak and, in response, software which is hoped will accelerate the diffusion across the Web of high-quality visualizations of the 2014 Ebola Outbreak and, arguably more valuably, prepare for quickly visualizing future outbreaks. 
 
 # Summary
 

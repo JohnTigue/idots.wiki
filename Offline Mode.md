@@ -1,7 +1,9 @@
 HTML5 offline Web application instructions
 ======================================
-- [ ] **TBD**
+- [ ] **TBD** [Issue #1](https://github.com/JohnTigue/EbolaMapper/issues/1)
 - [ ] There needs to be a cache.manifest file referenced from the HTML (with the content type text/cache-manifest).
+- [ ] If you're working on this, also consider:  
+https://github.com/JohnTigue/EbolaMapper/issues/12
 
 How end-users can instruct a Web browser to make the visualization work off-line. There are lots of situations where EbolaMapper could be useful when/where there is not connection to the Internet. This tool has been designed to work in such situations, using nothing but HTML5 tech built into modern Web browsers.
 

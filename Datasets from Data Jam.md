@@ -1,6 +1,6 @@
 The Ebola Data Jam event took place on Saturday, October 18, 2014 in NYC. The event's associated Web site is http://eboladata.org/.
 
-Sounds like 81 folks were involved. Seems one of their artifacts was a curates list of some data sources. They collected 14 datasets [UPDATE(2014-11-15): seems there are 17 now)]. They are listed at http://eboladata.org/dataset 
+Sounds like 81 folks were involved. Seems one of their artifacts was a curates list of some data sources. They collected 14 datasets [UPDATE on 2014-11-15: seems there are 17 now]. They are listed at http://eboladata.org/dataset 
 
  
 # Datasets

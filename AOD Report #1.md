@@ -4,12 +4,15 @@ This github wiki and software repository provide analysis of Web visualizations 
 
 # Summary
 
-Surprisingly, the core issue turns out to be data availability. Once good data can be easily accessed then open source code can tell the outbreak story with engaging interactive visualizations. This project aims to address this two part problem, mostly in preparation for future infectious disease outbreaks yet validating this work via the current Ebola 2014 Outbreak data, by:
+Surprisingly, the core issue turns out to be data availability. Once good data can be easily accessed then open source code can illustrate an outbreak story with engaging interactive visualizations. This project aims to address this two part problem, mostly in preparation for future infectious disease outbreaks yet validating such work via the current Ebola 2014 Outbreak data, by:
   
-1. Defining epidemiological outbreak data feed Web service APIs (in both JSON and CSV)   
-2. Developing open source Web visualization tools that engagingly present that data. 
+1. Defining simple epidemiological outbreak data feed Web service APIs (in both JSON and CSV)   
+2. Developing open source Web visualization tools that engagingly present data available through the APIs
 
-In researching this situation, the main conclusion is that readily available, liberally licensed open source tools for producing visually engaging outbreak dashboards would have helped mobilize the response earlier.
+It is a goal of this project to very quickly support the deployment of Ebola 2014 Outbreak visualizations on various Websites (news, governmental, NGO, and blogs). Due to the non-pervasive network availability in West African (and in the future, other developing areas in a similar situation) these Web page tools have been designed to work without live Internet access. After validation is realized by helping the world to visualize the Ebola 2014 Outbreak, the tools will be thoroughly documented so they are at the ready for the next outbreak, global or local.
+
+# Motivation
+In researching this situation, the main conclusion is that readily available, liberally licensed open source tools for producing visually engaging outbreak dashboards can help mobilize a response earlier.
 
 Producing and documenting how to use such tools in preparation for whatever infectious disease outbreak next occurs (globally or locally) will be the main deliverable of this project. Those tools will be housed in this repository.
 
@@ -19,9 +22,9 @@ The context does not need to be a global outbreak. It could be a much more local
 
 So, if this sounds interesting to you please jump in and help with this open source project. All skills, tecnical or not, can be brought to bear.
 
-# Sites motivating this argument
+# Websites that illustrate the potential
 1. [This project's blog](http://ebolalobe.com)  
-This ongoing story's record is arguably the best place on the Web for pictures of and links to Ebola 2014 visualizations. Reading through those posts is a great way to see how I got to this place.
+This ongoing story's record is arguably the best place on the Web for pictures of and links to Ebola 2014 visualizations. Reading through those posts is a great way to see what motivated this project.
 
 1. [ebolainliberia.org](http://ebolainliberia.org/)  
 This is the sort of thing that should just come out of the box for future epidemics. Note that [15 professionals](http://ebolainliberia.org/about.html) were involved in producing that site. The goal of my project is for such a team to consist of one amateur in the future.

@@ -5,4 +5,4 @@ https://github.com/luiscape/hdxscraper-cdc-ebola-historic/blob/master/code/scrap
 
 So, hopefully we can just use their work for a while. But in the end there should be some core, highly typed data repository where data has passed through acquisition and cleaning, certified by some data lint checker (which can be used solo for devs testing data they generate).
 
-This will need to be addressed... [Issue #11](https://github.com/JohnTigue/EbolaMapper/issues/10)
+This will need to be addressed... [Issue #11](https://github.com/JohnTigue/EbolaMapper/issues/11)

@@ -3,13 +3,31 @@ This Report was prepared ahead of the Africa Open Data meetup conference call of
 # This repository
 This repository is the result of John Tigue's research and subsequent software production in response to the perceived poor state of visualizations of the 2014 Ebola Outbreak available on the Web.
 
-## Executive summary
+# Executive summary
 In researching this situation, the main conclusion is that readily available, liberally licensed open source tools for producing visually engaging outbreak dashboards would have helped mobilize the response earlier. Producing and documenting how to use such tools in preparation for whatever infectious disease outbreak occurs next will be the main deliverable of this project. Those tools will be housed in this repository.
 
-## Quick tour of this repository
+# Quick tour of this repository
+afa kladfk laf ;fadlkf 
+fafafadfasf  kladf lkadfslkj adfs;lk afdslkjdfa
 
-# The surface problem: poor visualization problems
-# The deep problem: bad data channels
-# The solutions: open source and open data
-## Open source visualizations
+# The problem
+afa kladfk laf ;fadlkf 
+fafafadfasf  kladf lkadfslkj adfs;lk afdslkjdfa
+
+## Lack of visualization tools
+afa kladfk laf ;fadlkf 
+fafafadfasf  kladf lkadfslkj adfs;lk afdslkjdfa
+
+## Poor data
+afa kladfk laf ;fadlkf 
+fafafadfasf  kladf lkadfslkj adfs;lk afdslkjdfa
+
+# A solution
+afa kladfk laf ;fadlkf 
+fafafadfasf  kladf lkadfslkj adfs;lk afdslkjdfa
+## Open source visualization tools
+afa kladfk laf ;fadlkf 
+fafafadfasf  kladf lkadfslkj adfs;lk afdslkjdfa
 ## Open data APIs
+afa kladfk laf ;fadlkf 
+fafafadfasf  kladf lkadfslkj adfs;lk afdslkjdfa

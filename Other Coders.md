@@ -1,9 +1,10 @@
 There are other software developers working in this space. This page lists notable individuals whose work is worth checking out.
 
 # Luis Capelo
-github: [luiscape](https://github.com/luiscape)  
-homepage: http://www.luiscapelo.info/  
-organization: [United Nations Office for the Coordination of Humanitarian Affairs (OCHA)](http://www.unocha.org/)
+Github: [luiscape](https://github.com/luiscape)  
+Homepage: http://www.luiscapelo.info/  
+Organization: [UN Office for the Coordination of Humanitarian Affairs (OCHA)](http://www.unocha.org/)
+Twitter: https://twitter.com/luiscape  
 
 Seems like he has been working on ebola mapping starting in 2014-08, and many of [his repositories](https://github.com/luiscape?tab=repositories) should be checked out as he seems to have been cranking out various screen scrapers to gather ebola data from around the Web.
 

@@ -9,7 +9,7 @@ In researching this situation, the main conclusion is that readily available, li
 1. [ebolainliberia.org](http://ebolainliberia.org/)  
 This is the sort of thing that should just come out of the box for future epidemics. Note that [15 professionals](http://ebolainliberia.org/about.html) were involved in producing this site. The goal of my project is for such a team to consist of one amateur in the future.
 
-2. [Simon B. Johnson's ebola visualization work](https://simonbjohnson.github.io/)  
+2. [Simon Johnson's ebola visualization work](https://simonbjohnson.github.io/)  
 As evidence that such a goal (epidemic dashboard produced by one amateur) is achievable consider the work of Simon, who is very much not an amateur but his work essentially represents the output of single person. Note that these type of tools can work without a network connection (I tested that on [The Ebola Narative](http://simonbjohnson.github.io/Ebola-Narrative/)).
 
 One person who knows how to code in D3.js (such as Simon) can work wonders, IF they have high quality data to work with. Further, is such dashboard widgets were already available with liberal licensing (read: public domain), then a "script kiddie" could put up a dashboard in a few hours.

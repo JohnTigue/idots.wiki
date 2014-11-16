@@ -1,12 +1,26 @@
-# Configuring EbolaMapper's data feeds
-**TBD [issue #3](https://github.com/JohnTigue/EbolaMapper/issues/3)**
+# Abstract
+This is the abstract model for the data. This abstract model can be represented in files in different formats. See the next section if you just want to see examples in a specific format and go from there.
+ 
+## Meta
+- disease name
+- icons?
 
-- how to add a data URL to the dropdown in the UI
-- how to specify as an URL param
-- how to use your own data
-  - how to format a data feed with the APIs
+## Epi info
+- Source
+- Time period ISO8601
+### Case info
+- deaths, confirmed
+- deaths, suspected
+- case, confirmed
+- case, suspected
 
-# Formats
+- [ ] do we want to get into totals? or is that simply info over a longer period?
+
+## Location info
+- Standard area names/codes for country and region
+- Lat, Long, Alt info
+
+# Formats (serializations)
 This is the data format for outbreak info that **EbolaMapper** can read.
 
 ## CSV
@@ -31,3 +45,16 @@ Not sure yet but this just seems natural.
 
 ## XML
 Why? One would expect this format to come out of the WHO data stores but none was found.
+D3.js can read XML:
+- http://bl.ocks.org/mbostock/1080941
+- https://gist.github.com/lgrammel/2772585
+
+# Configuring EbolaMapper's data feeds
+**TBD [issue #3](https://github.com/JohnTigue/EbolaMapper/issues/3)**
+**This should be split out to a separate page as this is more config/deploy related i.e. still a client thing. This page should only be about data stuff. Maybe with notes about configuring HTTP servers such as Content-Type issues.
+
+- how to add a data URL to the dropdown in the UI
+- how to specify as an URL param
+- how to use your own data
+  - how to format a data feed with the APIs
+

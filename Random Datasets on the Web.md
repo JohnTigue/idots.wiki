@@ -10,6 +10,7 @@ So, with the above in mind,we need to find open datasets and format them via Web
 # Datasets
 This page is the main jumping off hub to discovered datasets and lists of datasets. This is also where to find links to this project's analysis of said datasets, on other pages of this wiki
 
+## Global
 1. The Humanitarian Data Exchange  
 https://data.hdx.rwlabs.org/dataset/rowca-ebola-cases  
 License: public domain
@@ -33,3 +34,11 @@ No analysis of this search result yet but a quick glance leads one to think ther
 During the Reconstructors roundtable hangout Claudia Williams of the White House mentioned a Google Docs spreadsheet with ebola outbreak data and the URLs the data came from. I think this is the one.
 
 **TBD** The above info should be put into a table, but probably after the Ebola Data Jam and data.gov lists are merged and licensing is worked out.
+
+## By Country
+### Liberia
+1. [ebolainliberia.org](http://ebolainliberia.org/dashboard.html)  
+Datafeed URL: http://ebolainliberia.org/data/export_main_weekly.json  
+**This is very good work** This is an excellent template for how this should be done. 
+
+Note that the data source is [JSON](http://en.wikipedia.org/wiki/JSON), that is real JavaScript data which is a better API format than [CSV](http://en.wikipedia.org/wiki/Comma-separated_values), which in this context is usually the result of someone manually exporting data from a spreadsheet. Nonetheless, easy-to-use tools will need to [be able to read CSV files as data feeds (Issue #7)](https://github.com/JohnTigue/EbolaMapper/issues/7).

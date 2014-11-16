@@ -9,7 +9,7 @@ In [luiscape's repositories](https://github.com/luiscape?tab=repositories) are o
 - [ ] Was he using: https://scraperwiki.com/help/whats-new/  
 As seen in: https://github.com/luiscape/hdxscraper-brc-health-facilities/blob/master/http/index.html
 
-See [[wiki:luiscape|Luis Capelo]] for more on him.
+See [[Other Coders]] for more on him.
 
 # Future
 So, hopefully we can just use their work for a while. But in the end there should be some core, highly typed data repository where data has passed through acquisition and cleaning, certified by some data lint checker (which can be used solo for devs testing data they generate).

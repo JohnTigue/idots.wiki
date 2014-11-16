@@ -42,3 +42,6 @@ Datafeed URL: http://ebolainliberia.org/data/export_main_weekly.json
 **This is very good work** This is an excellent template for how this should be done. 
 
 Note that the data source is [JSON](http://en.wikipedia.org/wiki/JSON), that is real JavaScript data which is a better API format than [CSV](http://en.wikipedia.org/wiki/Comma-separated_values), which in this context is usually the result of someone manually exporting data from a spreadsheet. Nonetheless, easy-to-use tools will need to [be able to read CSV files as data feeds (Issue #7)](https://github.com/JohnTigue/EbolaMapper/issues/7).
+
+One of the maps on that site seems to use this dataset:
+https://unc-crisis-team.cartodb.com/viz/374d1302-3140-11e4-9ca7-0edbca4b5057/public_map

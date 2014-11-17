@@ -4,7 +4,7 @@ This page is a collection of ebola outbreak visualizations found on the Web. All
 This gallery is broken down to three sections according to interactivity.
 
 1. High interactivity D3 based visualizations  
-Viz based on D3.js are by nature highly interactive. EbolaMapper widgets are based on D3. Collecting D3 implementations together gives a quick feel for how D3 base viz compare to other interactive visualizations.
+Viz based on D3.js are by nature highly interactive. EbolaMapper widgets are based on D3. Collecting D3 implementations together gives a quick feel for how D3 base viz compare to other interactive visualizations. (Note: D3.js is based on open Web standards technology; proprietary Flash is not involved.)
 
 2. Medium interactivity visualizations  
 Items in this section are towards the highly interactive end of the spectrum but they are **not** based on D3.

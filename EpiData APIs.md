@@ -1,6 +1,15 @@
-There may well be a need for a new API for epidemic outbreak tracking. [ReliefWeb's APIs](http://reliefweb.int/help/api/field-definitions) do not have fields for these issues.
+There may well be a need for a new API for epidemic outbreak tracking. If there are APIs already and the wheel is being reinvented no big problem: the model is so simple that migrating to any pre-existing API will be trivial and we need something to work against. More research will need to be done. Moving forward on our own API for now.
 
-# Abstract
+# Previous work
+## UN OCHA ReliefWeb APIs
+These are JSON via HTTP URLs.
+- http://reliefweb.int/help/api
+- http://reliefweb.int/help/api/advanced
+- [the API field](http://reliefweb.int/help/api/field-definitions) do not have fields for epidemic tracking details like "cases supsected in period XYZ."
+
+Basically it looks the ReliefWeb APIs are not really an overlap. Maybe the country codes...
+
+# Abstract data model
 This is the abstract model for the data. This abstract model can be represented in files in different formats. See the next section if you just want to see examples in a specific format and go from there.
  
 ## Meta

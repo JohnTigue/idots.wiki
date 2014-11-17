@@ -36,7 +36,7 @@ Intrieged? Here are some sites which provide evidence that this is easily realiz
 
 1. [This project's blog](http://ebolalobe.com)  
 This project's ongoing story record is arguably the best place on the Web for pictures of and links to Ebola 2014 visualizations. Reading through those posts is a great way to see what motivated this project.  
-(**Aside:** Unintentionally, this informal survey of ebola outbreak visualizations is also good way to get an overview of where the various news outlets stand in terms of their internal visualization talent in 2014. The NYTimes hiring [Mike Bostock, a creator of D3.js](https://github.com/mbostock/d3/wiki/Gallery) was a very good move. A distant second place goes to The Economist, or maybe National Geographic).
+(**Aside:** Unintentionally, this [[informal survey of ebola outbreak visualizations|Gallery of External Viz]] is also good way to get an overview of where the various news outlets stand in terms of their internal visualization talent in 2014. The NYTimes hiring [Mike Bostock, a creator of D3.js](https://github.com/mbostock/d3/wiki/Gallery) was a very good move. A distant second place goes to The Economist, or maybe National Geographic. See this wiki's [[Gallery of External Viz]] page for a collection of sample ebola visualizations.)
 
 1. [ebolainliberia.org](http://ebolainliberia.org/)  
 As the site states:  

@@ -6,8 +6,8 @@ This github wiki and software repository provide analysis of Web visualizations 
 
 Surprisingly, the core issue turns out to be data availability. Once good data can be easily accessed then open source code can illustrate an outbreak story with engaging interactive visualizations. This project aims to address this two part problem, mostly in preparation for future infectious disease outbreaks yet validating such work via the current Ebola 2014 Outbreak data, by:
   
-1. Defining simple epidemiological outbreak data feed Web service APIs (in both JSON and CSV)   
-2. Developing open source Web visualization tools that engagingly present data read via these APIs
+1. Defining simple epidemiological [[Outbreak APIs]] for Web services    
+2. Developing open source Web visualizations that engagingly present data read via the Outbreak APIs
 
 The convoluted story of [how usable open data on the ebola outbreak was built up](http://docs.hdx.rwlabs.org/a-new-ebola-crisis-page-built-with-open-data/) should never have happened and must be prevented from reoccurring during future outbreaks. Bravo to the folks who worked on the problem but the situation is completely unacceptable in this day and age.
 
@@ -21,7 +21,7 @@ In researching this situation, the main conclusion is that readily available, li
 ## Epidemic data
 The first case reports of the West Africa ebola outbreak were in February 2014 in Guinea, although [things may have started in December](http://blogs.unicef.org/2014/10/27/ebola-finding-patient-zero/). The WHO released their [outbreak data](https://blog.datamarket.com/2014/10/15/ebola-data-on-datamarket/) in mid October 2014. 
 
-What if someone in Guinea could have started engagingly publishing their own data back in February 2014? What if MSF had been able to cheaply and easily deploy compelling visualizations on their Website? Data APIs and free/libre outbreak visualization tools pre-built would have helped.
+What if someone in Guinea could have started engagingly publishing their own data back in February 2014? What if MSF had been able to cheaply and easily deploy compelling visualizations on their Website? Outbreak data APIs and free/libre outbreak visualization tools pre-built would have helped.
 
 ## Map data
 As the recent financial support contributed by MSF and the Red Cross to [HOT's](http://hot.openstreetmap.org/) recent [MissingMaps.org](http://www.economist.com/news/international/21632520-rich-countries-are-deluged-data-developing-ones-are-suffering-drought) project demonstrates, the need for quality maps needs to be solved proactively for future outbreak and other disaster responses. Clearly, HOT is a successful open source community yet in the software start-up context such projects are actually funded by commercial interests. Now with the added fuel, MissingMaps.org's work will proceed much more quickly. But now ask: what tools will locals use that track an outbreak, using the OSM maps? 

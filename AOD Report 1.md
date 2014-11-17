@@ -19,7 +19,9 @@ Producing and documenting how to use such tools in preparation for whatever infe
 In researching this situation, the main conclusion is that readily available, liberally licensed open source tools for producing visually engaging outbreak dashboards can help mobilize a response earlier.
 
 ## Epidemic data
-The first cases of the West Africa ebola outbreak were reported in February 2014, in Guinea. [The WHO released their outbreak data in mid October 2014](https://blog.datamarket.com/2014/10/15/ebola-data-on-datamarket/). What if someone in Guinea could have started engagingly publishing their own data back in February 2014? What if MSF had been able to cheaply and easily deploy compelling visualizations on their Website? Data APIs and free/libre outbreak visualization tools pre-built would have helped.
+The first case reports of the West Africa ebola outbreak were in February 2014 in Guinea, although [things may have started in December](http://blogs.unicef.org/2014/10/27/ebola-finding-patient-zero/). The WHO released their [outbreak data](https://blog.datamarket.com/2014/10/15/ebola-data-on-datamarket/) in mid October 2014. 
+
+What if someone in Guinea could have started engagingly publishing their own data back in February 2014? What if MSF had been able to cheaply and easily deploy compelling visualizations on their Website? Data APIs and free/libre outbreak visualization tools pre-built would have helped.
 
 ## Map data
 As the recent financial support contributed by MSF and the Red Cross to [HOT's](http://hot.openstreetmap.org/) recent [MissingMaps.org](http://www.economist.com/news/international/21632520-rich-countries-are-deluged-data-developing-ones-are-suffering-drought) project demonstrates, the need for quality maps needs to be solved proactively for future outbreak and other disaster responses. Clearly, HOT is a successful open source community yet in the software start-up context such projects are actually funded by commercial interests. Now with the added fuel, MissingMaps.org's work will proceed much more quickly. But now ask: what tools will locals use that track an outbreak, using the OSM maps? 

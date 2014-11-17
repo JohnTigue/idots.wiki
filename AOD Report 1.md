@@ -52,7 +52,9 @@ This is the sort of thing that should just come out of the box for future epidem
 ## Simon Johnson's work
 [simonbjohnson.github.io](https://simonbjohnson.github.io/) 
 
-Simon Johnson's ebola visualization work is very good. Consider it as evidence that the project's goal (a single amateur being able to easily and freely produced an outbreak dashboard) is achievable. Simon, who is very much not an amateur, nonetheless is essentially cranking out his visualizations solo. 
+Simon Johnson's ebola visualization work is very good. Note that his gallery is more about getting the code working. Then he let's others run with it and pretty it up for public consumption, as happened in the case of [his Ebola Narrative](http://simonbjohnson.github.io/Ebola-Narrative/) which [Le Temps deployed successfully](http://www.letemps.ch/tout_le_temps/le_temps/infographie/2014/ebola/).
+
+Consider it as evidence that the project's goal (a single amateur being able to easily and freely produced an outbreak dashboard) is achievable. Simon, who is very much not an amateur, nonetheless is essentially cranking out his visualizations solo. 
 
 Note that these type of tools can work without a network connection (for example, [The Ebola Narrative](http://simonbjohnson.github.io/Ebola-Narrative/) has been tested and proven to work when loaded via file:// URLs of a local hard drive).
 

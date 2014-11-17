@@ -9,7 +9,9 @@ Surprisingly, the core issue turns out to be data availability. Once good data c
 1. Defining simple epidemiological outbreak data feed Web service APIs (in both JSON and CSV)   
 2. Developing open source Web visualization tools that engagingly present data read via these APIs
 
-It is a goal of this project to very quickly support the deployment of Ebola 2014 Outbreak visualizations on various Websites (news, governmental, NGO, and blogs). Due to the non-pervasive network availability in West African (and in the future, other developing areas in similar situations) these Web page tools have been designed to work without live Internet access. After validation is realized by helping the world to visualize the Ebola 2014 Outbreak, the tools will be thoroughly documented so they are at the ready for the next outbreak, global or local.
+The convoluted story of [how usable open data on the ebola outbreak was built up](http://docs.hdx.rwlabs.org/a-new-ebola-crisis-page-built-with-open-data/) should never have happened and must be prevented from reoccurring during future outbreaks. Bravo to the folks who worked on the problem but the situation is completely unacceptable in this day and age.
+
+Moving forward, it is a goal of this project to very quickly support the deployment of Ebola 2014 Outbreak visualizations on various Websites (news, governmental, NGO, and blogs). Due to the non-pervasive network availability in West African (and in the future, other developing areas in similar situations) these Web page tools have been designed to work without live Internet access. After validation is realized by helping the world to visualize the Ebola 2014 Outbreak, the tools will be thoroughly documented so they are at the ready for the next outbreak, global or local.
 
 Producing and documenting how to use such tools in preparation for whatever infectious disease outbreak next occurs (globally or locally) will be the main deliverable of this project. Those tools will be housed in this repository.
 

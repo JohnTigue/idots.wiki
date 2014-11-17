@@ -30,11 +30,14 @@ How do we enable the future [John Snow's](http://www.ph.ucla.edu/epi/snow/mapsbr
 
 That can be done rather easily with little more than a modern Web browsers, if the low-connectivity design goal is in the mix from the beginning.
 
-# Websites that illustrate the potential
+# See the vision
 1. [This project's blog](http://ebolalobe.com)  
 This project's ongoing story record is arguably the best place on the Web for pictures of and links to Ebola 2014 visualizations. Reading through those posts is a great way to see what motivated this project.
 
 1. [ebolainliberia.org](http://ebolainliberia.org/)  
+As the site states:
+>This project commissioned by Liberia's Ministry of Information and Communication seeks to provide a central location for the latest data about the Ebola Epidemic.
+
 This is the sort of thing that should just come out of the box for future epidemics. Note that [15 professionals](http://ebolainliberia.org/about.html) were involved in producing that site. The goal of my project is for such a team to consist of one amateur in the future.
 
 2. [Simon Johnson's ebola visualization work](https://simonbjohnson.github.io/)  

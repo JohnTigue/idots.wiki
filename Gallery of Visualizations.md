@@ -1,17 +1,17 @@
-This page is a collection of Ebola outbreak visualizations found on the Web. All viz listed on this page are **NOT** based on **EbolaMapper**. For visualizations based on **EbolaMapper** see [[Gallery of EbolaMapper Viz]].
+This page is a collection of ebola outbreak visualizations found on the Web. All visualizations listed on this page are **NOT** based on **EbolaMapper**. For visualizations based on **EbolaMapper** see [[Gallery of EbolaMapper Viz]].
 
 This gallery is broken down to three sections according to interactivity.
 
-1. Highly interactive D3 based visualizations  
+1. High interactivity D3 based visualizations  
 Viz based on D3.js are by nature highly interactive. EbolaMapper widgets are based on D3. Collecting D3 implementations together gives a quick feel for how D3 base viz compare to other interactive visualizations.
 
-2. Interactive visualizations  
+2. Medium interactivity visualizations  
 Items in this section are towards the highly interactive end of the spectrum but they are **not** based on D3.
 
-3. Low interactive visualizations  
+3. Low interactivity visualizations  
 These viz are essentially static. EbolaMapper is about addressing the other end of the interactivity spectrum. Static viz can be very good and they have their place. But there are tons of those available so there really is not a problem that needs to be addressed with new tools. These viz are collected here because they each have at least one interesting technique that worth considering.
  
-## D3 based visualizations
+## High interactivity D3 based visualizations
 <table>
   <tr height='193' valign='top'>
     <td width='193'>NYTimes<br/>
@@ -52,7 +52,7 @@ These viz are essentially static. EbolaMapper is about addressing the other end 
 </table>
 
 
-## Rather interactive, non-D3 visualizations
+## Medium interactivity, non-D3 visualizations
 <table>
   <tr height='193' valign='top'>
     <td width='193'>WHO<br/>
@@ -66,8 +66,8 @@ These viz are essentially static. EbolaMapper is about addressing the other end 
     </td>
   </tr>
   <tr height='193' valign='top'>
-    <td width='193'>Website<br/>
-      <a href=''><img src='' width='188' /></a>
+    <td width='193'>DataMarket<br/>
+      <a href='https://datamarket.com/en/data/set/4spl/#!ds=4spl!88d0=1x.r.20.9.1o.g.f.1s.h.13.1z.1j.a.1n.1w.c.y.1y.e.14.15.16.p.17:88d1=1&display=line&title=Ebola+cases(cumulative)+by+Guinea+Subdivisions+since+April+4'><img src='http://tigue.com/people/john.tigue/tigue-avatar.476-by-640.jpg' width='188' /></a>
     </td>
     <td width='193'><br/>
       <a href=''><img src='' width='188' /></a>
@@ -153,6 +153,6 @@ This collection is maintained in order to:
 3. Provide a loose list of micro-features to potentially implement. 
 4. Provide eye candy to this project.
 
-Visualizations on the Web can be classified as interactive or static. The split is not quite binary; is a zoomable map really “interactive”?
+Visualizations on the Web can be classified as interactive versus static. With the Web the distinction si not quite binary, rather is it more of a spectrum; is a zoomable map really “interactive”? In the classification used on this page, the answer is no.
 
 I want to produce both interactive and static viz, with hopefully the former being used to generate the latter. SVG is good for exporting static raster images to file or paper. D3.js uses SVG, so interactive D3.js-based visualizations should be able to export excellent static maps and charts (we will see). Some users of this information will be on limited machines so bandwidth-light static info should be readily available.

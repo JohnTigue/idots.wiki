@@ -2,8 +2,10 @@
 This is the abstract model for the data. This abstract model can be represented in files in different formats. See the next section if you just want to see examples in a specific format and go from there.
  
 ## Meta
-- disease name
-- icons?
+- Disease name
+- Data license
+  - could have code settings which say "only read data if it asserts" [PDDL](http://opendatacommons.org/licenses/pddl/) or such.
+- icons? Not really a data thing. So, probably just CSS and that ilk.
 
 ## Epi info
 - Source

@@ -19,34 +19,37 @@ Producing and documenting how to use such tools in preparation for whatever infe
 In researching this situation, the main conclusion is that readily available, liberally licensed open source tools for producing visually engaging outbreak dashboards can help mobilize a response earlier.
 
 ## Epidemic data
-The first case reports of the West Africa ebola outbreak were in February 2014 in Guinea, although [things may have started in December](http://blogs.unicef.org/2014/10/27/ebola-finding-patient-zero/). The WHO released their [outbreak data](https://blog.datamarket.com/2014/10/15/ebola-data-on-datamarket/) in mid October 2014. 
+As [Rob Baker(@rrbaker)](https://twitter.com/rrbaker) at USAID [tweeted](https://twitter.com/rrbaker/status/530760280448704512):
+>A main takeaway from #iccmnyc: stop building closed off, complex shit. Help an org turn their Excel files into APIs.
 
-What if someone in Guinea could have started engagingly publishing their own data back in February 2014? What if MSF had been able to cheaply and easily deploy compelling visualizations on their Website? Outbreak data APIs and free/libre outbreak visualization tools pre-built would have helped.
+The first case reports of the West Africa ebola outbreak were in February 2014 in Guinea, although it seems [it started in December](http://blogs.unicef.org/2014/10/27/ebola-finding-patient-zero/). The WHO released their [outbreak data](https://blog.datamarket.com/2014/10/15/ebola-data-on-datamarket/) in mid October 2014. 
+
+What if someone in Guinea could have started engagingly publishing their own data back in February 2014? What if MSF had been able to cheaply and easily deploy compelling visualizations on their Website? Outbreak data APIs serving open data to [gratis and libre](http://en.wikipedia.org/wiki/Gratis_versus_libre) outbreak visualization tools pre-built would have helped.
 
 ## Map data
 As the recent financial support contributed by MSF and the Red Cross to [HOT's](http://hot.openstreetmap.org/) recent [MissingMaps.org](http://www.economist.com/news/international/21632520-rich-countries-are-deluged-data-developing-ones-are-suffering-drought) project demonstrates, the need for quality maps needs to be solved proactively for future outbreak and other disaster responses. Clearly, HOT is a successful open source community yet in the software start-up context such projects are actually funded by commercial interests. Now with the added fuel, MissingMaps.org's work will proceed much more quickly. But now ask: what tools will locals use that track an outbreak, using the OSM maps? 
 
 ## Internet and/or Internot
+[GoogleCrisisResponse (@GoogleCR)](https://twitter.com/GoogleCR/status/530750584228691968) on twitter:
+>Hongyi Hu: Humanitarian design principles to live by: Usable, Inexpensive, Robust, Portable #iccmnyc
+
 As the West Africa Ebola 2014 outbreak has demonstrated, tools need to work in contexts where Internet connectivity cannot be assumed.
 
 The context does not need to be a global outbreak. It could be a much more localize event. 
-How do we enable the future [John Snow's](http://www.ph.ucla.edu/epi/snow/mapsbroadstreet.html) of this world? For up-country developing world contexts, how does such a person get the job done where the network is nothing more than, say, some [OPLC laptops](http://one.laptop.org/) connected by USB sticks moving over a [sneakernet](http://en.wikipedia.org/wiki/Sneakernet) serving as the long haul network? 
+How do we enable the future lone [John Snow's](http://www.ph.ucla.edu/epi/snow/mapsbroadstreet.html) of this world? For up-country developing world contexts, how does such a person get the job done where the network is nothing more than, say, some [OPLC laptops](http://one.laptop.org/) with USB sticks moving over a [sneakernet](http://en.wikipedia.org/wiki/Sneakernet) serving as the long haul network? 
 
 That can be done rather easily with nothing more unusual than modern Web browsers, if the low-connectivity design goal is followed from the beginning.
 
-[GoogleCrisisResponse @GoogleCR Nov 7](https://twitter.com/GoogleCR/status/530750584228691968)
->Hongyi Hu: Humanitarian design principles to live by: Usable, Inexpensive, Robust, Portable #iccmnyc
-
 # See the vision
 
-Intrieged? Here are some sites which provide evidence that the ideas presented in this report are easily realizable.
+Intrigued? Here are some sites which provide evidence that the ideas presented in this report are easily realizable.
 
 ## This project's blog
 [ebolalobe.com](http://ebolalobe.com)  
 
 This project's ongoing story record is arguably the best place on the Web for pictures of and links to Ebola 2014 visualizations. Reading through those posts is a great way to see what motivated this project.  
 
-**Aside:** Unintentionally, this [[informal survey of ebola outbreak visualizations|Gallery of External Viz]] is also good way to get an overview of where the various news outlets stand in terms of their internal visualization talent in 2014. The NYTimes hiring [Mike Bostock, a creator of D3.js](https://github.com/mbostock/d3/wiki/Gallery) was a very good move. A distant second place goes to The Economist, or maybe National Geographic. See this wiki's [[Gallery of External Viz]] page for a collection of sample ebola visualizations.
+**Aside:** Unintentionally, this [[informal survey of ebola outbreak visualizations|Gallery of Visualizations]] is also good way to get an overview of where the various news outlets stand in terms of their internal visualization talent in 2014. The NYTimes hiring [Mike Bostock, a creator of D3.js](https://github.com/mbostock/d3/wiki/Gallery) was a very good move. A distant second place goes to The Economist, or maybe National Geographic. See this wiki's [[Gallery of Visualizations]] page for a collection of sample ebola visualizations.
 
 ## Liberian government's dashboard
 [ebolainliberia.org](http://ebolainliberia.org/)  
@@ -71,7 +74,7 @@ Clearly, one D3.js coder (such as Simon) can work wonders once they have high qu
 1. one
 2. two
 3. three
-4. [[Analysis of the datasets colected by the Ebola Data Jam|Datasets from Data Jam]]
+4. [[Analysis of the datasets collected by the Ebola Data Jam|Datasets from Data Jam]]
 
 #Jump in!
 So, if this sounds interesting to you please jump in and help with this open source project. All skills, technical or not, can be brought to bear.
@@ -84,4 +87,4 @@ If you do want to jump in and get involved:
 [The Issue Tracker](https://github.com/JohnTigue/EbolaMapper/issues) is where to find the nitty-gritty.
 
 Follow the blog to stay abreast of developments:
-http://ebolalobe.com
+http://reconstrue.com/category/ebola/

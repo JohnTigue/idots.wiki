@@ -35,21 +35,26 @@ That can be done rather easily with little more than a modern Web browsers, if t
 Intrieged? Here are some sites which provide evidence that the ideas presented in this report are easily realizable.
 
 ## This project's blog
-http://ebolalobe.com  
+[ebolalobe.com](http://ebolalobe.com)  
+
 This project's ongoing story record is arguably the best place on the Web for pictures of and links to Ebola 2014 visualizations. Reading through those posts is a great way to see what motivated this project.  
 
 **Aside:** Unintentionally, this [[informal survey of ebola outbreak visualizations|Gallery of External Viz]] is also good way to get an overview of where the various news outlets stand in terms of their internal visualization talent in 2014. The NYTimes hiring [Mike Bostock, a creator of D3.js](https://github.com/mbostock/d3/wiki/Gallery) was a very good move. A distant second place goes to The Economist, or maybe National Geographic. See this wiki's [[Gallery of External Viz]] page for a collection of sample ebola visualizations.
 
-## Ebola In Liberia
+## Liberian government's dashboard
 [ebolainliberia.org](http://ebolainliberia.org/)  
 
 As the site states  
->This project commissioned by Liberia's Ministry of Information and Communication seeks to provide a central location for the latest data about the Ebola Epidemic."  
+>This project commissioned by Liberia's Ministry of Information and Communication seeks to provide a central location for the latest data about the Ebola Epidemic.  
 
 This is the sort of thing that should just come out of the box for future epidemics. Note that [15 professionals](http://ebolainliberia.org/about.html) were involved in producing that site. The goal of this project is for such a team to consist of one amateur in the future.
 
 ## Simon Johnson's work
-[Simon Johnson's ebola visualization work](https://simonbjohnson.github.io/) is worth checking out. As evidence that such a goal (a single amateur being abel to easily and freely produced an outbreak dashboard) is achievable consider the work of Simon, who is very much not an amateur but his work essentially represents the output of single person. Note that these type of tools can work without a network connection (for exampl, [The Ebola Narative](http://simonbjohnson.github.io/Ebola-Narrative/) has been tested and proven to work when loaded via file:// URLs of a local hard drive).
+[simonbjohnson.github.io](https://simonbjohnson.github.io/) 
+
+Simon Johnson's ebola visualization work is very good. Consider it as evidence that the project's goal (a single amateur being able to easily and freely produced an outbreak dashboard) is achievable. Simon, who is very much not an amateur, nonetheless is essentially cranking out his visualizations solo. 
+
+Note that these type of tools can work without a network connection (for example, [The Ebola Narrative](http://simonbjohnson.github.io/Ebola-Narrative/) has been tested and proven to work when loaded via file:// URLs of a local hard drive).
 
 Clearly, one D3.js coder (such as Simon) can work wonders once they have high quality data to work with. If such dashboard widgets were made freely available, then in the future a "script kiddie" could put up a dashboard in a few hours.
  

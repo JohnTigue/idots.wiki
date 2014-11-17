@@ -1,5 +1,6 @@
 This page is a collection of ebola outbreak visualizations found on the Web. All visualizations listed on this page are **NOT** based on **EbolaMapper**. For visualizations based on **EbolaMapper** see [[Gallery of EbolaMapper Viz]].
 
+# Organization
 This gallery is broken down to three sections according to interactivity.
 
 1. High interactivity D3 based visualizations  
@@ -25,6 +26,17 @@ These viz are essentially static. EbolaMapper is about addressing the other end 
     </td>
   </tr>
   <tr height='193' valign='top'>
+    <td width='193'>Simon Johnson<br/>
+      <a href='http://simonbjohnson.github.io/Ebola-Narrative/'><img src='https://simonbjohnson.github.io/thumbnails/thumbnail5.png' width='188' /></a>
+    </td>
+    <td width='193'>Simon Johnson<br/>
+      <a href='http://simonbjohnson.github.io/Ebola-3W-Dashboard/'><img src='https://simonbjohnson.github.io/thumbnails/thumbnail4.png' width='188' /></a>
+    </td>
+    <td width='193'>Simon Johnson<br/>
+      <a href='http://simonbjohnson.github.io/Ebola-Timeline-Map/'><img src='https://simonbjohnson.github.io/thumbnails/thumbnail1.png' width='188' /></a>
+    </td>
+  </tr>
+  <tr height='193' valign='top'>
     <td width='193'>The Economist<br/>
       <a href='http://www.economist.com/blogs/graphicdetail/2014/11/interactive-ebola-map'><img src='http://tigue.com/people/john.tigue/tigue-avatar.476-by-640.jpg' width='188' /></a>
     </td>
@@ -35,6 +47,7 @@ These viz are essentially static. EbolaMapper is about addressing the other end 
       <a href=''><img src='' width='188' /></a>
     </td>
   </tr>
+
 
 <!--
   <tr height='193' valign='top'>
@@ -69,8 +82,8 @@ These viz are essentially static. EbolaMapper is about addressing the other end 
     <td width='193'>DataMarket<br/>
       <a href='https://datamarket.com/en/data/set/4spl/#!ds=4spl!88d0=1x.r.20.9.1o.g.f.1s.h.13.1z.1j.a.1n.1w.c.y.1y.e.14.15.16.p.17:88d1=1&display=line&title=Ebola+cases(cumulative)+by+Guinea+Subdivisions+since+April+4'><img src='http://tigue.com/people/john.tigue/tigue-avatar.476-by-640.jpg' width='188' /></a>
     </td>
-    <td width='193'><br/>
-      <a href=''><img src='' width='188' /></a>
+    <td width='193'>Simon Johnson<br/>
+      <a href='http://brcmapsteam.github.io/Ebola-Web-Map/'><img src='https://simonbjohnson.github.io/thumbnails/thumbnail9.png' width='188' /></a>
     </td>
     <td width='193'><br/>
       <a href=''><img src='' width='188' /></a>

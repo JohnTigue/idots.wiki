@@ -14,7 +14,9 @@ http://hxlstandard.org/standard/dictionary/
 - #lat_deg	Latitude
 - #lon_deg	Longitude
 
-But no outbreak timeline data
+But no outbreak timeline data  
+http://www.humanitarianinnovation.org/blog/UNOCHA/HXL-Reaches-Alpha
+
 
 ## UN OCHA ReliefWeb APIs
 These are JSON via HTTP URLs.

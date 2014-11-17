@@ -1,7 +1,9 @@
 There may well be a need for a new API for epidemic outbreak tracking. If there are APIs already and the wheel is being reinvented no big problem: the model is so simple that migrating to any pre-existing API will be trivial and we need something to work against. More research will need to be done. Moving forward on our own API for now.
 
 # Previous work
+CODs/FODs  Common Operational Datasets/ Fundamental Operational Datasets
 
+http://www.humanitarianresponse.info/applications/data
 ## #HXL
 http://hxlstandard.org/
 Certainly for the CSV, what about the JSON, and even the abstract model?

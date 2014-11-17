@@ -1,3 +1,5 @@
+There may well be a need for a new API for epidemic outbreak tracking. [ReliefWeb's APIs](http://reliefweb.int/help/api/field-definitions) do not have fields for these issues.
+
 # Abstract
 This is the abstract model for the data. This abstract model can be represented in files in different formats. See the next section if you just want to see examples in a specific format and go from there.
  

@@ -37,11 +37,11 @@ These viz are essentially static. EbolaMapper is about addressing the other end 
     </td>
   </tr>
   <tr height='193' valign='top'>
+    <td width='193'>Simon Johnson<br/>
+      <a href='http://simonbjohnson.github.io/ebola-fts-dashboard/'><img src='https://pbs.twimg.com/media/B2aaKLMCUAAqluM.png' width='188' /></a>
+    </td>
     <td width='193'>The Economist<br/>
       <a href='http://www.economist.com/blogs/graphicdetail/2014/11/interactive-ebola-map'><img src='http://tigue.com/people/john.tigue/tigue-avatar.476-by-640.jpg' width='188' /></a>
-    </td>
-    <td width='193'><br/>
-      <a href=''><img src='' width='188' /></a>
     </td>
     <td width='193'><br/>
       <a href=''><img src='' width='188' /></a>

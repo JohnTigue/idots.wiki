@@ -25,8 +25,8 @@ These viz are essentially static. EbolaMapper is about addressing the other end 
     </td>
   </tr>
   <tr height='193' valign='top'>
-    <td width='193'>Website<br/>
-      <a href=''><img src='' width='188' /></a>
+    <td width='193'>The Economist<br/>
+      <a href='http://www.economist.com/blogs/graphicdetail/2014/11/interactive-ebola-map'><img src='http://tigue.com/people/john.tigue/tigue-avatar.476-by-640.jpg' width='188' /></a>
     </td>
     <td width='193'>Website<br/>
       <a href=''><img src='' width='188' /></a>

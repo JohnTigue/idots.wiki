@@ -49,6 +49,10 @@ This is the abstract model for the data. This abstract model can be represented 
 - Disease name
 - Data license
   - could have code settings which say "only read data if it asserts" [PDDL](http://opendatacommons.org/licenses/pddl/) or such.
+
+Andrej Verity @andrejverity  ·  Nov 7
+>licencing of CODs much trickier than most imagine - it is often mashed together from multiple sources with own licences #iccmnyc
+
 - icons? Not really a data thing. So, probably just CSS and that ilk.
 
 ## Epi info

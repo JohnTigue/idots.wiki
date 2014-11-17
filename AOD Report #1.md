@@ -1,4 +1,4 @@
-This Report was prepared by John Tigue ahead of the Africa Open Data meetup conference call of 2014-12-05.
+This report was prepared by John Tigue ahead of the Africa Open Data meetup conference call of 2014-12-05.
 
 This github wiki and software repository provide analysis of Web visualizations of the Ebola 2014 outbreak and, in response, software which is hoped will accelerate the diffusion across the Web of high-quality visualizations of the 2014 Ebola Outbreak and, arguably more valuably, prepare for quickly visualizing future outbreaks. 
 
@@ -51,7 +51,7 @@ Clearly, one D3.js coder (such as Simon) can work wonders once they have high qu
 1. one
 2. two
 3. three
-4. four
+4. [[Analysis of the datasets colected by the Ebola Data Jam|Datasets from Data Jam]]
 
 #Jump in!
 So, if this sounds interesting to you please jump in and help with this open source project. All skills, technical or not, can be brought to bear.

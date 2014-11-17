@@ -9,6 +9,39 @@ These are JSON via HTTP URLs.
 
 Basically it looks the ReliefWeb APIs are not really an overlap. Maybe the country codes...
 
+## Simon Johnson
+For [The Ebola Timeline Map](http://simonbjohnson.github.io/Ebola-Timeline-Map/) he used JSON. 
+
+[totalCasesAndDeaths.js](http://simonbjohnson.github.io/Ebola-Timeline-Map/data/totalCasesAndDeaths.js):  
+```javascript
+var totalCasesAndDeaths = [{"Date":"31/03/2014","newCases":46,"newDeaths":25},
+        {"Date":"07/04/2014","newCases":49,"newDeaths":32},
+        {"Date":"14/04/2014","newCases":29,"newDeaths":18},
+        {"Date":"21/04/2014","newCases":23,"newDeaths":16},
+        {"Date":"28/04/2014","newCases":14,"newDeaths":14},
+        {"Date":"05/05/2014","newCases":14,"newDeaths":12},
+        {"Date":"12/05/2014","newCases":17,"newDeaths":20},
+        ...
+```
+
+[region_cases.js](http://simonbjohnson.github.io/Ebola-Timeline-Map/data/region_cases.js):
+```javascript
+var regionCases = [	
+  {"Date":"31/03/2014","Cases":[
+    {"Region":"GIN001001","Cases":"0"},
+    {"Region":"GIN001002","Cases":"0"},	
+    {"Region":"GIN002001","Cases":"11"},
+    ...
+    {"Region":"MLI001","Cases":"0"},	
+    {"Region":"MLI009","Cases":"0"} 
+  ]},
+  {"Date":"07/04/2014","Cases":[	
+    {"Region":"GIN001001","Cases":"0"},	
+    {"Region":"GIN001002","Cases":"0"},	
+    ...
+```
+
+
 # Abstract data model
 This is the abstract model for the data. This abstract model can be represented in files in different formats. See the next section if you just want to see examples in a specific format and go from there.
  
@@ -79,4 +112,3 @@ D3.js can read XML:
 - how to specify as an URL param
 - how to use your own data
   - how to format a data feed with the APIs
-

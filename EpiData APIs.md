@@ -17,6 +17,7 @@ http://hxlstandard.org/standard/dictionary/
 But no outbreak timeline data  
 http://www.humanitarianinnovation.org/blog/UNOCHA/HXL-Reaches-Alpha
 
+http://simonbjohnson.github.io/HXL-Lat-Long-Mapper/
 
 ## UN OCHA ReliefWeb APIs
 These are JSON via HTTP URLs.

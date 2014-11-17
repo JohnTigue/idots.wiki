@@ -9,6 +9,15 @@ This is the abstract model for the data. This abstract model can be represented 
 - Source
 - Time period ISO8601
 ### Case info
+These two should probably be separate columns/fields
+- what
+  - death
+  - case
+- qualifier
+  - probable
+  - suspected
+  - confirmed
+
 - deaths, confirmed
 - deaths, suspected
 - case, confirmed

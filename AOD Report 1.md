@@ -34,6 +34,9 @@ How do we enable the future [John Snow's](http://www.ph.ucla.edu/epi/snow/mapsbr
 
 That can be done rather easily with nothing more unusual than modern Web browsers, if the low-connectivity design goal is followed from the beginning.
 
+[GoogleCrisisResponse @GoogleCR Nov 7](https://twitter.com/GoogleCR/status/530750584228691968)
+>Hongyi Hu: Humanitarian design principles to live by: Usable, Inexpensive, Robust, Portable #iccmnyc
+
 # See the vision
 
 Intrieged? Here are some sites which provide evidence that the ideas presented in this report are easily realizable.

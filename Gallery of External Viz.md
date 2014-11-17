@@ -28,10 +28,10 @@ These viz are essentially static. EbolaMapper is about addressing the other end 
     <td width='193'>The Economist<br/>
       <a href='http://www.economist.com/blogs/graphicdetail/2014/11/interactive-ebola-map'><img src='http://tigue.com/people/john.tigue/tigue-avatar.476-by-640.jpg' width='188' /></a>
     </td>
-    <td width='193'>Website<br/>
+    <td width='193'><br/>
       <a href=''><img src='' width='188' /></a>
     </td>
-    <td width='193'>Website<br/>
+    <td width='193'><br/>
       <a href=''><img src='' width='188' /></a>
     </td>
   </tr>
@@ -117,6 +117,18 @@ These viz are essentially static. EbolaMapper is about addressing the other end 
       <a href='http://www.msf.org/article/ebola-online-briefing-now-available-public'><img src='http://www.msf.org/sites/msf.org/files/2014-11-12_14_19_18-ebola_-_chapter_1_history_and_status.png' width='188' /></a>
     </td>
   </tr>
+
+  <tr height='193' valign='top'>
+    <td width='193'>National Geographic<br/>
+      <a href='http://news.nationalgeographic.com/news/2014/10/141025-ebola-epidemic-perspective-history-pandemic/'><img src='http://tigue.com/people/john.tigue/tigue-avatar.476-by-640.jpg' width='188' /></a>
+    </td>
+    <td width='193'>MapAction<br/>
+      <a href='http://www.mapaction.org/map-catalogue/maps.html?deployment_filter=232'><img src='http://tigue.com/people/john.tigue/tigue-avatar.476-by-640.jpg' width='188' /></a>
+    </td>
+    <td width='193'><br/>
+      <a href=''><img src='' width='188' /></a>
+    </td>
+  </tr>
 <!--
   <tr height='193' valign='top'>
     <td width='193'>Website<br/>
@@ -136,9 +148,9 @@ Goal
 ----
 This collection is maintained in order to:
 
-1. Have a centralized place on the web which provides a quick survey of what other folks have pulled of.
+1. Have a centralized place on the web which provides a quick survey of what other folks have created.
 2. Set the bar for what EbolaMapper has to do better than.
-3. Be a loose to do list of micro-features to implement (ergo, some linked-to pages are not explicitly related to the ebola outbreak but nonetheless have nice interactive viz ideas worth considering).
+3. Provide a loose list of micro-features to potentially implement. 
 4. Provide eye candy to this project.
 
 Visualizations on the Web can be classified as interactive or static. The split is not quite binary; is a zoomable map really “interactive”?

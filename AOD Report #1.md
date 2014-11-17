@@ -51,3 +51,12 @@ Clearly, one D3.js coder (such as Simon) can work wonders once they have high qu
 #Jump in!
 So, if this sounds interesting to you please jump in and help with this open source project. All skills, technical or not, can be brought to bear.
 
+Most information is in this project's wiki. (For example, this page is in the wiki):  
+https://github.com/JohnTigue/EbolaMapper/wiki
+
+If you do want to jump in and get involved:  
+[The To Do List](https://github.com/JohnTigue/EbolaMapper/wiki/To-Do-List) provides an overview of where things are at.  
+[The Issue Tracker](https://github.com/JohnTigue/EbolaMapper/issues) is where to find the nitty-gritty.
+
+Follow the blog to stay abreast of developments:
+http://ebolalobe.com

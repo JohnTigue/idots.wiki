@@ -26,9 +26,9 @@ As the recent financial support contributed by MSF and the Red Cross to [HOT's](
 As the West Africa Ebola 2014 outbreak has demonstrated, tools need to work in contexts where Internet connectivity cannot be assumed.
 
 The context does not need to be a global outbreak. It could be a much more localize event. 
-How do we enable the future [John Snow's](http://www.ph.ucla.edu/epi/snow/mapsbroadstreet.html) of this world? For developing world contexts, how does such a person get the job done where the network is just [a sneakernet](http://en.wikipedia.org/wiki/Sneakernet) in a remote part of the world with nothing more than, say, some [OPLC laptops](http://one.laptop.org/) and USB sticks? 
+How do we enable the future [John Snow's](http://www.ph.ucla.edu/epi/snow/mapsbroadstreet.html) of this world? For up-country developing world contexts, how does such a person get the job done where the network is nothing more than, say, some [OPLC laptops](http://one.laptop.org/) connected by USB sticks moving over a [sneakernet](http://en.wikipedia.org/wiki/Sneakernet) serving as the long haul network? 
 
-That can be done rather easily with little more than a modern Web browsers, if the low-connectivity design goal is in the mix from the beginning.
+That can be done rather easily with nothing more unusual than modern Web browsers, if the low-connectivity design goal is followed from the beginning.
 
 # See the vision
 

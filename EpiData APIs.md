@@ -6,6 +6,14 @@ There may well be a need for a new API for epidemic outbreak tracking. If there 
 http://hxlstandard.org/
 Certainly for the CSV, what about the JSON, and even the abstract model?
 
+http://hxlstandard.org/standard/dictionary/  
+- #crisis	Crisis description
+- #data_lnk	Data origin link
+- #lat_deg	Latitude
+- #lon_deg	Longitude
+
+But no outbreak timeline data
+
 ## UN OCHA ReliefWeb APIs
 These are JSON via HTTP URLs.
 - http://reliefweb.int/help/api

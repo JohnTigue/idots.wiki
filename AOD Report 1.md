@@ -2,9 +2,9 @@ This report was prepared by [John Tigue](https://www.linkedin.com/in/johntigue) 
 
 This document is a page in a github.com hosted wiki. Github is **the** Website where programmers share and collaborate on source code. In this case the code is called EbolaMapper. 
 
-This document reports on my surveying of the state of publicly available Web mappings of the ebola outbreak of 2014, and the data behind those visualization. It also serves as an introduction to the EbolaMapper open source software, the creation of which was motivated by the conclusions of the research.
+This document reports on my surveying the state of publicly available Web mappings of the ebola outbreak of 2014, and the data behind those visualization. It also serves as an introduction to the EbolaMapper open source software, the creation of which was motivated by the conclusions of the research.
 
-# Survey results
+## Survey results
 The good news is that since our previous meeting, [the Africa Open Data conference call of 2014-11-07](http://www.meetup.com/Africa-Open-Data/events/210071892/), the Web's availability of quality ebola outbreak visualizations has increased significantly. See this wiki's [[Gallery of Visualizations]] for many examples.
 
 Usable data was widely available in mid 2014-10:  
@@ -13,7 +13,7 @@ Usable data was widely available in mid 2014-10:
 
 Once the data was available, high quality ebola outbreak visualizations have proliferated in the last month or so.
 
-# Open issues
+## Open issues
 
 In researching this topic though it became clear that there is a serious problem with getting outbreak data publicly available and visualized early in an emergency. This seems like a perfect situation for open source code reading open data through some simple APIs. Defining APIs and writing software is what I do in my professional life. So, I have started this outbreak mapping open source project.
 

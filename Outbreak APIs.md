@@ -60,7 +60,8 @@ The info needed to make outbreak viz is rather simple and CSV suffices. D3.js ha
 
 ### How to structure the CSV file
 **TBD [Issue #7](https://github.com/JohnTigue/EbolaMapper/issues/7)**
-Surely #HXL belongs in here.
+Surely #HXL belongs in here.  
+a demo: http://demo.hxlstandard.org/data/sbtf-lbr-health/map?tag=loc&org=sc-uk
 
 ## JSON
 Why?

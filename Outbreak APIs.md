@@ -110,7 +110,16 @@ D3.js can read XML:
 
 ### HDX
 On 2014-11-12 CJ Hendrix blogged about API experiments going on at HDX:  
-http://docs.hdx.rwlabs.org/an-api-for-ebola-data/#more-1731
+[An API for Ebola Data](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/)
+
+This is a high level API which does not cover the information modeled in this Outbreak API. 
+>HDX maintains a dataset of top line figures for the Ebola crisis.  It contains information for six indicators:  
+    Cumulative Cases of Ebola  
+    Cumulative Deaths from Ebola  
+    Open Ebola Treatment Centers  
+    People Receiving Food Aid  
+    Appeal Coverage  
+    Currently Affected Countries  
 
 ### Simon Johnson
 This has to be paid high attention. This is exactly what I want to standardize.

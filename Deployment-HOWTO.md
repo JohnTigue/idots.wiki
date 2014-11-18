@@ -15,9 +15,10 @@ Config/deploy related information i.e. client things.
   - specific country(ies)
 - panable?
 - zoomable?
-### UI configs
+
+### UI styling
 - icons
-- CSS and that ilk.
+- CSS
 
 ## Server issues
 **TBD**

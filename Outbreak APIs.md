@@ -64,7 +64,7 @@ No totals initially as that is unnecessarily complicated. Totals are simply deri
 ## Formats (serializations)
 This is the data format for outbreak info that **EbolaMapper** can read.
 
-- Times, dates, and periods are formatted according to the W3C's ISO8601 profile, [NOTE-datetime](http://www.w3.org/TR/NOTE-datetime).
+- Times, dates, and periods are formatted according to the W3C's ISO8601 profile, [NOTE-datetime](http://www.w3.org/TR/NOTE-datetime). Here's an [overview](http://www.cl.cam.ac.uk/~mgk25/iso-time.html).
 
 ### CSV
 Why? The most important reason is to make it easy for users to deploy. Humanitarians seem to be into their spreadsheets. With spreadsheet apps it is easy to export to CSV.
@@ -165,4 +165,3 @@ These are JSON via HTTP URLs.
 - [the API field](http://reliefweb.int/help/api/field-definitions) do not have fields for epidemic tracking details like "cases supsected in period XYZ."
 
 Basically it looks the ReliefWeb APIs are not really an overlap. Maybe the country codes...
-

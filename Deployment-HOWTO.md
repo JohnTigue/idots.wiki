@@ -1,5 +1,6 @@
 ## Configuring EbolaMapper's data source
-**TBD [issue #3](https://github.com/JohnTigue/EbolaMapper/issues/3)**
+**TBD [issue #3](https://github.com/JohnTigue/EbolaMapper/issues/3)**  
+Perhaps even a default relative file URL so folks can just drop a properly named data file in the same directory as ebolamapper.html and be off and running without even looking in any HTML or JS files.
 
 ## Widget congifs
 ### Data configs

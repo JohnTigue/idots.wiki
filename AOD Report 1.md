@@ -7,15 +7,17 @@ This document reports on my surveying the state of publicly available Web mappin
 ## Survey results
 The good news is that since our previous meeting, [the Africa Open Data conference call of 2014-11-07](http://www.meetup.com/Africa-Open-Data/events/210071892/), the Web's availability of quality ebola outbreak visualizations has increased significantly. See this wiki's [[Gallery of Visualizations]] for many examples.
 
-Usable data was widely available in mid 2014-10:  
-1. On [2014-10-16 Hans Rosling tweeted](https://twitter.com/HansRosling/status/522906648638418944), "The Un data on the Ebola epidemic is now freely available on the Internet" (data which seems to be based on one of the [datasets cataloged by the Ebola Data Jam of 2014-10-18|Datasets from Data Jam], specifically [Caitlin Rivers' GitHub](http://eboladata.org/dataset/caitlin-rivers-github))  
-2. Currently, [The UN's OCHA ROWCA](http://www.unocha.org/ochain/2010/rowca.html) is updated a quality dataset on [the UN OCHA Humanitarian Data Exchange (HDX)](https://data.hdx.rwlabs.org/dataset/rowca-ebola-cases). This dataset is getting widely used, for example it feeds the [the New York Times' ebola visualization](http://www.nytimes.com/interactive/2014/07/31/world/africa/ebola-virus-outbreak-qa.html). The Ebola Data Jam also [found this dataset](http://eboladata.org/dataset/sub-national-time-series-data-ebola-cases-and-deaths-guinea-liberia-sierra-leone-nigeria-and).
+Usable data was widely available by mid 2014-10.  
 
-Once the data was available, high quality ebola outbreak visualizations have proliferated in the last month or so.
+1. On [2014-10-16 Hans Rosling tweeted](https://twitter.com/HansRosling/status/522906648638418944), "The UN data on the Ebola epidemic is now freely available on the Internet" (data which seems to be based on one of the [[datasets cataloged by the Ebola Data Jam|Datasets from Data Jam]] of 2014-10-18, specifically [Caitlin Rivers' GitHub](http://eboladata.org/dataset/caitlin-rivers-github)).  
 
-## Open issues
+2. Currently, [The UN's OCHA ROWCA](http://www.unocha.org/ochain/2010/rowca.html) is updated a quality dataset on [the UN OCHA Humanitarian Data Exchange (HDX)](https://data.hdx.rwlabs.org/dataset/rowca-ebola-cases). This dataset is getting widely used, for example see [the New York Times' ebola visualization](http://www.nytimes.com/interactive/2014/07/31/world/africa/ebola-virus-outbreak-qa.html). (The Ebola Data Jam also [found this dataset](http://eboladata.org/dataset/sub-national-time-series-data-ebola-cases-and-deaths-guinea-liberia-sierra-leone-nigeria-and).)
 
-In researching this topic though it became clear that there is a serious problem with getting outbreak data publicly available and visualized early in an emergency. This seems like a perfect situation for open source code reading open data through some simple APIs. Defining APIs and writing software is what I do in my professional life. So, I have started this outbreak mapping open source project.
+Once the data was available high quality ebola outbreak visualizations proliferated, as evidence by [[this wiki's gallery|Gallery of Visualizations]].
+
+## Analysis
+
+In researching this topic it became clear that there is a serious problem with getting outbreak data publicly available and visualized early in an emergency. This seems like a perfect situation for open source code reading open data through some simple APIs. Defining APIs and writing software is what I do in my professional life. So, I have started this outbreak mapping open source project.
 
  and software repository provide analysis of Web visualizations of the Ebola 2014 outbreak and, in response, software which is hoped will accelerate the diffusion across the Web of high-quality visualizations of the 2014 Ebola Outbreak and, arguably more valuably, prepare for quickly visualizing future outbreaks. 
 

@@ -4,7 +4,7 @@ Anything? [ICCM 2014 - Open Data Collaboration - SOS](https://docs.google.com/do
 Outbreak API is as simple as what the name implies: an API for the timeline of an outbreak. The core data model is:
 - a sequence of periods of time
 - Each period has a list of locations (each an area ID or Lat+Long coords) 
-- Each location has values for qualified (probably, suspected, or confirmed) deaths and cases
+- Each location has values for qualified (probable, suspected, or confirmed) deaths and cases
 
 There are other aspects of crisis response. Some have APIs and some do not. This is very specific, intentionally. If this succeeds then maybe other aspects of crisis response can be addressed. Small wins first. And this one would have a big payoff.
 
@@ -20,17 +20,22 @@ This is the abstract model for the data. This abstract model can be represented 
  
 ### Metadata
 - Disease name
+- ID (could be an URL) of data source
 - Data license
   - could have code settings which say "only read data if it asserts" [PDDL](http://opendatacommons.org/licenses/pddl/) or such.
 
 Andrej Verity @andrejverity · Nov 7
 >licencing of CODs much trickier than most imagine - it is often mashed together from multiple sources with own licences #iccmnyc
 
-- icons? Not really a data thing. So, probably just CSS and that ilk.
-
 ### Outbreak info
-- ID of data source
-- Time period ISO8601
+
+- a sequence of periods of time
+  - periods do not overlap
+- Each period has a list of locations 
+  - (each an area ID or Lat+Long coords)
+- Each location has values for qualified (probable, suspected, or confirmed) deaths and cases
+
+
 #### Case info
 These two should probably be separate columns/fields
 - what
@@ -41,12 +46,16 @@ These two should probably be separate columns/fields
   - suspected
   - confirmed
 
-- deaths, confirmed
+So there are six case:
+- cases, probable
+- cases, suspected
+- cases, confirmed
+- deaths, probable
 - deaths, suspected
-- case, confirmed
-- case, suspected
+- deaths, confirmed
 
-- [ ] do we want to get into totals? or is that simply info over a longer period?
+No totals initially as that is unnecessarily complicated. Totals are simply derived numbers. Perhaps this can be added later if there is a need. Perhaps it is simply the same info but over a longer period. KISS for now i.e. basis info only. That's more of a HATEOS context.
+
 
 ### Location info
 - Standard area names/codes for country and region
@@ -54,6 +63,8 @@ These two should probably be separate columns/fields
 
 ## Formats (serializations)
 This is the data format for outbreak info that **EbolaMapper** can read.
+
+- Times, dates, and periods are formatted according to the W3C's ISO8601 profile, [NOTE-datetime](http://www.w3.org/TR/NOTE-datetime).
 
 ### CSV
 Why? The most important reason is to make it easy for users to deploy. Humanitarians seem to be into their spreadsheets. With spreadsheet apps it is easy to export to CSV.
@@ -154,5 +165,4 @@ These are JSON via HTTP URLs.
 - [the API field](http://reliefweb.int/help/api/field-definitions) do not have fields for epidemic tracking details like "cases supsected in period XYZ."
 
 Basically it looks the ReliefWeb APIs are not really an overlap. Maybe the country codes...
-
 

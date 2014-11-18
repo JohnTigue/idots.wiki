@@ -1,29 +1,37 @@
-Anything?
-https://www.mapbox.com/blog/introducing-the-surface-api/  
-[ICCM 2014 - Open Data Collaboration - SOS](https://docs.google.com/document/d/14y74wvgALLeU7mI4zKhoUV_2lvtJMQ9i2wzW5LnphXE/edit#heading=h.5loyp2snqk9p)
+Anything? [ICCM 2014 - Open Data Collaboration - SOS](https://docs.google.com/document/d/14y74wvgALLeU7mI4zKhoUV_2lvtJMQ9i2wzW5LnphXE/edit#heading=h.5loyp2snqk9p)
 
+## What is this?
+Outbreak API is as simple as what the name implies: an API for the timeline of an outbreak. The core data model is:
+- a sequence of periods of time
+- Each period has a list of locations (each an area ID or Lat+Long coords) 
+- Each location has values for qualified (probably, suspected, or confirmed) deaths and cases
+
+There are other aspects of crisis response. Some have APIs and some do not. This is very specific, intentionally. If this succeeds then maybe other aspects of crisis response can be addressed. Small wins first. And this one would have a big payoff.
+
+## Is there actually a need for this?
 There may well be a need for a new API for epidemic outbreak tracking. At the very least, this project's tools need a simple API to move forward.
 
 If there are any relevant APIs which already exist and here the wheel is being reinvented, no big problem: the model is so simple that migrating to any pre-existing API will be trivial. [A survey of similar but seemingly not quite relevant APIs](#previous-work) is at the end of this page.
 
-
-# Abstract data model
+## Abstract data model
 This is the abstract model for the data. This abstract model can be represented in files in different formats. See the next section if you just want to see examples in a specific format and go from there.
+
+**TBD** [Issue #8: Define abstract data model, map it to JSON, CSV, etc.](https://github.com/JohnTigue/EbolaMapper/issues/8)
  
-## Meta
+### Metadata
 - Disease name
 - Data license
   - could have code settings which say "only read data if it asserts" [PDDL](http://opendatacommons.org/licenses/pddl/) or such.
 
-Andrej Verity @andrejverity  ·  Nov 7
+Andrej Verity @andrejverity · Nov 7
 >licencing of CODs much trickier than most imagine - it is often mashed together from multiple sources with own licences #iccmnyc
 
 - icons? Not really a data thing. So, probably just CSS and that ilk.
 
-## Epi info
-- Source
+### Outbreak info
+- ID of data source
 - Time period ISO8601
-### Case info
+#### Case info
 These two should probably be separate columns/fields
 - what
   - death
@@ -40,74 +48,55 @@ These two should probably be separate columns/fields
 
 - [ ] do we want to get into totals? or is that simply info over a longer period?
 
-## Location info
+### Location info
 - Standard area names/codes for country and region
 - Lat, Long, Alt info
 
-# Formats (serializations)
+## Formats (serializations)
 This is the data format for outbreak info that **EbolaMapper** can read.
 
-## CSV
-Why? The most important reason is to make it easy for users to deploy. 
+### CSV
+Why? The most important reason is to make it easy for users to deploy. Humanitarians seem to be into their spreadsheets. With spreadsheet apps it is easy to export to CSV.
 
-Some of the humanitarian folks have already done the work of compiling outbreak data into CSV files. 
-CSV is very easy to produce with many end-user tools. So, this is the easiest way for many folks to feed data to **EbolaMapper**. 
+Some of the humanitarian folks have already done the work of compiling outbreak data into CSV files. So, this is the easiest way for many folks to feed data to **EbolaMapper**. 
 
-The info needed to make outbreak viz is rather simple and CSV suffices. D3.js have CSV consuming capability built-in. 
+The info needed to model an outbreak is rather simple and CSV suffices i.e. a single table. 
+
+D3.js has CSV reading capability built-in. 
 
 [D3 assumes](https://github.com/mbostock/d3/wiki/CSV) that CSV data will comply with [IEFT RFC 4180](http://tools.ietf.org/html/rfc4180) Common Format and MIME Type for Comma-Separated Values (CSV) Files.
 
 - [ ] Relevant issue which should be tested via a naive tester trying to deploy **EbolaMapper** [Issue #6](https://github.com/JohnTigue/EbolaMapper/issues/6)
 
-### How to structure the CSV file
+#### How to structure the CSV file
 **TBD [Issue #7](https://github.com/JohnTigue/EbolaMapper/issues/7)**
 Surely #HXL belongs in here.  
-a demo: http://demo.hxlstandard.org/data/sbtf-lbr-health/map?tag=loc&org=sc-uk
+a HXL demo: http://demo.hxlstandard.org/data/sbtf-lbr-health/map?tag=loc&org=sc-uk
 
-## JSON
-Why?
-Not sure yet but this just seems natural. 
-**TBD [Issue #8](https://github.com/JohnTigue/EbolaMapper/issues/8)**
+#### CSV examples
+**TBD**
 
-## XML
+### JSON
+JSON is JavaScript Object Notation. JSON is the default format for Web services.
+#### JSON examples
+
+### XML
 Why? One would expect this format to come out of the WHO data stores but none was found.
+
 D3.js can read XML:
 - http://bl.ocks.org/mbostock/1080941
 - https://gist.github.com/lgrammel/2772585
 
-# Previous work<a name='#revious-work'></a>
-CODs/FODs  Common Operational Datasets/ Fundamental Operational Datasets
+"Upcasting" from JSON to XML is pretty straight forward. XML --> JSON is where things can get sticky. So, by focusing on JSON first, XML will be easy. But I want XML for HATEOAS rendering via XSLT but that only comes into play later. The current effort is will have all data in one file so no "H" in HATEOS, yet.
 
-http://www.humanitarianresponse.info/applications/data
+## Previous work<a name='#revious-work'></a>
+- CODs/FODs  Common Operational Datasets/ Fundamental Operational Datasets
+- http://www.humanitarianresponse.info/applications/data
+- https://www.mapbox.com/blog/introducing-the-surface-api/  
 
-## OSM HOT
-http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Tags
-This does not seem to have outbreak data.
+### Simon Johnson
+This has to be paid high attention. This is exactly what I want to standardize.
 
-## #HXL
-http://hxlstandard.org/
-Certainly for the CSV, what about the JSON, and even the abstract model?
-
-http://hxlstandard.org/standard/dictionary/  
-- #crisis	Crisis description
-- #data_lnk	Data origin link
-- #lat_deg	Latitude
-- #lon_deg	Longitude
-
-But no outbreak timeline data  
-http://www.humanitarianinnovation.org/blog/UNOCHA/HXL-Reaches-Alpha
-
-http://simonbjohnson.github.io/HXL-Lat-Long-Mapper/
-
-## UN OCHA ReliefWeb APIs
-These are JSON via HTTP URLs.
-- http://reliefweb.int/help/api
-- http://reliefweb.int/help/api/advanced
-- [the API field](http://reliefweb.int/help/api/field-definitions) do not have fields for epidemic tracking details like "cases supsected in period XYZ."
-
-Basically it looks the ReliefWeb APIs are not really an overlap. Maybe the country codes...
-
-## Simon Johnson
 For [The Ebola Timeline Map](http://simonbjohnson.github.io/Ebola-Timeline-Map/) he used JSON. 
 
 [totalCasesAndDeaths.js](http://simonbjohnson.github.io/Ebola-Timeline-Map/data/totalCasesAndDeaths.js):  
@@ -138,5 +127,32 @@ var regionCases = [
     {"Region":"GIN001002","Cases":"0"},	
     ...
 ```
+
+### OSM HOT
+http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Tags
+This does not seem to have outbreak data.
+
+### #HXL
+http://hxlstandard.org/
+Certainly for the CSV, what about the JSON, and even the abstract model?
+
+http://hxlstandard.org/standard/dictionary/  
+- #crisis	Crisis description
+- #data_lnk	Data origin link
+- #lat_deg	Latitude
+- #lon_deg	Longitude
+
+But no outbreak timeline data  
+http://www.humanitarianinnovation.org/blog/UNOCHA/HXL-Reaches-Alpha
+
+http://simonbjohnson.github.io/HXL-Lat-Long-Mapper/
+
+### UN OCHA ReliefWeb APIs
+These are JSON via HTTP URLs.
+- http://reliefweb.int/help/api
+- http://reliefweb.int/help/api/advanced
+- [the API field](http://reliefweb.int/help/api/field-definitions) do not have fields for epidemic tracking details like "cases supsected in period XYZ."
+
+Basically it looks the ReliefWeb APIs are not really an overlap. Maybe the country codes...
 
 

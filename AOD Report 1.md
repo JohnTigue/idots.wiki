@@ -23,6 +23,7 @@ Usable data was widely available by mid 2014-10. Sources are cataloged in this w
 
 2. Currently, [The UN's OCHA ROWCA](http://www.unocha.org/ochain/2010/rowca.html) is updated a quality dataset on [the UN OCHA Humanitarian Data Exchange (HDX)](https://data.hdx.rwlabs.org/dataset/rowca-ebola-cases). This dataset is getting widely used, for example see [the New York Times' ebola visualization](http://www.nytimes.com/interactive/2014/07/31/world/africa/ebola-virus-outbreak-qa.html). (The Ebola Data Jam also [found this dataset](http://eboladata.org/dataset/sub-national-time-series-data-ebola-cases-and-deaths-guinea-liberia-sierra-leone-nigeria-and).)
 
+3. On 2014-11-12 HDX blogged about [API experimentation](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/#more-1731).
 Once the data was available high quality ebola outbreak visualizations proliferated, as evidence by [[this wiki's gallery|Gallery of Visualizations]].
 
 ## Analysis<a name='analysis'></a>

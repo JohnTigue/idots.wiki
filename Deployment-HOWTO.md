@@ -8,10 +8,16 @@ Config/deploy related information i.e. client things.
 - [ ] how to add a data URL to the dropdown in the UI
 - [ ] how to specify as an URL param
 
+### Map control
+- what part of the world to show
+  - globe
+  - West Africa
+  - specific country(ies)
+- panable?
+- zoomable?
 ### UI configs
 - icons
 - CSS and that ilk.
-
 
 ## Server issues
 **TBD**

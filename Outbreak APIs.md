@@ -103,9 +103,14 @@ D3.js can read XML:
 "Upcasting" from JSON to XML is pretty straight forward. XML --> JSON is where things can get sticky. So, by focusing on JSON first, XML will be easy. But I want XML for HATEOAS rendering via XSLT but that only comes into play later. The current effort is will have all data in one file so no "H" in HATEOS, yet.
 
 ## Previous work<a name='#revious-work'></a>
+### Inbox
 - CODs/FODs  Common Operational Datasets/ Fundamental Operational Datasets
 - http://www.humanitarianresponse.info/applications/data
 - https://www.mapbox.com/blog/introducing-the-surface-api/  
+
+### HDX
+On 2014-11-12 CJ Hendrix blogged about API experiments going on at HDX:  
+http://docs.hdx.rwlabs.org/an-api-for-ebola-data/#more-1731
 
 ### Simon Johnson
 This has to be paid high attention. This is exactly what I want to standardize.

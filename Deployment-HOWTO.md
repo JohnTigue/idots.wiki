@@ -1,4 +1,4 @@
-# Configuring EbolaMapper's data source
+## Configuring EbolaMapper's data source
 **TBD [issue #3](https://github.com/JohnTigue/EbolaMapper/issues/3)**
 
 ## Widget congifs

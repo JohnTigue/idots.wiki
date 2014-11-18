@@ -11,6 +11,8 @@ So, with the above in mind,we need to find open datasets and format them via Web
 This page is the main jumping off hub to discovered datasets and lists of datasets. This is also where to find links to this project's analysis of said datasets, on other pages of this wiki
 
 ## Global outbreak datasets
+(**TBD** The above info should be put into a table, but probably after the Ebola Data Jam and data.gov lists are merged and licensing is worked out.)
+
 1. The Humanitarian Data Exchange  
 https://data.hdx.rwlabs.org/dataset/rowca-ebola-cases  
 License: public domain
@@ -24,21 +26,23 @@ On 2014-10-16 [Hans Rosling tweeted](https://twitter.com/HansRosling/status/5229
 > "The Un data on the Ebola epidemic is now freely available on the Internet"  
 The link goes to the [DataMarket blog](https://blog.datamarket.com/2014/10/15/ebola-data-on-datamarket/)
 
-3. Ebola Data Jam  
+3. Gapminders list  
+[List of datasources on the Web](https://docs.google.com/document/d/1heaGh57rLNxvuvgBrnrlu1HKUy6oVqJQBKoSkOgSCFg/edit) (a Google Doc)
+
+4. Ebola Data Jam  
 http://eboladata.org/dataset  
 Analysis can be found on this wiki's page, [[Datasets from Data Jam]]  
 License: 14 sources there, not sure about all their licenses.
 
-4. data.gov  
+5. data.gov  
 https://catalog.data.gov/dataset?q=ebola  
 License: many hits there, need to sort through the licensing.
 No analysis of this search result yet but a quick glance leads one to think there is significant overlap with what the eboladata.org effort has curated.
 
-5. "That" spreadsheet  
+6. Another spreadsheet  
 [A spreadsheet of ebola outbreak data](https://docs.google.com/spreadsheets/d/1t-CA4FCupjXDC6rM5_aKCd_LnpO0MwPd1PCrNxwiYoM)  
-During the Reconstructors roundtable hangout Claudia Williams of the White House mentioned a Google Docs spreadsheet with ebola outbreak data and the URLs the data came from. I think this is the one.
-
-**TBD** The above info should be put into a table, but probably after the Ebola Data Jam and data.gov lists are merged and licensing is worked out.
+This one was found via http://www.reddit.com/r/ebola
+ 
 
 ## By Country
 ### Liberia

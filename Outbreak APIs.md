@@ -19,6 +19,8 @@ This is the abstract model for the data. This abstract model can be represented 
 **TBD** [Issue #8: Define abstract data model, map it to JSON, CSV, etc.](https://github.com/JohnTigue/EbolaMapper/issues/8)
  
 ### Metadata
+In some cases this information will be shown to end users, in titles and graph keys.
+- Title
 - Disease name
 - ID (could be an URL) of data source
 - Data license

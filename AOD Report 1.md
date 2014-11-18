@@ -2,7 +2,7 @@ This report was prepared by [John Tigue](https://www.linkedin.com/in/johntigue) 
 
 This document is a page in a github.com hosted wiki. Github is **the** Website where programmers share and collaborate on source code. In this case the code is called EbolaMapper. 
 
-This document reports on my surveying the state of publicly available Web mappings of the ebola outbreak of 2014, and the data behind those visualization. It also serves as an introduction to the EbolaMapper open source software, the creation of which was motivated by the conclusions of the research.
+This document surveys the state of Web visualizations of the ebola outbreak of 2014, and the data behind those visualization. It also serves as an introduction to the EbolaMapper open source software, the creation of which was motivated by the conclusions of the situation analysis.
 
 ## Table of contents
 - [Survey of the Web's ebola 2014 outbreak data and visualizations](#survey)
@@ -17,7 +17,7 @@ This document reports on my surveying the state of publicly available Web mappin
 ## Survey results<a name='survey'></a>
 The good news is that since our previous meeting, [the Africa Open Data conference call of 2014-11-07](http://www.meetup.com/Africa-Open-Data/events/210071892/), the Web's availability of quality ebola outbreak visualizations has increased significantly. See this wiki's [[Gallery of Visualizations]] for many examples.
 
-Usable data was widely available by mid 2014-10.  
+Usable data was widely available by mid 2014-10. Sources are cataloged in this wiki's page, [[Datasets on the Web]]. Notable examples: 
 
 1. On [2014-10-16 Hans Rosling tweeted](https://twitter.com/HansRosling/status/522906648638418944), "The UN data on the Ebola epidemic is now freely available on the Internet" (data which seems to be based on one of the [[datasets cataloged by the Ebola Data Jam|Datasets from Data Jam]] of 2014-10-18, specifically [Caitlin Rivers' GitHub](http://eboladata.org/dataset/caitlin-rivers-github)).  
 

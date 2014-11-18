@@ -26,8 +26,9 @@ On 2014-10-16 [Hans Rosling tweeted](https://twitter.com/HansRosling/status/5229
 > "The Un data on the Ebola epidemic is now freely available on the Internet"  
 The link goes to the [DataMarket blog](https://blog.datamarket.com/2014/10/15/ebola-data-on-datamarket/)
 
-3. Gapminders list  
-[List of datasources on the Web](https://docs.google.com/document/d/1heaGh57rLNxvuvgBrnrlu1HKUy6oVqJQBKoSkOgSCFg/edit) (a Google Doc)
+3. Gapminder's list  
+[List of datasources on the Web](https://docs.google.com/document/d/1heaGh57rLNxvuvgBrnrlu1HKUy6oVqJQBKoSkOgSCFg/edit) (a Google Doc)  
+They also maintain [a calendar of report release dates](https://www.google.com/calendar/embed?src=gapminder.org_9juis638146ec8q16297gugedg@group.calendar.google.com&ctz=Europe/Stockholm)
 
 4. Ebola Data Jam  
 http://eboladata.org/dataset  
@@ -39,7 +40,7 @@ https://catalog.data.gov/dataset?q=ebola
 License: many hits there, need to sort through the licensing.
 No analysis of this search result yet but a quick glance leads one to think there is significant overlap with what the eboladata.org effort has curated.
 
-6. Another spreadsheet  
+6. Another GoogleDoc spreadsheet  
 [A spreadsheet of ebola outbreak data](https://docs.google.com/spreadsheets/d/1t-CA4FCupjXDC6rM5_aKCd_LnpO0MwPd1PCrNxwiYoM)  
 This one was found via http://www.reddit.com/r/ebola
  

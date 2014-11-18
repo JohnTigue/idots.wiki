@@ -4,7 +4,17 @@ This document is a page in a github.com hosted wiki. Github is **the** Website w
 
 This document reports on my surveying the state of publicly available Web mappings of the ebola outbreak of 2014, and the data behind those visualization. It also serves as an introduction to the EbolaMapper open source software, the creation of which was motivated by the conclusions of the research.
 
-## Survey results
+## Table of contents
+- [Survey of the Web's ebola 2014 outbreak data and visualizations](#survey)
+- [Analysis of the situation](#analysis)
+- [Actions items](#action-items)
+  - [Define Outbreak APIs](#apis) 
+  - [Develop open source visualizations](#code)
+  - [Apply these tools to the current ebola outbreak](#ebola-mapper)
+  - [Promote diffusion of the innovation](#diffuse-innovation)
+
+
+## Survey results<a name='survey'></a>
 The good news is that since our previous meeting, [the Africa Open Data conference call of 2014-11-07](http://www.meetup.com/Africa-Open-Data/events/210071892/), the Web's availability of quality ebola outbreak visualizations has increased significantly. See this wiki's [[Gallery of Visualizations]] for many examples.
 
 Usable data was widely available by mid 2014-10.  
@@ -15,8 +25,7 @@ Usable data was widely available by mid 2014-10.
 
 Once the data was available high quality ebola outbreak visualizations proliferated, as evidence by [[this wiki's gallery|Gallery of Visualizations]].
 
-## Analysis
-
+## Analysis<a name='analysis'></a>
 In researching this topic it became clear that there is a serious problem with getting outbreak data publicly available and visualized early in an emergency. This seems like a perfect situation for open source code reading open data through some simple APIs. Defining APIs and writing software is what I do in my professional life. So, I have started this outbreak mapping open source project.
 
  and software repository provide analysis of Web visualizations of the Ebola 2014 outbreak and, in response, software which is hoped will accelerate the diffusion across the Web of high-quality visualizations of the 2014 Ebola Outbreak and, arguably more valuably, prepare for quickly visualizing future outbreaks. 

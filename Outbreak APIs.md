@@ -1,5 +1,6 @@
 Anything?
-https://www.mapbox.com/blog/introducing-the-surface-api/
+https://www.mapbox.com/blog/introducing-the-surface-api/  
+[ICCM 2014 - Open Data Collaboration - SOS](https://docs.google.com/document/d/14y74wvgALLeU7mI4zKhoUV_2lvtJMQ9i2wzW5LnphXE/edit#heading=h.5loyp2snqk9p)
 
 There may well be a need for a new API for epidemic outbreak tracking. At the very least, this project's tools need a simple API to move forward.
 

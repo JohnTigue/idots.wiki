@@ -31,19 +31,22 @@ They also maintain [a calendar of report release dates](https://www.google.com/c
 This one was found via http://www.reddit.com/r/ebola
 
 ## Repositories <a name='#repositories'></a>
-These repositories currently have ebola outbreak data but not real data rich usable APIs, yet. The first two are most important, as I believe they will be the two first place to deploy the [[Outbreak APIs]] due to their current activity in the ebola response.
+These repositories currently have ebola outbreak data but not real data rich usable APIs, yet. The first two are the most important, as I believe they will be the two first place to deploy the [[Outbreak APIs]] due to their current activity in the ebola response.
 
 1. The Humanitarian Data Exchange (HDX)  
 https://data.hdx.rwlabs.org  
 There are many datasets on HDX but the one that needs to be paid attention to is:   https://data.hdx.rwlabs.org/dataset/rowca-ebola-cases  
 License: public domain  
+<br/>
 This is the first quality data JFT found. "Quality" means good enough to feed to a visualizer. This is a Excell file (XSLX). On 2014-11-14, JFT downloaded this and used it for development purposes.
+<br/>  
+As of 2014-11-12 they have started [experimenting with APIs](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/) but they are just topline summaries, not the nitty-gritty that is is Outbreak APIs. 
+<br/>
 > Methodology: Compilation of figures released by various sources including the WHO, national health ministries and other sources.
-> Caveats / Comments: Dataset compiled manually. Links to the original sources are in each record of the dataset.
+> Caveats / Comments: Dataset compiled manually. Links to the original sources are in each record of the dataset.  
 
-2. Open Humanitarian Data Repository (OHDR)
-http://ohdr.nethope.opendata.arcgis.com/
-This is a project of NetHope(http://nethope.org/) so I expect to have APIs there soon, hopefully [[Outbreak APIs]] will be part of it. As of 2014-11-12 they have started [experimenting with APIs](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/) but they are just topline summaries, not the nitty-gritty that is is Outbreak APIs. I am in contact with them to make this happen.
+2. Open Humanitarian Data Repository (OHDR)  
+See [[OHDR repository]]
 
 3. Ebola Data Jam  
 http://eboladata.org/dataset  

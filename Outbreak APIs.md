@@ -128,6 +128,8 @@ This is a high level API which does not cover the information modeled in this Ou
     Appeal Coverage  
     Currently Affected Countries  
 
+Here is [an example](https://data.hdx.rwlabs.org/dataset/topline-ebola-outbreak-figures/resource/a02903a9-022b-4047-bbb5-45127b591c85). Look for the "DATA API" button.
+
 ### Simon Johnson
 This has to be paid high attention. This is exactly what I want to standardize.
 

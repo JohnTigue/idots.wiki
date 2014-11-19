@@ -1,4 +1,4 @@
-This page is a collection of ebola outbreak visualizations found on the Web. All visualizations listed on this page are **not** based on **EbolaMapper**. For visualizations based on **EbolaMapper** see [[Gallery of EbolaMapper visualizations]].
+This page is a collection of ebola outbreak visualizations found on the Web. All visualizations listed on this page are **not** based on **EbolaMapper**. For visualizations based on **EbolaMapper** see [[Gallery of EbolaMapper Visualizations]].
 
 # Organization
 This gallery is broken down to three sections according to interactivity.

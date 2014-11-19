@@ -109,7 +109,13 @@ D3.js can read XML:
 
 "Upcasting" from JSON to XML is pretty straight forward. XML --> JSON is where things can get sticky. So, by focusing on JSON first, XML will be easy. But I want XML for HATEOAS rendering via XSLT but that only comes into play later. The current effort is will have all data in one file so no "H" in HATEOS, yet.
 
+Relevant:
+- https://www.npmjs.org/package/js2xmlparser
+- https://www.npmjs.org/package/xml2js
+
 ## Previous work<a name='#revious-work'></a>
+See [issue #18](https://github.com/JohnTigue/EbolaMapper/issues/18) regarding proxying any JSON through Outbreak APIs.
+
 ### Inbox
 - CODs/FODs  Common Operational Datasets/ Fundamental Operational Datasets
 - http://www.humanitarianresponse.info/applications/data

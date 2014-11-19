@@ -12,6 +12,6 @@ As seen in: https://github.com/luiscape/hdxscraper-brc-health-facilities/blob/ma
 See [[Other Coders]] for more on him.
 
 # Future
-So, hopefully we can just use their work for a while. But in the end there should be some core, highly typed data repositories ([[HDX]] and [[OHDR]] will probably be first) where data has passed through acquisition and cleaning, certified by some data lint checker (which can be used solo for devs testing data they generate).
+So, hopefully we can just use their work for a while. But in the end there should be some core, highly typed data repositories ([[HDX|HDX Repository]] and [[OHDR|OHDR Repository]] will probably be first) where data has passed through acquisition and cleaning, certified by some data lint checker (which can be used solo for devs testing data they generate).
 
 This will need to be addressed... [Issue #11](https://github.com/JohnTigue/EbolaMapper/issues/11)

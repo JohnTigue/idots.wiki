@@ -34,16 +34,7 @@ This one was found via http://www.reddit.com/r/ebola
 These repositories currently have ebola outbreak data but not real data rich usable APIs, yet. The first two are the most important, as I believe they will be the two first place to deploy the [[Outbreak APIs]] due to their current activity in the ebola response.
 
 1. The Humanitarian Data Exchange (HDX)  
-https://data.hdx.rwlabs.org  
-There are many datasets on HDX but the one that needs to be paid attention to is:   https://data.hdx.rwlabs.org/dataset/rowca-ebola-cases  
-License: public domain  
-<br/>
-This is the first quality data JFT found. "Quality" means good enough to feed to a visualizer. This is a Excell file (XSLX). On 2014-11-14, JFT downloaded this and used it for development purposes.
-<br/>  
-As of 2014-11-12 they have started [experimenting with APIs](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/) but they are just topline summaries, not the nitty-gritty that is is Outbreak APIs. 
-<br/>
-> Methodology: Compilation of figures released by various sources including the WHO, national health ministries and other sources.
-> Caveats / Comments: Dataset compiled manually. Links to the original sources are in each record of the dataset.  
+See [[HDX repository]]
 
 2. Open Humanitarian Data Repository (OHDR)  
 See [[OHDR repository]]

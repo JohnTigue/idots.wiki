@@ -1,5 +1,14 @@
-# Motivation
-The goal of this **EbolaMapper** project is to have open source code (Apache 2.0 licensed) which can interactively visualize ebola outbreak data (and, later, other epidemics) in Web browsers. By definition, folks are free to do whatever they like with Apache 2.0 licensed code. For example, say, a national health ministry wishes to visualize their private info: they can deploy **EbolaMapper** privately and knock themselves out, it's no one else's business. 
+This page is a catalog of ebola outbreak data on the Web. It is broken down into four types.
+
+1. [Datasets](#datasets): random PDFs, HTML Web pages, CSV file, and other not-so-structured resources
+2. Data catalogs(#catalogs): human readable documents which are collections of known URLs at which ebola outbreak numbers are available
+3. Data repositories(#repositories): Web sites where multiple ebola datasets can be found.
+4. Data via APIs(#api-feeds): this is what has to happen. 
+
+This project is essentially the only known source for #4 at this time, although if one hacks into some of the visualizations on the Web one can find [a few tidbits here and there](https://github.com/JohnTigue/EbolaMapper/wiki/Outbreak-APIs#previous-work).
+
+## Motivation
+The goal of this **EbolaMapper** project is to have open source code (Apache 2.0 licensed) which can interactively visualize ebola outbreak data (and, during future crises, other epidemic outbreaks) in Web browsers. By definition, folks are free to do whatever they like with Apache 2.0 licensed code. For example, say, a national health ministry wishes to visualize their private info: they can deploy **EbolaMapper** privately and knock themselves out, it's no one else's business. 
 
 On the other hand, [Ebolalobe](http://ebolalobe.com) will host [open data](http://en.wikipedia.org/wiki/Open_data) (a.k.a. essentially public domain) feeds of ebola outbreak data via [[Web service APIs|EpiData APIs]]. That data will be available for anyone to do with as they wish. 
 
@@ -7,10 +16,14 @@ Ebolalobe will also have demos of **EbolaMapper**. Those demos will read from th
 
 So, with the above in mind,we need to find open datasets and format them via Web service APIs such that **EbolaMapper** can read them. 
 
-# Datasets
+## Data feeds at repositories
+The goal of this project is that this information be available via APIs.
+
+
+## Datasets
 This page is the main jumping off hub to discovered datasets and lists of datasets. This is also where to find links to this project's analysis of said datasets, on other pages of this wiki
 
-## Global outbreak datasets
+### Global outbreak datasets
 (**TBD** The above info should be put into a table, but probably after the Ebola Data Jam and data.gov lists are merged and licensing is worked out.)
 
 1. The Humanitarian Data Exchange  
@@ -43,10 +56,9 @@ No analysis of this search result yet but a quick glance leads one to think ther
 6. Another GoogleDoc spreadsheet  
 [A spreadsheet of ebola outbreak data](https://docs.google.com/spreadsheets/d/1t-CA4FCupjXDC6rM5_aKCd_LnpO0MwPd1PCrNxwiYoM)  
 This one was found via http://www.reddit.com/r/ebola
- 
 
-## By Country
-### Liberia
+### By Country
+#### Liberia
 1. [ebolainliberia.org](http://ebolainliberia.org/dashboard.html)  
 Datafeed URL: http://ebolainliberia.org/data/export_main_weekly.json  
 **This is very good work** This is an excellent template for how this should be done. 

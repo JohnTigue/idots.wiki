@@ -1,6 +1,6 @@
 Anything? [ICCM 2014 - Open Data Collaboration - SOS](https://docs.google.com/document/d/14y74wvgALLeU7mI4zKhoUV_2lvtJMQ9i2wzW5LnphXE/edit#heading=h.5loyp2snqk9p)
 
-## What is this?
+## Introduction
 Outbreak API is as simple as what the name implies: an API for the timeline of an outbreak. The core data model is:
 - a sequence of periods of time
 - Each period has a list of locations (each an area ID or Lat+Long coords) 
@@ -12,6 +12,13 @@ There are other aspects of crisis response. Some have APIs and some do not. This
 There may well be a need for a new API for epidemic outbreak tracking. At the very least, this project's tools need a simple API to move forward.
 
 If there are any relevant APIs which already exist and here the wheel is being reinvented, no big problem: the model is so simple that migrating to any pre-existing API will be trivial. [A survey of similar but seemingly not quite relevant APIs](#previous-work) is at the end of this page.
+
+## Requirements
+- Be cache friendly, ensured by being static files.
+- Work offline via HTML5 Offline and file:// URLs loading from, say, USB sticks.
+  - APIs can be expressed as static files.
+  - For simple cases, full data must be in a single file.
+  - For more complex cases (multiple files/ HTTP Resources) a HATEOAS XML formatted interlink API with associated XSL stylesheet enabling navigating the data via a Web browsers. 
 
 ## Abstract data model
 This is the abstract model for the data. This abstract model can be represented in files in different formats. See the next section if you just want to see examples in a specific format and go from there.

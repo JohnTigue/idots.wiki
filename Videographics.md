@@ -1,4 +1,4 @@
-Videographics is simply a fancy word for someone talking over graphics, preferably with dynamic and interesting motion. A videographic can be as simple as a recorded screencast.
+Videographics is simply a fancy word for video recording of someone talking over graphics, preferably with dynamic and interesting motion. A videographic can be as simple as a recorded screencast.
 
 The Economist does a great job of this. Those "live charts," as they call them ([e.g.](https://www.youtube.com/watch?v=WMyFNPIG_hQ)), sure look like D3. I might be wrong but nonetheless the live charts could be implemented in D3 is the point. You can check out more of their work on [The Economist's Videographics YouTube playlist](https://www.youtube.com/playlist?list=PL800D5CBC2E5E1AE4). 
 

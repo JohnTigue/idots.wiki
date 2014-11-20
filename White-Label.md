@@ -1,3 +1,6 @@
+see [[Deployment HOWTO]]
+
+
 EbolaMapper is a [White label product](http://en.wikipedia.org/wiki/White-label_product) i.e. it is designed to be easily "branded" and styled by deployers.
 
 How to Style via CSS

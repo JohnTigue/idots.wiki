@@ -18,3 +18,5 @@ On 2014-11-14, JFT downloaded this and used it for development purposes.
 
 See Issues #6 through #9 for more details.
 
+
+https://data.hdx.rwlabs.org/dataset/evd-cases-by-district

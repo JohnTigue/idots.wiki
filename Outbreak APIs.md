@@ -75,8 +75,12 @@ This is the data format for outbreak info that **EbolaMapper** can read.
 
 - Times, dates, and periods are formatted according to the W3C's ISO8601 profile, [NOTE-datetime](http://www.w3.org/TR/NOTE-datetime). Here's an [overview](http://www.cl.cam.ac.uk/~mgk25/iso-time.html).
 
+### JSON
+JSON is JavaScript Object Notation. JSON is the default, de facto format for Web services.
+#### JSON examples
+
 ### CSV
-Why? The most important reason is to make it easy for users to deploy. Humanitarians seem to be into their spreadsheets. With spreadsheet apps it is easy to export to CSV.
+Why? The most important reason is to make it easy for users to deploy. Humanitarians seem to be into their spreadsheets. With spreadsheet apps it is easy to export to CSV. With a CSV reading **EbolaMapper** humanitarians could more easily make compelling visualization they could put on the Web to raise the alarm earlier.
 
 Some of the humanitarian folks have already done the work of compiling outbreak data into CSV files. So, this is the easiest way for many folks to feed data to **EbolaMapper**. 
 
@@ -84,21 +88,19 @@ The info needed to model an outbreak is rather simple and CSV suffices i.e. a si
 
 D3.js has CSV reading capability built-in. 
 
+[jsonv.sh](https://github.com/archan937/jsonv.sh) A Bash command line tool for converting JSON to CSV will come in handy for taking a JSON file and dumping to CSV for testing.
+
 [D3 assumes](https://github.com/mbostock/d3/wiki/CSV) that CSV data will comply with [IEFT RFC 4180](http://tools.ietf.org/html/rfc4180) Common Format and MIME Type for Comma-Separated Values (CSV) Files.
 
 - [ ] Relevant issue which should be tested via a naive tester trying to deploy **EbolaMapper** [Issue #6](https://github.com/JohnTigue/EbolaMapper/issues/6)
 
-#### How to structure the CSV file
+#### How to structure a CSV file
 **TBD [Issue #7](https://github.com/JohnTigue/EbolaMapper/issues/7)**
 Surely #HXL belongs in here.  
 a HXL demo: http://demo.hxlstandard.org/data/sbtf-lbr-health/map?tag=loc&org=sc-uk
 
 #### CSV examples
 **TBD**
-
-### JSON
-JSON is JavaScript Object Notation. JSON is the default format for Web services.
-#### JSON examples
 
 ### XML
 Why? One would expect this format to come out of the WHO data stores but none was found.

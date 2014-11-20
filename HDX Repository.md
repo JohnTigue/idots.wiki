@@ -1,8 +1,13 @@
 [The Humanitarian Data Exchange](https://data.hdx.rwlabs.org/) (HDX) is **the** place to pay attention to for ebola outbreak data. See [the HDX ebola dashboard](https://data.hdx.rwlabs.org/ebola) for proof.
 
+There are many datasets on HDX, not all of which are related to the ebola outbreak. This page focuses on some of the ebola datasets.
+
+2014-11-20: still need to deal with keeping data for **EbolaMapper** fresh. Seee [#9](https://github.com/JohnTigue/EbolaMapper/issues/9) and [#18](https://github.com/JohnTigue/EbolaMapper/issues/18)
+
 (Seems that HDX may be [a highly customized instance of CKAN](https://github.com/luiscape/hdx-datastorer-ebola-cases/blob/master/code/update-resource.py).)
 
-There are many datasets on HDX, not all of which are related to the ebola outbreak, but the one that needs to be paid attention to is:  
+### Sub-national time series data on Ebola cases and deaths
+This one that needs to be paid attention to is:  
 https://data.hdx.rwlabs.org/dataset/rowca-ebola-cases  
 License: public domain  
 > Sub-national time series data on Ebola cases and deaths in Guinea, Liberia, Sierra Leone, Nigeria, Senegal and Mali since March 2014
@@ -16,7 +21,8 @@ As of 2014-11-12 they have started [experimenting with APIs](http://docs.hdx.rwl
 
 On 2014-11-14, JFT downloaded this and used it for development purposes.
 
-See Issues #6 through #9 for more details.
-
-
+### EVD Cases by district
 https://data.hdx.rwlabs.org/dataset/evd-cases-by-district
+>This data is made available from the WHO - Global Health Observatory. Data on new probable and confirmed cases by epi week and district. There is a file for each country Liberia, Sierra Leone, and Guinea.
+All the data from the countries can be found at http://apps.who.int/gho/data/node.ebola-sitrep.ebola-country?lang=en
+There are 2 values for each district. One is from the Ministry of Health SitRep. The other is from the patient database maintained in country. There is latency in getting the patient database is updated therefore the numbers are lower in the latest weeks.

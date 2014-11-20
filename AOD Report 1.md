@@ -7,7 +7,7 @@ This document surveys the state of Web visualizations of the ebola outbreak of 2
 ## Table of contents
 - [Survey of the Web's ebola 2014 outbreak data and visualizations](#survey)
 - [Analysis of the situation](#analysis)
-- [Actions items](#action-items)
+- [Conclusion](#conclusion)
   - [Define Outbreak APIs](#apis) 
   - [Develop open source visualizations](#code)
   - [Apply these tools to the current ebola outbreak](#ebola-mapper)
@@ -97,16 +97,12 @@ Note that these type of tools can work without a network connection (for example
 
 Clearly, one D3.js coder (such as Simon) can work wonders once they have high quality data to work with. If such dashboard widgets were made freely available, then in the future a "script kiddie" could put up a dashboard in a few hours.
  
-# Quick tour of this repository
-1. one
-2. two
-3. three
-4. [[Analysis of the datasets collected by the Ebola Data Jam|Datasets from Data Jam]]
-
+## Conclusion <a href='conclusion'></a>
+ 
 #Jump in!
 So, if this sounds interesting to you please jump in and help with this open source project. All skills, technical or not, can be brought to bear.
 
-Most information is in this project's wiki. (For example, this page is in the wiki):  
+Most information is in this project's wiki (of which this page is a member):  
 https://github.com/JohnTigue/EbolaMapper/wiki
 
 If you do want to jump in and get involved:  

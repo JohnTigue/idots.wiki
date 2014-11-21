@@ -48,7 +48,7 @@ License: many hits there, need to sort through the licensing.
 No analysis of this search result yet but a quick glance leads one to think there is significant overlap with what the eboladata.org effort has curated.
  
 ## API feeds<a name='#api-feeds'></a>
-There are a very few, about four, instances of Ebola2014 data available in any form that could be called an API. CSV is being excluded from this definition, even though it could be argued, especially in light of standards like #HXL but that is not known to have been used on Ebola2014 data.
+There are a very few, about four, instances of Ebola2014 data available in any form that could be called an API. CSV is being excluded from this definition, even though its inclusion could be argued, especially in light of standards like #HXL. No use of #HXL for Ebola2014 data is known of.
 
 Since before this project there was no API for outbreak data, the instances of ebola-outbreak-data-in-JSON that have been found have simply been JSON quickly banged out for the purposes of getting the data from one server to one client. Let us call this a "private API." These bits of JSON served their one-time purposes.
 

@@ -1,4 +1,4 @@
-This is the wiki for **EbolaMapper**, a collection of open source Web page widgets and related tools for visualizing the ebola outbreak. This project also defines [[Outbreak APIs]] which are critical for software to efficiently deal with outbreak data. 
+This is the wiki for **EbolaMapper**, a collection of open source Web page widgets and related tools for visualizing the ebola outbreak. This project also defines [[Outbreak API]] which are critical for software to efficiently deal with outbreak data. 
 
 The project has been mindfully designed with an eye for multiple use, that is there is nothing ebola specific under the hood. As such the software will be at the ready for the next outbreak which will happen within three or four year (according to folks who know about such things). Hopefully this will help accelerate the crisis response next time.
 
@@ -25,9 +25,9 @@ Note: these tools were initially developed for the West Africa Ebola Outbreak of
 # Goals
 **EbolaMapper** is the proof-of-concept, front-end, Web browser-based, white label widget for [single page apps](http://en.wikipedia.org/wiki/Single-page_application) (optionally iframe embeddable) that can read and visualize outbreak data found on the Web. 
 
-Turns out a major task of **EbolaMapper** project is to define [[Outbreak APIs], curate some outbreak data, and the provide/host the data as a Web service. 
+Turns out a major task of **EbolaMapper** project is to define [[Outbreak API], curate some outbreak data, and the provide/host the data as a Web service. 
 
-**EbolaMapper** initially was a tool for validating the data from the Web service APIs. It is also intended demonstrate multiple world-class visualizations of ebola outbreak data; it is not just supposed to be some lame, minimal proof-of-concept. It is intended to be the very best of its breed. That is to say the global Web game on epidemic visualization needs to be seriously stepped up and **EbolaMapper** is intended to be the pace car. 
+**EbolaMapper** initially was a tool for validating the data from the Web service Outbreak API. It is also intended demonstrate multiple world-class visualizations of ebola outbreak data; it is not just supposed to be some lame, minimal proof-of-concept. It is intended to be the very best of its breed. That is to say the global Web game on epidemic visualization needs to be seriously stepped up and **EbolaMapper** is intended to be the pace car. 
 
 There are many ebola visualization but very, very few that can be considered excellent, and of those none are open source code that reads open data. When **EbolaMapper** has been deployed on multiple Web sites (white labeled, locally styled, without any credit given to this **EbolaMapper** project) then this effort can be considered a success. Further success will be evidenced by a speedier engagement of the world during future outbreaks. i.e. this should not be a one-off ebola specific project. (In the parlance of the medical governmental types this should be "multi-use".)
 

@@ -9,13 +9,11 @@ Anything? [ICCM 2014 - Open Data Collaboration - SOS](https://docs.google.com/do
     - [Cases](#cases)
     - [Locations](#locations)
 - [Formats](#formats)
-- [Previous work](#previous-work)
-  - [HDX](#hdx)
-  - [Simon Johnson](#simon-johnson)
-  - [Liberia's site](#Liberias-site)
-  - [OSM HOT](#osm-hot)
-  - [#HXL](#hxl)
-  - [UN OCHA ReliefWeb APIs](#un-ocha-reliefweb-apis)
+- [Related standards](#re-work)
+  - [Non Ebola2104 JSON info](#previous-non-json
+    - [OSM HOT](#osm-hot)
+    - [#HXL](#hxl)
+    - [UN OCHA ReliefWeb APIs](#un-ocha-reliefweb-apis)
   
 ## Introduction
 Outbreak API is as simple as what the name implies: an API for the timeline of an outbreak. The core data model is:
@@ -32,7 +30,10 @@ If there are any relevant APIs which already exist and here the wheel is being r
 
 ## Requirements
 - Be cache friendly, ensured by being static files.
-- Work offline via HTML5 Offline and file:// URLs loading from, say, USB sticks.
+- Work via file:// URLs
+  - This is so that that viewers, e.g.  **EbolaMapper**, can be distributed via, say, USB sticks.
+  - Therefore, fetching Outbreak API data via HTTP GET with URL query terms would violate this requirement. An example that fails this requirement: `example.com/outbreak-apis**?country=liberia**` 
+- Work offline via HTML5 Offline and 
   - APIs can be expressed as static files.
   - For simple cases, full data must be in a single file.
   - For more complex cases (multiple files/ HTTP Resources) a HATEOAS XML formatted interlink API with associated XSL stylesheet enabling navigating the data via a Web browsers. (For V1, there is an explicit design goal that the entire info on an outbreak be fetchable via a single HTTP GET on one resource, so HATEOAS is not an issue, and perhaps we will not even go there see [Understand Hypermedia application state and why you probably shouldn’t use it](http://mark-kirby.co.uk/2013/creating-a-true-rest-api/).
@@ -101,11 +102,12 @@ No totals initially as that is unnecessarily complicated. Totals are simply deri
 These are the "classes" that map one to one with abstract model defined above.
 
 ### Backwards compatibility
-This code can currently read from the non-standard JSON files on the Web that are being used to represent the Ebola2014 outbreak. This was only done to prove the reusability of the model to hopefully encourage the adoption of the Outbreak APIs by the three known cases:
+**EbolaMapper** can currently read from a few non Outbreak API JSON feeds of Ebola2014 data that are on the Web. This was only simply to prove the reusability of the JavaScript object model and to hopefully encourage the adoption of the Outbreak APIs by the three known cases:
 - Johnson
 - HDX
 - ebolainliberia.org
 
+Do not expect that to continue to work moving forward (read: deprecated). For details see [[JSON Ebola2014 Data Found on the Web]].
 
 ### Examples
 var anOutbreak = new Outbreak();
@@ -121,11 +123,14 @@ This is the data format for outbreak info that **EbolaMapper** can read. These a
 ### JSON
 JSON is JavaScript Object Notation. JSON is the default, de facto format for Web services.
 
-Note that there is a design requirement in V1 of this API that all information be fetchable via a single HTTP Request/Response i.e. the number of HTTP Resources required to acquire the full info set is one. This is to ensure simplicity of deployment, especially for situations where clients, **EbolaMapper** for example, are distributed via USB sticks for remote locations without any network connectivity. So, yes, this could be used as a RESTful API interface, and in the case of http://outbreakapis.com served data that is exactly what it is.
-
-So, this is 
+Note that there is a design requirement in V1 of this API that all information be fetchable via a single HTTP Request/Response i.e. the number of HTTP Resources required to acquire the full info set is one. This is to ensure simplicity of deployment if someone wants to just produce a single data file and package it up with **EbolaMapper** for deployment for contexts where there is not permanent Internet connectivity. For example, **EbolaMapper** could be distributed via USB sticks for remote locations without any network connectivity. So, yes, this could be used as a RESTful API interface, and in the case of http://outbreakapis.com served data that is exactly what it is.
 
 #### JSON examples
+This will fetch all the information about the Ebola outbreak of 2014 for the whole world (e.g. that includes the USA and Spain cases):  
+`http://outbreakapis.com/v1/ebola-2014/all-global-data`
+
+This will fetch just the top line numbers i.e. the Metadata and Summary info but not OutbreakTimeline. This is useful for small "ticker" widgets. The JSON is much smaller that `all-global-data`:  
+`http://outbreakapis.com/v1/ebola-2014/top-line`
 
 ### CSV
 Why? The most important reason is to make it easy for users to deploy. Humanitarians seem to be into their spreadsheets. With spreadsheet apps it is easy to export to CSV. With a CSV reading **EbolaMapper** humanitarians could more easily make compelling visualization they could put on the Web to raise the alarm earlier.
@@ -133,6 +138,9 @@ Why? The most important reason is to make it easy for users to deploy. Humanitar
 Some of the humanitarian folks have already done the work of compiling outbreak data into CSV files. So, this is the easiest way for many folks to feed data to **EbolaMapper**. 
 
 The info needed to model an outbreak is rather simple and CSV suffices i.e. a single table. 
+
+Note that the data source is [JSON](http://en.wikipedia.org/wiki/JSON), that is real JavaScript data which is a better API format than [CSV](http://en.wikipedia.org/wiki/Comma-separated_values), which in this context is usually the result of someone manually exporting data from a spreadsheet. Nonetheless, easy-to-use tools will need to [be able to read CSV files as data feeds (Issue #7)](https://github.com/JohnTigue/EbolaMapper/issues/7).
+
 
 D3.js has CSV reading capability built-in. 
 
@@ -163,8 +171,10 @@ Relevant:
 - https://www.npmjs.org/package/js2xmlparser
 - https://www.npmjs.org/package/xml2js
 
-## Previous work<a name='#revious-work'></a>
+## Related standards<a name='#revious-work'></a>
 See [issue #18](https://github.com/JohnTigue/EbolaMapper/issues/18) regarding proxying any JSON through Outbreak APIs.
+
+
 
 ### Inbox
 - [OCHA's standard hashtags](https://app.box.com/s/yvobt4n9wptqa8sd0887)
@@ -173,78 +183,6 @@ See [issue #18](https://github.com/JohnTigue/EbolaMapper/issues/18) regarding pr
 - http://www.humanitarianresponse.info/applications/data
 - https://www.mapbox.com/blog/introducing-the-surface-api/  
 
-### HDX
-On 2014-11-12 CJ Hendrix blogged about API experiments going on at HDX:  
-[An API for Ebola Data](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/)
-
-This is a high level API which does not cover the information modeled in this Outbreak API. 
->HDX maintains a dataset of top line figures for the Ebola crisis.  It contains information for six indicators:  
-    Cumulative Cases of Ebola  
-    Cumulative Deaths from Ebola  
-    Open Ebola Treatment Centers  
-    People Receiving Food Aid  
-    Appeal Coverage  
-    Currently Affected Countries  
-
-Here is [an example](https://data.hdx.rwlabs.org/dataset/topline-ebola-outbreak-figures/resource/a02903a9-022b-4047-bbb5-45127b591c85). Look for the "DATA API" button.
-
-#### Data for the HDX ebola dashboard
-The raw JSON data that HDX's ebola page reads is at:
-https://data.hdx.rwlabs.org/api/3/action/datastore_search_sql
-
-
-The SQL seems to be:
->SELECT \"Indicator\", \"Date\", \"Country\", value FROM \"f48a3cf9-110e-4892-bedf-d4c1d725a7d1\" WHERE \"Indicator\"='Cumulative number of confirmed, probable and suspected Ebola deaths' OR \"Indicator\"='Cumulative number of confirmed, probable and suspected Ebola cases' ORDER BY \"Date\"
-
-i.e. for case and deaths, get Indicator(text), Date(timestamp), Country(text)
-
-This requires a HTTP POST. Here's the curl command for that:
-```
-curl 'https://data.hdx.rwlabs.org/api/3/action/datastore_search_sql' --data $'%7B%22sql%22%3A%22SELECT%20%5C%22Indicator%5C%22%2C%20%5C%22Date%5C%22%2C%20%5C%22Country%5C%22%2C%20value%20FROM%20%5C%22f48a3cf9-110e-4892-bedf-d4c1d725a7d1%5C%22%20WHERE%20%5C%22Indicator%5C%22%3D\'Cumulative%20number%20of%20confirmed%2C%20probable%20and%20suspected%20Ebola%20deaths\'%20OR%20%5C%22Indicator%5C%22%3D\'Cumulative%20number%20of%20confirmed%2C%20probable%20and%20suspected%20Ebola%20cases\'%20ORDER%20BY%20%5C%22Date%5C%22%22%7D' 
-```
-
-### Simon Johnson
-This has to be paid high attention. This is exactly what I want to standardize.
-
-For [The Ebola Timeline Map](http://simonbjohnson.github.io/Ebola-Timeline-Map/) he used JSON. 
-
-[totalCasesAndDeaths.js](http://simonbjohnson.github.io/Ebola-Timeline-Map/data/totalCasesAndDeaths.js):  
-```javascript
-var totalCasesAndDeaths = [{"Date":"31/03/2014","newCases":46,"newDeaths":25},
-        {"Date":"07/04/2014","newCases":49,"newDeaths":32},
-        {"Date":"14/04/2014","newCases":29,"newDeaths":18},
-        {"Date":"21/04/2014","newCases":23,"newDeaths":16},
-        {"Date":"28/04/2014","newCases":14,"newDeaths":14},
-        {"Date":"05/05/2014","newCases":14,"newDeaths":12},
-        {"Date":"12/05/2014","newCases":17,"newDeaths":20},
-        ...
-```
-
-[region_cases.js](http://simonbjohnson.github.io/Ebola-Timeline-Map/data/region_cases.js):
-```javascript
-var regionCases = [	
-  {"Date":"31/03/2014","Cases":[
-    {"Region":"GIN001001","Cases":"0"},
-    {"Region":"GIN001002","Cases":"0"},	
-    {"Region":"GIN002001","Cases":"11"},
-    ...
-    {"Region":"MLI001","Cases":"0"},	
-    {"Region":"MLI009","Cases":"0"} 
-  ]},
-  {"Date":"07/04/2014","Cases":[	
-    {"Region":"GIN001001","Cases":"0"},	
-    {"Region":"GIN001002","Cases":"0"},	
-    ...
-```
-### Liberia's site
-1. [ebolainliberia.org](http://ebolainliberia.org/dashboard.html)  
-Datafeed URL: http://ebolainliberia.org/data/export_main_weekly.json  
-**This is very good work** This is an excellent example for how this should be done. 
-
-Note that the data source is [JSON](http://en.wikipedia.org/wiki/JSON), that is real JavaScript data which is a better API format than [CSV](http://en.wikipedia.org/wiki/Comma-separated_values), which in this context is usually the result of someone manually exporting data from a spreadsheet. Nonetheless, easy-to-use tools will need to [be able to read CSV files as data feeds (Issue #7)](https://github.com/JohnTigue/EbolaMapper/issues/7).
-
-One of the maps on that site seems to use this dataset:
-https://unc-crisis-team.cartodb.com/viz/374d1302-3140-11e4-9ca7-0edbca4b5057/public_map
 
 
 ### OSM HOT
@@ -272,4 +210,4 @@ These are JSON via HTTP URLs.
 - http://reliefweb.int/help/api/advanced
 - [the API field](http://reliefweb.int/help/api/field-definitions) do not have fields for epidemic tracking details like "cases supsected in period XYZ."
 
-Basically it looks the ReliefWeb APIs are not really an overlap. Maybe the country codes...
+Basically it looks like the ReliefWeb APIs do not overlap with these Outbreak APIs. Maybe the country codes could be seen as useful.

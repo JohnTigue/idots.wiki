@@ -1,5 +1,22 @@
 Anything? [ICCM 2014 - Open Data Collaboration - SOS](https://docs.google.com/document/d/14y74wvgALLeU7mI4zKhoUV_2lvtJMQ9i2wzW5LnphXE/edit#heading=h.5loyp2snqk9p)
 
+## Table of Contents
+- [Introduction](#introduction)
+- [Requirements](#requirements)
+- [Abstract data model](#abstract-data-model)
+  - [Metadata](#metadata)
+  - [Outbreak](#outbreak)
+    - [Cases](#cases)
+    - [Locations](#locations)
+- [Formats](#formats)
+- [Previous work](#previous-work)
+  - [HDX](#hdx)
+  - [Simon Johnson](#simon-johnson)
+  - [Liberia's site](#Liberias-site)
+  - [OSM HOT](#osm-hot)
+  - [#HXL](#hxl)
+  - [UN OCHA ReliefWeb APIs](#un-ocha-reliefweb-apis)
+  
 ## Introduction
 Outbreak API is as simple as what the name implies: an API for the timeline of an outbreak. The core data model is:
 - a sequence of periods of time
@@ -36,8 +53,7 @@ In some cases this information will be shown to end users, in titles and graph k
 Andrej Verity @andrejverity · Nov 7
 >licencing of CODs much trickier than most imagine - it is often mashed together from multiple sources with own licences #iccmnyc
 
-### Outbreak info
-
+### Outbreak
 - a sequence of periods of time
   - periods do not overlap
 - Each period has a list of locations 
@@ -45,7 +61,7 @@ Andrej Verity @andrejverity · Nov 7
 - Each location has values for qualified (probable, suspected, or confirmed) deaths and cases
 
 
-#### Case info
+#### Cases
 These two should probably be separate columns/fields
 - what
   - death
@@ -66,7 +82,7 @@ So there are six case:
 No totals initially as that is unnecessarily complicated. Totals are simply derived numbers. Perhaps this can be added later if there is a need. Perhaps it is simply the same info but over a longer period. KISS for now i.e. basis info only. That's more of a HATEOS context.
 
 
-### Location info
+### Location
 - Standard area names/codes for country and region
 - Lat, Long, Alt info
 
@@ -119,6 +135,7 @@ Relevant:
 See [issue #18](https://github.com/JohnTigue/EbolaMapper/issues/18) regarding proxying any JSON through Outbreak APIs.
 
 ### Inbox
+- [OCHA's standard hashtags](https://app.box.com/s/yvobt4n9wptqa8sd0887)
 - CODs/FODs  Common Operational Datasets/ Fundamental Operational Datasets
 - http://www.humanitarianresponse.info/applications/data
 - https://www.mapbox.com/blog/introducing-the-surface-api/  

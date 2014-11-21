@@ -31,7 +31,7 @@ Turns out a major task of **EbolaMapper** project is to define [[Outbreak API], 
 
 There are many ebola visualization but very, very few that can be considered excellent, and of those none are open source code that reads open data. When **EbolaMapper** has been deployed on multiple Web sites (white labeled, locally styled, without any credit given to this **EbolaMapper** project) then this effort can be considered a success. Further success will be evidenced by a speedier engagement of the world during future outbreaks. i.e. this should not be a one-off ebola specific project. (In the parlance of the medical governmental types this should be "multi-use".)
 
-A very important goal is to work with news outlets with an eye towards the future. Work with them so that their internal cultures know of the **OutbreakWidgets** and [[OutbreakAPI]] so that they will know how to get info out earlier. In this view, Ebola2014 is just a trial run for future outbreaks, certainly with regard to these tools which came too late. Next time though...
+A very important goal is to work with news outlets with an eye towards the future. Work with them so that their internal cultures know of the **OutbreakWidgets** and [[Outbreak API]] so that they will know how to get info out earlier. In this view, Ebola2014 is just a trial run for future outbreaks, certainly with regard to these tools which came too late. Next time though...
 
 # How you can help
 Does this sound interesting? Well, get some caffeine and check out the [[To Do List]] for an overview where things are, and aren't. Of course, [the issue tracker](https://github.com/JohnTigue/EbolaMapper/issues) is where the nitty gritty details get hashed out.

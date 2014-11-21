@@ -6,7 +6,7 @@ John Tigue's initials are `JFT`. I use those 3 characters as **TODO** makers in 
 ## Ebola2014
 `Ebola2014` is this project's short name for the big ebola outbreak of 2014.
 
-It is not clear to me what the standard for naming epidemic outbreaks is. Historically influenza outbreaks have been [colorfully named](http://en.wikipedia.org/wiki/Influenza_pandemic). Certainly more recent outbreaks are more neutrally named, for example `H1N1 Flu`.
+It is not clear to me what is the standard for naming epidemic outbreaks. Historically influenza outbreaks have been [colorfully named](http://en.wikipedia.org/wiki/Influenza_pandemic). Certainly more recent outbreaks are more neutrally named, for example `H1N1 Flu`.
 
 The WHO does not seem to have a naming convention for outbreaks of ebola(http://www.cdc.gov/vhf/ebola/outbreaks/history/chronology.html). It is known that patient zero was a child who died of ebola in December of 2013 yet the outbreak is described as starting in March of 2014. [The CDC calls it the "2014 Ebola Outbreak in West Africa"](http://www.cdc.gov/vhf/ebola/outbreaks/2014-west-africa/index.html). It looks like it is not really a pandemic, but rather it is currently endemic, so `EbolaPandemic`, although rather unique would be wrong.
 

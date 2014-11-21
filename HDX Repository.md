@@ -30,3 +30,6 @@ There are 2 values for each district. One is from the Ministry of Health SitRep.
 ### Number of Ebola cases in Guinea, Liberia, Sierra Leone, Nigeria, Mali, Spain and USA
 https://data.hdx.rwlabs.org/dataset/ebola-cases-2014
 >Total number of probable, confirmed and suspected Ebola cases and deaths in Guinea, Liberia, Sierra Leone, Nigeria, Senegal, Mali, Spain and USA. Extracted from WHO: Ebola Response Roadmap Situation Reports, the latest of which was on 19 November 2014
+
+Related but not outbreak numbers
+- [Health facilities in Guinea, Liberia, Mali and Sierra Leone](https://data.hdx.rwlabs.org/dataset/health-facilities-in-guinea-liberia-mali-and-sierra-leone)

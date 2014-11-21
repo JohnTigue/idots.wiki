@@ -4,9 +4,7 @@ The examples are broken down into three types.
 
 1. [Data catalogs](#catalogs): human readable documents which are collections of known URLs at which ebola outbreak numbers are available
 2. [Data repositories](#repositories): Web sites where multiple ebola datasets can be found. These are Web apps, not a doc containing a list of URLs as is the case with #2.
-3. [Data via APIs](#api-feeds): ebola outbreak data available via APIs. 
-
-This project is the best source for #3 at this time, although if one hacks into some of the visualizations on the Web one can find [other promising work](https://github.com/JohnTigue/EbolaMapper/wiki/Outbreak-APIs#previous-work) which hopefully can all be harmonized via [[Outbreak APIs]].
+3. [Data via APIs](#api-feeds): ebola outbreak data available via private APIs. 
 
 ## Motivation
 The goal of this **EbolaMapper** project is to have open source code (Apache 2.0 licensed) which can interactively visualize ebola outbreak data in Web browsers (and do the same during future epidemic outbreaks, ebola or otherwise). By definition, folks are free to do whatever they like with Apache 2.0 licensed code. For example, say, a national health ministry wishes to visualize their private info: they can deploy **EbolaMapper** privately and knock themselves out, it's no one else's business. 
@@ -50,4 +48,12 @@ License: many hits there, need to sort through the licensing.
 No analysis of this search result yet but a quick glance leads one to think there is significant overlap with what the eboladata.org effort has curated.
  
 ## API feeds<a name='#api-feeds'></a>
-The goal of this project is that ebola outbreak information be available via APIs. I suspect that will be available at HDX and OHDR soon.
+There are a very few, about four, instances of Ebola2014 data available in any form that could be called an API. CSV is being excluded from this definition, even though it could be argued, especially in light of standards like #HXL but that is not known to have been used on Ebola2014 data.
+
+Since before this project there was no API for outbreak data, the instances of ebola-outbreak-data-in-JSON that have been found have simply been JSON quickly banged out for the purposes of getting the data from one server to one client. Let us call this a "private API." These bits of JSON served their one-time purposes.
+
+A goal of this project is that ebola outbreak information be available via a standard APIs. This is what is being called [[Outbreak APIs]]. For future outbreaks, ebola or otherwise, having a simple yet well defined API will enable that speedy proliferation of outbreak data across the Web and into Web site applications and mobile device apps (read: iPhone and Android apps).
+
+This project is the first and, as of yet, only source of HTTP Resources which contains representations of outbreak data made available via the [[Outbreak APIs]].
+
+See [[JSON Ebola2014 Data Found on the Web]] for detailed analysis of the few private APIs found on the Web that are being used in analysis to come up with a global harmonized non-ebola specific set of [[Outbreak APIs]], which has turned out to be one of the two major deliverables of this project.

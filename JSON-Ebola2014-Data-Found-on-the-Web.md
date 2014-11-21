@@ -1,15 +1,15 @@
-This page discussed 3 know JSON feeds of Ebola2014 data found on the Web.
+This page provides a technical analysis of the four know JSON feeds of Ebola2014 data found on the Web. This was done in order to ensure that the [[Outbreak APIs]] would serve potential adopters well.
 
 ### Table of contents
 - [HDX](#hdx)
 - [Simon Johnson](#simon-johnson)
 - [Liberia's site](#Liberias-site)
+- [New York Times](#nytimes)
 
 ### HDX
-On 2014-11-12 CJ Hendrix blogged about API experiments going on at HDX:  
-[An API for Ebola Data](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/)
+On 2014-11-12 CJ Hendrix blogged about ebola data API experiments going on at HDX [An API for Ebola Data](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/). This is a high level API which does not cover the information modeled in these [[Outbreak APIs]]. Hopefully, we can work with the on deploying the Outbreak APIs there.
 
-This is a high level API which does not cover the information modeled in this Outbreak API. 
+As CJ Hendrix wrote:
 >HDX maintains a dataset of top line figures for the Ebola crisis.  It contains information for six indicators:  
     Cumulative Cases of Ebola  
     Cumulative Deaths from Ebola  
@@ -18,18 +18,22 @@ This is a high level API which does not cover the information modeled in this Ou
     Appeal Coverage  
     Currently Affected Countries  
 
+
+An example data fetch URL is provided:
+```
 http://data.hdx.rwlabs.org/api/action/datastore_search?resource_id=a02903a9-022b-4047-bbb5-45127b591c85&q=appeal coverage
+```
 
-
-Here is [an example dataset which use this API](https://data.hdx.rwlabs.org/dataset/topline-ebola-outbreak-figures/resource/a02903a9-022b-4047-bbb5-45127b591c85). Look for the "DATA API" button.
-
+A link to [the HTML page of an example dataset](https://data.hdx.rwlabs.org/dataset/topline-ebola-outbreak-figures/resource/a02903a9-022b-4047-bbb5-45127b591c85) is provided. Look for the "DATA API" button for more info. There the following text can be found.
+```
 Query (via SQL)	http://data.hdx.rwlabs.org/api/action/datastore_search_sql
 Query example (via SQL statement)
 http://data.hdx.rwlabs.org/api/action/datastore_search_sql?sql=SELECT * from "a02903a9-022b-4047-bbb5-45127b591c85" WHERE title LIKE 'jones'
+```
+**Yowza!** That looks dangerous. A malicious hacker might want to know about that! 
 
-**Yowza!** That looks dangerous. A malicious hacker would want to know about that!
-
-
+Moving on. Sample code is provided that demonstrates hot to use the API in JavaScript.
+```
 A simple ajax (JSONP) request to the data API using jQuery.
   var data = {
     resource_id: 'a02903a9-022b-4047-bbb5-45127b591c85', // the resource id
@@ -44,7 +48,7 @@ A simple ajax (JSONP) request to the data API using jQuery.
       alert('Total results found: ' + data.result.total)
     }
   });
-
+```
 
 #### Data for the HDX ebola dashboard
 The raw JSON data that HDX's ebola page reads is at:
@@ -101,3 +105,9 @@ Datafeed URL: http://ebolainliberia.org/data/export_main_weekly.json
 
 One of the maps on that site seems to use this dataset:
 https://unc-crisis-team.cartodb.com/viz/374d1302-3140-11e4-9ca7-0edbca4b5057/public_map
+
+### New York Times<a name='nytimes'></a>
+[The New York Times ebola visualization](http://www.nytimes.com/interactive/2014/07/31/world/africa/ebola-virus-outbreak-qa.html) uses 3 URLs for JSON data about the outbreak.
+- http://graphics8.nytimes.com/newsgraphics/2014/07/31/ebola-qa/647495c5817baefdea1cc891eface83f8b1e4f57/cases.json
+- http://graphics8.nytimes.com/newsgraphics/2014/07/31/ebola-qa/647495c5817baefdea1cc891eface83f8b1e4f57/national.json
+- http://graphics8.nytimes.com/packages/js/newsgraphics/2014/08/06-eboal-cases-deaths.js?21

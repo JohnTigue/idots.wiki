@@ -26,3 +26,7 @@ https://data.hdx.rwlabs.org/dataset/evd-cases-by-district
 >This data is made available from the WHO - Global Health Observatory. Data on new probable and confirmed cases by epi week and district. There is a file for each country Liberia, Sierra Leone, and Guinea.
 All the data from the countries can be found at http://apps.who.int/gho/data/node.ebola-sitrep.ebola-country?lang=en
 There are 2 values for each district. One is from the Ministry of Health SitRep. The other is from the patient database maintained in country. There is latency in getting the patient database is updated therefore the numbers are lower in the latest weeks.
+
+### Number of Ebola cases in Guinea, Liberia, Sierra Leone, Nigeria, Mali, Spain and USA
+https://data.hdx.rwlabs.org/dataset/ebola-cases-2014
+>Total number of probable, confirmed and suspected Ebola cases and deaths in Guinea, Liberia, Sierra Leone, Nigeria, Senegal, Mali, Spain and USA. Extracted from WHO: Ebola Response Roadmap Situation Reports, the latest of which was on 19 November 2014

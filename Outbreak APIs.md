@@ -35,7 +35,7 @@ If there are any relevant APIs which already exist and here the wheel is being r
 - Work offline via HTML5 Offline and file:// URLs loading from, say, USB sticks.
   - APIs can be expressed as static files.
   - For simple cases, full data must be in a single file.
-  - For more complex cases (multiple files/ HTTP Resources) a HATEOAS XML formatted interlink API with associated XSL stylesheet enabling navigating the data via a Web browsers. 
+  - For more complex cases (multiple files/ HTTP Resources) a HATEOAS XML formatted interlink API with associated XSL stylesheet enabling navigating the data via a Web browsers. (For V1, there is an explicit design goal that the entire info on an outbreak be fetchable via a single HTTP GET on one resource, so HATEOAS is not an issue, and perhaps we will not even go there see [Understand Hypermedia application state and why you probably shouldn’t use it](http://mark-kirby.co.uk/2013/creating-a-true-rest-api/).
 
 ## Abstract data model
 This is the abstract model for the data. This abstract model can be represented in files in different formats. See the next section if you just want to see examples in a specific format and go from there.
@@ -109,13 +109,20 @@ This code can currently read from the non-standard JSON files on the Web that ar
 var anOutbreak = new Outbreak();
 ...
 
-## Formats (serializations)
+## Formats 
+Format is the word used but a more technical term would be serializations or, in the case of REST, representations.
+
 This is the data format for outbreak info that **EbolaMapper** can read. These are serializations of the in-memory JavaScript objects defined above.
 
 - Times, dates, and periods are formatted according to the W3C's ISO8601 profile, [NOTE-datetime](http://www.w3.org/TR/NOTE-datetime). Here's an [overview](http://www.cl.cam.ac.uk/~mgk25/iso-time.html).
 
 ### JSON
 JSON is JavaScript Object Notation. JSON is the default, de facto format for Web services.
+
+Note that there is a design requirement in V1 of this API that all information be fetchable via a single HTTP Request/Response i.e. the number of HTTP Resources required to acquire the full info set is one. This is to ensure simplicity of deployment, especially for situations where clients, **EbolaMapper** for example, are distributed via USB sticks for remote locations without any network connectivity. So, yes, this could be used as a RESTful API interface, and in the case of http://outbreakapis.com served data that is exactly what it is.
+
+So, this is 
+
 #### JSON examples
 
 ### CSV

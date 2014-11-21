@@ -37,6 +37,8 @@ If there are any relevant APIs which already exist and here the wheel is being r
   - For simple cases, full data must be in a single file.
   - For more complex cases (multiple files/ HTTP Resources) a HATEOAS XML formatted interlink API with associated XSL stylesheet enabling navigating the data via a Web browsers. (For V1, there is an explicit design goal that the entire info on an outbreak be fetchable via a single HTTP GET on one resource, so HATEOAS is not an issue, and perhaps we will not even go there see [Understand Hypermedia application state and why you probably shouldn’t use it](http://mark-kirby.co.uk/2013/creating-a-true-rest-api/).
 
+An effect of there requirements is that the only HTTP Action is GET. POST is not used i.e. there is nothing that uses Content-Type: application/x-www-form-urlencoded.
+
 ## Abstract data model
 This is the abstract model for the data. This abstract model can be represented in files in different formats. See the next section if you just want to see examples in a specific format and go from there.
 

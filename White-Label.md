@@ -1,7 +1,8 @@
 see [[Deployment HOWTO]]
+see [Issue #19](https://github.com/JohnTigue/EbolaMapper/issues/19)
 
+EbolaMapper is a [White label product](http://en.wikipedia.org/wiki/White-label_product) i.e. it is designed to be easily "branded" and styled by deployers. This is important to large news organizations as evidenced by Mapbox's efforts, [Custom font support added to Mapbox Studio](https://www.mapbox.com/blog/mapbox-studio-custom-fonts/)
 
-EbolaMapper is a [White label product](http://en.wikipedia.org/wiki/White-label_product) i.e. it is designed to be easily "branded" and styled by deployers.
 
 How to Style via CSS
 --------------------

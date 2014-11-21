@@ -22,8 +22,9 @@ Outbreak API is as simple as what the name implies: an API for the timeline of a
 
 There are other aspects of crisis response. Some have APIs and some do not. This is very specific, intentionally. If this succeeds then maybe other aspects of crisis response can be addressed. Small wins first. And this one would have a big payoff.
 
-## Is there actually a need for this?
-There may well be a need for a new API for epidemic outbreak tracking. At the very least, this project's tools need a simple API to move forward.
+## Is there real need for a new standard API?
+There may well be a need for a new API for epidemic outbreak detailed data. At the very least, this project's tools need a simple API to move forward. But more generally this seems to satisfy [the prerequisites for starting a reusable standard](http://cafe.elharo.com/programming/dont-design-for-reuse/
+).
 
 If there are any relevant APIs which already exist and here the wheel is being reinvented, no big problem: the model is so simple that migrating to any pre-existing API will be trivial.
 

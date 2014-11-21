@@ -56,4 +56,4 @@ A goal of this project is that ebola outbreak information be available via a sta
 
 This project is the first and, as of yet, only source of HTTP Resources which contains representations of outbreak data made available via the [[Outbreak APIs]].
 
-See [[JSON Ebola2014 Data Found on the Web]] for detailed analysis of the few private APIs found on the Web that are being used in analysis to come up with a global harmonized non-ebola specific set of [[Outbreak APIs]], which has turned out to be one of the two major deliverables of this project.
+See [[JSON Ebola2014 Data Found on the Web]] for detailed analysis of the few private APIs found on the Web. They were used during analysis to come up with a global harmonized non-ebola specific set of [[Outbreak APIs]], which has turned out to be one of the two major deliverables of this project.

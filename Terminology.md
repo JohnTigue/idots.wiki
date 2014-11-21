@@ -8,8 +8,8 @@ John Tigue's initials are `JFT`. I use those 3 characters as **TODO** makers in 
 
 It is not clear to me what the standard for naming epidemic outbreaks is. Historically influenza outbreaks have been [colorfully named](http://en.wikipedia.org/wiki/Influenza_pandemic). Certainly more recent outbreaks are more neutrally named, for example `H1N1 Flu`.
 
-The WHO does not seem to have a naming convention for outbreaks of ebola(http://www.cdc.gov/vhf/ebola/outbreaks/history/chronology.html). It is known that patient zero was a child who died of ebola in December of 2013 yet the outbreak is described as starting in March of 2014. [The CDC calls it the "2014 Ebola Outbreak in West Africa"] 
+The WHO does not seem to have a naming convention for outbreaks of ebola(http://www.cdc.gov/vhf/ebola/outbreaks/history/chronology.html). It is known that patient zero was a child who died of ebola in December of 2013 yet the outbreak is described as starting in March of 2014. [The CDC calls it the "2014 Ebola Outbreak in West Africa"](http://www.cdc.gov/vhf/ebola/outbreaks/2014-west-africa/index.html). It looks like it is not really a pandemic, but rather it is currently endemic, so `EbolaPandemic`, although rather unique would be wrong.
 
-Shoot, judging by how they started naming ebola back in 1976, perhaps they could call it the `2013 Ebola Outbreak near Equatorial Eastern Atlantic.` In other words: denial, it's not just a river; and [neither is Ebola](http://en.wikipedia.org/wiki/Ebola_River]. 
+Shoot, judging by how they started naming ebola back in 1976, perhaps they could call it the `2013 Ebola Outbreak near Equatorial Eastern Atlantic.` In other words: denial, it's not just a river; and [neither is Ebola](http://en.wikipedia.org/wiki/Ebola_River). 
 
 I just do not want type out any of those options many, many times so in this project `Ebola2014` is used as the the short name for the famous 2014 Ebola outbreak, even though there is a separate ebola outbreak in The DRC as I type this... 

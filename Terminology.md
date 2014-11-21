@@ -1,8 +1,15 @@
+This simply defines some terminology used in the project.
+
 ## JFT
-John Tigue's initials are "JFT." I use these as TODO makers. I am killing them off. If you find any, that's what is going on.
+John Tigue's initials are `JFT`. I use those 3 characters as **TODO** makers in my textual life in general. I am killing them off in this project. If you find any, that's what is going on.
 
-## The name of the big ebola outbreak of 2014
-It is not clear to me what the standard for naming epidemic outbreaks is. The influenze outbreaks have [a colorful naming history](http://en.wikipedia.org/wiki/Influenza_pandemic). Certainly more recent outbreaks are more neutrally named, for example H1N1 Flu
+## Ebola2014
+`Ebola2014` is this project's short name for the big ebola outbreak of 2014.
 
-The WHO does not really seem to have a naming convention for outbreaks of ebola(http://www.cdc.gov/vhf/ebola/outbreaks/history/chronology.html). It is known that patient zero was a child who died of ebola in Deceber of 2013 yet the outbreak is described as starting in March of 2014.
-I don not want to call it West Africa ebola outbreak. So, throughout this wiki the current outbreak centered in West Africa will be called Ebola2014, or the Ebola outbreak of 2014, even though there is a separate outbreak in The DRC. Maybe I should just call it the West Africa ebola outbreak of 2014. But what if it spreads to, say, India? I just do not know how they do the naming on this. So, "Ebola2014" and I am moving on.
+It is not clear to me what the standard for naming epidemic outbreaks is. Historically influenza outbreaks have been [colorfully named](http://en.wikipedia.org/wiki/Influenza_pandemic). Certainly more recent outbreaks are more neutrally named, for example `H1N1 Flu`.
+
+The WHO does not seem to have a naming convention for outbreaks of ebola(http://www.cdc.gov/vhf/ebola/outbreaks/history/chronology.html). It is known that patient zero was a child who died of ebola in December of 2013 yet the outbreak is described as starting in March of 2014. [The CDC calls it the "2014 Ebola Outbreak in West Africa"] 
+
+Shoot, judging by how they started naming ebola back in 1976, perhaps they could call it the `2013 Ebola Outbreak near Equatorial Eastern Atlantic.` In other words: denial, it's not just a river; and [neither is Ebola](http://en.wikipedia.org/wiki/Ebola_River]. 
+
+I just do not want type out any of those options many, many times so in this project `Ebola2014` is used as the the short name for the famous 2014 Ebola outbreak, even though there is a separate ebola outbreak in The DRC as I type this... 

@@ -86,8 +86,23 @@ No totals initially as that is unnecessarily complicated. Totals are simply deri
 - Standard area names/codes for country and region
 - Lat, Long, Alt info
 
+
+## The Outbreak JavaScript object model
+These are the "classes" that map one to one with abstract model defined above.
+
+### Backwards compatibility
+This code can currently read from the non-standard JSON files on the Web that are being used to represent the Ebola2014 outbreak. This was only done to prove the reusability of the model to hopefully encourage the adoption of the Outbreak APIs by the three known cases:
+- Johnson
+- HDX
+- ebolainliberia.org
+
+
+### Examples
+var anOutbreak = new Outbreak();
+...
+
 ## Formats (serializations)
-This is the data format for outbreak info that **EbolaMapper** can read.
+This is the data format for outbreak info that **EbolaMapper** can read. These are serializations of the in-memory JavaScript objects defined above.
 
 - Times, dates, and periods are formatted according to the W3C's ISO8601 profile, [NOTE-datetime](http://www.w3.org/TR/NOTE-datetime). Here's an [overview](http://www.cl.cam.ac.uk/~mgk25/iso-time.html).
 

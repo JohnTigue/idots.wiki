@@ -1,4 +1,4 @@
-This page provides a technical analysis of the four know JSON feeds of Ebola2014 data found on the Web. This was done in order to ensure that the [[Outbreak APIs]] would serve potential adopters well.
+This page provides a technical analysis of the four know JSON feeds of Ebola2014 data found on the Web. This was done in order to ensure that the [[Outbreak API]] would serve potential adopters well.
 
 ### Table of contents
 - [HDX](#hdx)
@@ -7,7 +7,7 @@ This page provides a technical analysis of the four know JSON feeds of Ebola2014
 - [New York Times](#nytimes)
 
 ### HDX
-On 2014-11-12 CJ Hendrix blogged about ebola data API experiments going on at HDX [An API for Ebola Data](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/). This is a high level API which does not cover the information modeled in these [[Outbreak APIs]]. Hopefully, we can work with the on deploying the Outbreak APIs there.
+On 2014-11-12 CJ Hendrix blogged about ebola data API experiments going on at HDX [An API for Ebola Data](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/). This is a high level API which does not cover the information modeled in these [[Outbreak API]]. Hopefully, we can work with the on deploying the Outbreak API there.
 
 As CJ Hendrix wrote:
 >HDX maintains a dataset of top line figures for the Ebola crisis.  It contains information for six indicators:  

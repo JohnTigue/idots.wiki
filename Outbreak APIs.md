@@ -43,17 +43,25 @@ This is the abstract model for the data. This abstract model can be represented 
 **TBD** [Issue #8: Define abstract data model, map it to JSON, CSV, etc.](https://github.com/JohnTigue/EbolaMapper/issues/8)
  
 ### Metadata
+This should also be summary info. The info in this section may be all the client wants. No need to bring down the relatively larger full timeline. HDX calls this topline numbers.
+
 In some cases this information will be shown to end users, in titles and graph keys.
 - Title
 - Disease name
+- Label: e.g. "West Africa Ebola Outbreak 2014"
+- StartDate:
+- EndDate:
+- GeoArea: World, Africa, Country, or sub area. These are the ADM IDs in topoJSON.
 - ID (could be an URL) of data source
+- Source
 - Data license
   - could have code settings which say "only read data if it asserts" [PDDL](http://opendatacommons.org/licenses/pddl/) or such.
 
 Andrej Verity @andrejverity · Nov 7
 >licencing of CODs much trickier than most imagine - it is often mashed together from multiple sources with own licences #iccmnyc
 
-### Outbreak
+### OutbreakSomethingOrOthers
+Well, this might be OutbreakTimeSeries. Perhaps the epi folks have a name for such a thing already. Since the whole API is called Outbreak, a sub "class" called Outbreak is potentially confusing. And this API will grow over time to cover more aspects of an outbreak. so, not just "Outbreak" on this part of the model.
 - a sequence of periods of time
   - periods do not overlap
 - Each period has a list of locations 
@@ -157,6 +165,10 @@ See [issue #18](https://github.com/JohnTigue/EbolaMapper/issues/18) regarding pr
 - https://www.mapbox.com/blog/introducing-the-surface-api/  
 
 ### HDX
+The raw JSON data that HDX's ebola page reads is at:
+https://data.hdx.rwlabs.org/api/3/action/datastore_search_sql
+
+
 On 2014-11-12 CJ Hendrix blogged about API experiments going on at HDX:  
 [An API for Ebola Data](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/)
 

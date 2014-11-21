@@ -35,5 +35,3 @@ A very important goal is to work with news outlets with an eye towards the futur
 
 # How you can help
 Does this sound interesting? Well, get some caffeine and check out the [[To Do List]] for an overview where things are, and aren't. Of course, [the issue tracker](https://github.com/JohnTigue/EbolaMapper/issues) is where the nitty gritty details get hashed out.
-
-(By the way, if you see "**JFT**" in this project's file those are the initials for John F. Tigue.) 

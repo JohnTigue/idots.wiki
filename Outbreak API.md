@@ -1,4 +1,4 @@
-This page documents the Outbreak API as an abstract model, as JSON, and via JavaScript object model.
+This page documents the Outbreak API as an abstract model, as JSON, and via JavaScript object model. CSV and XML representations are also addressed.
 
 ## Table of Contents
 - [Introduction](#introduction)

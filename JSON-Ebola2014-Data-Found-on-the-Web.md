@@ -1,4 +1,6 @@
-This page provides a technical analysis of the four know JSON feeds of Ebola2014 data found on the Web. This was done in order to ensure that the [[Outbreak API]] would serve potential adopters well.
+This page provides a technical analysis of the 4 know JSON feeds of Ebola2014 data found on the Web. This was done in order to ensure that the [[Outbreak API]] would serve potential adopters well.
+
+Arguably any machine readable structured data could be called an API. The JSON data feeds discussed on this page could be called APIs. They are private though in that they were (I assume) banged out simply to get outbreak data from a particular Web server to one of the site's pages running JavaScript in someone's Web browser. The goal of the [[Outbreak API]] is to have a public API. The HDX is obviously heading in [the direction of a public API as well](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/). John Tigue is approach them to see if they might consider the [[Outbreak API]] defined in this project.
 
 ### Table of contents
 - [HDX](#hdx)

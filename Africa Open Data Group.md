@@ -4,7 +4,9 @@ The [Africa Open Data Group](http://www.meetup.com/Africa-Open-Data/) (AODG) is:
 >This Group is designed to be interactive, informative, and fun. It will involve diverse skills and experiences, and showcase real live examples of how Open Data works, African Challenges and opportunities, and example applications. There will be online and real face to face meetups and conferences, online collaboration in global communities working to help Africa become a leader in Open Government and Open Data. Our goal is to create new global relationships that bring passionate Open Data communities together to share common challenges and build new solutions. It doesn't matter where you live, where you were born, or where you work. We are looking for Citizens of the World to work together to help African countries embrace Open Government and Open Data.
 
 ### Meetup of 2014-11-07
-This project (**EbolaMapper**, not AODG) got started because John Tigue was really bothered by the lack of Ebola2014 visualizations on the Web. Then he opened his big mouth on [the 2014-11-07 conference call](http://www.meetup.com/Africa-Open-Data/events/210071892/) of AODG. What was supposed to be a day or so of banging out a nifty visualization using the official data turned out to be much more than that.
+[Meetup page](http://www.meetup.com/Africa-Open-Data/events/210071892/)  
+This project (**EbolaMapper**, not AODG) got started because John Tigue was really bothered by the lack of Ebola2014 visualizations on the Web. Then he opened his big mouth on [the 2014-11-07 AODG conference call](http://www.meetup.com/Africa-Open-Data/events/210071892/) committing to banging out a visualization in order to confirm some of the data found during [[the Ebola Data Jam|Datasets Listed on eboladata.org#ebola-data-jam]]. What was supposed to be a day or so of banging out a nifty visualization using the official data turned out to be much more than that.
 
 ### Meetup of 2014-12-05
+[Meetup page](http://www.meetup.com/Africa-Open-Data/events/211206302/)  
 John Tigue prepared a report, [[AODG Report 1]], for the December conference call.

@@ -9,6 +9,9 @@ This page documents the Outbreak API as an abstract model, as JSON, and via Java
     - [Cases](#cases)
     - [Locations](#locations)
 - [Formats](#formats)
+  - [JSON](#json-serialization)
+  - [CSV](#csv-serialization)
+  - [XML](#xml-serialization)
 - [Relevant standards](#relevant-standards)
   - [OSM HOT](#osm-hot)
   - [#HXL](#hxl)
@@ -129,7 +132,7 @@ This is the data format for outbreak info that **EbolaMapper** can read. These a
 
 - Times, dates, and periods are formatted according to the W3C's ISO8601 profile, [NOTE-datetime](http://www.w3.org/TR/NOTE-datetime). Here's an [overview](http://www.cl.cam.ac.uk/~mgk25/iso-time.html).
 
-### JSON
+### JSON<a name='json-serialization'></a>
 JSON is JavaScript Object Notation. JSON is the default, de facto format for Web services.
 
 Note that there is a design requirement in V1 of this API that all information be fetchable via a single HTTP Request/Response i.e. the number of HTTP Resources required to acquire the full info set is one. This is to ensure simplicity of deployment if someone wants to just produce a single data file and package it up with **EbolaMapper** for deployment for contexts where there is not permanent Internet connectivity. For example, **EbolaMapper** could be distributed via USB sticks for remote locations without any network connectivity. So, yes, this could be used as a RESTful API interface, and in the case of http://outbreakapis.com served data that is exactly what it is.
@@ -141,7 +144,7 @@ This will fetch all the information about the Ebola outbreak of 2014 for the who
 This will fetch just the top line numbers i.e. the Metadata and Summary info but not OutbreakTimeline. This is useful for small "ticker" widgets. The JSON is much smaller that `all-global-data`:  
 `http://outbreakapis.com/v1/ebola-2014/top-line`
 
-### CSV
+### CSV <a name='csv-serialization'></a>
 Why? The most important reason is to make it easy for users to deploy. Humanitarians seem to be into their spreadsheets. With spreadsheet apps it is easy to export to CSV. With a CSV reading **EbolaMapper** humanitarians could more easily make compelling visualization they could put on the Web to raise the alarm earlier.
 
 Some of the humanitarian folks have already done the work of compiling outbreak data into CSV files. So, this is the easiest way for many folks to feed data to **EbolaMapper**. 
@@ -171,8 +174,8 @@ D3.js has CSV reading capability built-in.
 #### CSV examples
 **TBD**
 
-### XML
-Why? One would expect this format to come out of the WHO data stores but none was found.
+### XML <a name='xml-serialization'></a>
+Why? One would expect this format to come out of the WHO data stores which does XML but none was found.
 
 D3.js can read XML:
 - http://bl.ocks.org/mbostock/1080941

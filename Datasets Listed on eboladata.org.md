@@ -1,3 +1,5 @@
+The site http://eboladata.org is the best place found yet in terms of Ebola2014 information. Not everything is ebola outbreak specific. For example, [Open Street Map - Republic of Sierra Leone](http://eboladata.org/dataset/open-street-map-republic-sierra-leone) is not specifically about Ebola2014 but maps of West Africa certainly are relevant. OpenStreetMaps is open data, making it especially apropos to [[Africa Open Data Meetup]].
+
 ## Ebola Data Jam
 The Ebola Data Jam event took place on Saturday, 2014-10-18 in NYC. The event's associated Web site is http://eboladata.org.
 

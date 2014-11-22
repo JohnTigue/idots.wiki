@@ -9,6 +9,7 @@ As of 2014-11-12 they have started [experimenting with APIs](http://docs.hdx.rwl
 
 2014-11-20: until they have time series data via an API, still need to deal with keeping [[Outbreak API]] data for **EbolaMapper** fresh. See [#9](https://github.com/JohnTigue/EbolaMapper/issues/9) and [#18](https://github.com/JohnTigue/EbolaMapper/issues/18)
 
+For hard core analysis of ebola related JSON from HDX see [[JSON Ebola2014 Data Found on the Web]].
 
 ### Sub-national time series data on Ebola cases and deaths
 This one that needs to be paid attention to is:  

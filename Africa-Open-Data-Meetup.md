@@ -1,2 +1,0 @@
-This project got started because John Tigue was really bothered by the lack of Ebola2014 visualizations on the Web. Then he opened his big mouth on [the 2014-11-07 conference call](http://www.meetup.com/Africa-Open-Data/events/210071892/) of [the Africa Open Data Meetup](http://www.meetup.com/Africa-Open-Data/). What was supposed to be a day or so of banging out a nifty visualization using the official data turned out to be much more than that.
-

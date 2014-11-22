@@ -34,7 +34,7 @@ Here are the names given to the datasets listed on http://eboladata.org/dataset
 
 # Analysis
 ## Short answer 
-Moving forward with "Sub-national time series data on Ebola cases and deaths in Guinea, Liberia, Sierra Leone, Nigeria and Senegal since March 2014" See [[Dataset on HDX]] for more details.
+Moving forward with "Sub-national time series data on Ebola cases and deaths in Guinea, Liberia, Sierra Leone, Nigeria and Senegal since March 2014" See [[HDX Repository]] for more details.
 
 "Caitlin Rivers' GitHub" also looks promising, after a cursory peek.
 

@@ -148,6 +148,8 @@ Some of the humanitarian folks have already done the work of compiling outbreak 
 
 The info needed to model an outbreak is rather simple and CSV suffices i.e. a single table. 
 
+
+
 Note that the data source is [JSON](http://en.wikipedia.org/wiki/JSON), that is real JavaScript data which is a better API format than [CSV](http://en.wikipedia.org/wiki/Comma-separated_values), which in this context is usually the result of someone manually exporting data from a spreadsheet. Nonetheless, easy-to-use tools will need to [be able to read CSV files as data feeds (Issue #7)](https://github.com/JohnTigue/EbolaMapper/issues/7).
 
 
@@ -157,12 +159,14 @@ D3.js has CSV reading capability built-in.
 
 [D3 assumes](https://github.com/mbostock/d3/wiki/CSV) that CSV data will comply with [IEFT RFC 4180](http://tools.ietf.org/html/rfc4180) Common Format and MIME Type for Comma-Separated Values (CSV) Files.
 
-- [ ] Relevant issue which should be tested via a naive tester trying to deploy **EbolaMapper** [Issue #6](https://github.com/JohnTigue/EbolaMapper/issues/6)
+- [ ] This should be confirmed via a naive tester (someone who has never seen any of this **EbolaMapper** stuff before) but has a spreadsheet they want to visualize. See [Issue #6](https://github.com/JohnTigue/EbolaMapper/issues/6)
 
-#### How to structure a CSV file
+#### How to structure your own CSV file
 **TBD [Issue #7](https://github.com/JohnTigue/EbolaMapper/issues/7)**
-Surely #HXL belongs in here.  
-a HXL demo: http://demo.hxlstandard.org/data/sbtf-lbr-health/map?tag=loc&org=sc-uk
+- (Caitlin Rivers' CSV)[https://github.com/cmrivers/ebola/blob/master/country_timeseries.csv] has column names like `Date`, `Day`, `Cases_Guinea`, `Deaths_Guinea`, ... and it goes on for each country. Note `Cases_UnitedStates` doesn't look like any standard.
+
+- Surely #HXL belongs in here.  
+  - a HXL demo: http://demo.hxlstandard.org/data/sbtf-lbr-health/map?tag=loc&org=sc-uk
 
 #### CSV examples
 **TBD**

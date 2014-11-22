@@ -2,20 +2,20 @@ This report was prepared by [John Tigue](https://www.linkedin.com/in/johntigue) 
 
 This document is a page in a github.com hosted wiki. Github is **the** Website where programmers share and collaborate on source code. In this case the project is called EbolaMapper. 
 
-This document surveys the state of Web visualizations of the ebola outbreak of 2014, and the data behind those visualization. It also serves as an introduction to the EbolaMapper open source software and related [[Outbreak APIs]] I have been working on, the creation of which was motivated by the situation analysis.
+This document surveys the state of Web visualizations of the ebola outbreak of 2014, and the data behind those visualization. It also serves as an introduction to the EbolaMapper open source software and related [[Outbreak API]] I have been working on, the creation of which was motivated by the situation analysis.
 
 ## Table of contents
 - [Survey of the Web's ebola 2014 outbreak data and visualizations](#survey)
 - [Analysis of the situation](#analysis)
 - [Conclusion](#conclusion)
-  - [Define Outbreak APIs](#apis) 
+  - [Define Outbreak API](#apis) 
   - [Develop open source visualizations](#code)
   - [Apply these tools to the current ebola outbreak](#ebola-mapper)
   - [Promote diffusion of the innovation](#diffuse-innovation)
 
 
 ## Survey results<a name='survey'></a>
-The good news is that since our previous meeting, [the Africa Open Data conference call of 2014-11-07](http://www.meetup.com/Africa-Open-Data/events/210071892/), the Web's availability of quality ebola outbreak visualizations has increased significantly. See this wiki's [[Gallery of Visualizations by Others]] for many examples.
+The good news is that since our previous meeting, [the Africa Open Data conference call of 2014-11-07](http://www.meetup.com/Africa-Open-Data/events/210071892/), the Web's availability of quality ebola outbreak visualizations has increased significantly. See this wiki's [[Gallery of Ebola Visualizations Found Across the Web]] for many examples.
 
 Usable data was widely available by mid 2014-10. Representative sources are cataloged in this wiki's page, [[Data on the Web Overview]]. Notable examples: 
 
@@ -24,7 +24,7 @@ Usable data was widely available by mid 2014-10. Representative sources are cata
 2. Currently, [The UN's OCHA ROWCA](http://www.unocha.org/ochain/2010/rowca.html) is updated a quality dataset on [the UN OCHA Humanitarian Data Exchange (HDX)](https://data.hdx.rwlabs.org/dataset/rowca-ebola-cases). This dataset is getting widely used, for example see [the New York Times' ebola visualization](http://www.nytimes.com/interactive/2014/07/31/world/africa/ebola-virus-outbreak-qa.html). (The Ebola Data Jam also [found this dataset](http://eboladata.org/dataset/sub-national-time-series-data-ebola-cases-and-deaths-guinea-liberia-sierra-leone-nigeria-and).)
 
 3. On 2014-11-12 HDX blogged about [API experimentation](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/#more-1731).
-Once the data was available high quality ebola outbreak visualizations proliferated, as evidence by [[this wiki's gallery|Gallery of Visualizations by Others]].
+Once the data was available high quality ebola outbreak visualizations proliferated, as evidence by [[this wiki's gallery|Gallery of Ebola Visualizations Found Across the Web]].
 
 ## Analysis<a name='analysis'></a>
 In researching this topic it became clear that there is a serious problem with getting outbreak data publicly available and visualized early in an emergency. This seems like a perfect situation for open source code reading open data through some simple APIs. Defining APIs and writing software is what I do in my professional life. So, I have started this outbreak mapping open source project.
@@ -33,8 +33,8 @@ In researching this topic it became clear that there is a serious problem with g
 
 Surprisingly, the core issue turns out to be data availability. Once good data can be easily accessed then open source code can illustrate an outbreak story with engaging interactive visualizations. This project aims to address this two part problem, mostly in preparation for future infectious disease outbreaks yet validating such work via the current Ebola 2014 Outbreak data, by:
   
-1. Defining simple epidemiological [[Outbreak APIs]] for Web services    
-2. Developing open source Web visualizations that engagingly present data read via the Outbreak APIs
+1. Defining simple epidemiological [[Outbreak API]] for Web services    
+2. Developing open source Web visualizations that engagingly present data read via the Outbreak API
 
 The convoluted story of [how usable open data on the ebola outbreak was built up](http://docs.hdx.rwlabs.org/a-new-ebola-crisis-page-built-with-open-data/) should never have happened and must be prevented from reoccurring during future outbreaks. Bravo to the folks who worked on the problem but the situation is completely unacceptable in this day and age.
 
@@ -51,7 +51,7 @@ As [Rob Baker(@rrbaker)](https://twitter.com/rrbaker) at USAID [tweeted](https:/
 
 The first case reports of the West Africa ebola outbreak were in February 2014 in Guinea, although it seems [it started in December](http://blogs.unicef.org/2014/10/27/ebola-finding-patient-zero/). The WHO released their [outbreak data](https://blog.datamarket.com/2014/10/15/ebola-data-on-datamarket/) in mid October 2014. 
 
-What if someone in Guinea could have started engagingly publishing their own data back in February 2014? What if MSF had been able to cheaply and easily deploy compelling visualizations on their Website? Open data served up via standard [[Outbreak APIs]] to outbreak visualization tools pre-built and licensed [gratis and libre](http://en.wikipedia.org/wiki/Gratis_versus_libre) would have helped.
+What if someone in Guinea could have started engagingly publishing their own data back in February 2014? What if MSF had been able to cheaply and easily deploy compelling visualizations on their Website? Open data served up via standard [[Outbreak API]] to outbreak visualization tools pre-built and licensed [gratis and libre](http://en.wikipedia.org/wiki/Gratis_versus_libre) would have helped.
 
 ## Map data
 As the recent financial support contributed by MSF and the Red Cross to [HOT's](http://hot.openstreetmap.org/) recent [MissingMaps.org](http://www.economist.com/news/international/21632520-rich-countries-are-deluged-data-developing-ones-are-suffering-drought) project demonstrates, the need for quality maps needs to be solved proactively for future outbreak and other disaster responses. Clearly, HOT is a successful open source community yet in the software start-up context such projects are actually funded by commercial interests. Now with the added fuel, MissingMaps.org's work will proceed much more quickly. But now ask: what tools will locals use that track an outbreak, using the OSM maps? 
@@ -76,7 +76,7 @@ Intrigued? Here are some sites which provide evidence that the ideas presented i
 
 This project's ongoing story record is arguably the best place on the Web for pictures of and links to Ebola 2014 visualizations. Reading through those posts is a great way to see what motivated this project.  
 
-**Aside:** Unintentionally, this [[informal survey of ebola outbreak visualizations|Gallery of Visualizations by Others]] is also good way to get an overview of where the various news outlets stand in terms of their internal visualization talent in 2014. The NYTimes hiring [Mike Bostock, a creator of D3.js](https://github.com/mbostock/d3/wiki/Gallery) was a very good move. A distant second place goes to The Economist, or maybe National Geographic. See this wiki's [[Gallery of Visualizations by Others]] page for a collection of sample ebola visualizations.
+**Aside:** Unintentionally, this [[informal survey of ebola outbreak visualizations|Gallery of Ebola Visualizations Found Across the Web]] is also good way to get an overview of where the various news outlets stand in terms of their internal visualization talent in 2014. The NYTimes hiring [Mike Bostock, a creator of D3.js](https://github.com/mbostock/d3/wiki/Gallery) was a very good move. A distant second place goes to The Economist, or maybe National Geographic. See this wiki's [[Gallery of Ebola Visualizations Found Across the Web]] page for a collection of sample ebola visualizations.
 
 ## Liberian government's dashboard
 [ebolainliberia.org](http://ebolainliberia.org/)  

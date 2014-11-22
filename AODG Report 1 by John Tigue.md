@@ -1,4 +1,4 @@
-This report was prepared by [John Tigue](https://www.linkedin.com/in/johntigue) ahead of [the Africa Open Data (AOD) conference call of 2014-12-05](http://www.meetup.com/Africa-Open-Data/events/211206302/).
+This report was prepared by [John Tigue](https://www.linkedin.com/in/johntigue) ahead of [the Africa Open Data (AODG) conference call of 2014-12-05|Africa Open Data Group].
 
 This document is a page in a github.com hosted wiki. Github is **the** Website where programmers share and collaborate on source code. In this case the project is called EbolaMapper. 
 

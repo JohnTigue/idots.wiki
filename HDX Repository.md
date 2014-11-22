@@ -2,9 +2,9 @@
 
 There are many datasets on HDX, not all of which are related to the ebola outbreak. This page focuses on some of the ebola datasets.
 
-### APIs
-(Seems that HDX may be [a highly customized instance of CKAN](https://github.com/luiscape/hdx-datastorer-ebola-cases/blob/master/code/update-resource.py).)
+(Seems that HDX may be [a highly customized instance of CKAN](https://github.com/luiscape/hdx-datastorer-ebola-cases/blob/master/code/update-resource.py).) 
 
+### APIs
 As of 2014-11-12 they have started [experimenting with APIs](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/) but they are just topline summaries, not the nitty-gritty that is in the [[Outbreak API]]. 
 
 2014-11-20: until they have time series data via an API, still need to deal with keeping [[Outbreak API]] data for **EbolaMapper** fresh. See [#9](https://github.com/JohnTigue/EbolaMapper/issues/9) and [#18](https://github.com/JohnTigue/EbolaMapper/issues/18)

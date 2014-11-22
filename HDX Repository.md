@@ -1,10 +1,14 @@
-[The Humanitarian Data Exchange](https://data.hdx.rwlabs.org/) (HDX) is **the** place to pay attention to for ebola outbreak data. See [the HDX ebola dashboard](https://data.hdx.rwlabs.org/ebola) for proof.
+[The Humanitarian Data Exchange](https://data.hdx.rwlabs.org/) (HDX) is **the** place to pay attention to for ebola outbreak data in terms of actually hosting data. See [the HDX ebola dashboard](https://data.hdx.rwlabs.org/ebola) for proof.
 
 There are many datasets on HDX, not all of which are related to the ebola outbreak. This page focuses on some of the ebola datasets.
 
-2014-11-20: still need to deal with keeping data for **EbolaMapper** fresh. Seee [#9](https://github.com/JohnTigue/EbolaMapper/issues/9) and [#18](https://github.com/JohnTigue/EbolaMapper/issues/18)
-
+### APIs
 (Seems that HDX may be [a highly customized instance of CKAN](https://github.com/luiscape/hdx-datastorer-ebola-cases/blob/master/code/update-resource.py).)
+
+As of 2014-11-12 they have started [experimenting with APIs](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/) but they are just topline summaries, not the nitty-gritty that is in the [[Outbreak API]]. 
+
+2014-11-20: until they have time series data via an API, still need to deal with keeping [[Outbreak API]] data for **EbolaMapper** fresh. See [#9](https://github.com/JohnTigue/EbolaMapper/issues/9) and [#18](https://github.com/JohnTigue/EbolaMapper/issues/18)
+
 
 ### Sub-national time series data on Ebola cases and deaths
 This one that needs to be paid attention to is:  
@@ -16,8 +20,6 @@ License: public domain
 
 This is the first highly usable data I found. The data is available as an Excell spreadsheet, Data Ebola (Public).xlsx. So, they still need to figure out how to get that information easily and automatically available via HTTP but it seems they are working on that.  
 https://github.com/luiscape/hdx-datastorer-ebola-cases
-
-As of 2014-11-12 they have started [experimenting with APIs](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/) but they are just topline summaries, not the nitty-gritty that is in the [[Outbreak APIs]]. 
 
 On 2014-11-14, JFT downloaded this and used it for development purposes.
 

@@ -13,7 +13,6 @@ This document is a page in a github.com hosted wiki. Github is **the** Website w
   - [Apply these tools to the current ebola outbreak](#ebola-mapper)
   - [Promote diffusion of the innovation](#diffuse-innovation)
 
-
 ## Survey of the state of affairs<a name='survey'></a>
 The good news is that since our previous meeting, [the Africa Open Data conference call of 2014-11-07](http://www.meetup.com/Africa-Open-Data/events/210071892/), the Web's availability of quality ebola outbreak visualizations has increased significantly. See this wiki's [[Gallery of Ebola Visualizations Found Across the Web]] for lots of eye candy, some of which is highly interactive.
 
@@ -26,6 +25,8 @@ Usable data was widely available by mid 2014-10. Representative sources are cata
 3. On 2014-11-12 [[HDX|HDX Repository]] blogged about [[ebola data API experimentation|HDX Repository#apis]].
 
 Once the data was available high quality ebola outbreak visualizations proliferated, as evidence by [[this wiki's gallery|Gallery of Ebola Visualizations Found Across the Web]]. APIs will make things even better.
+
+[[Recommendations for Data to Use in Web Apps]] provides a brief summary of known data useful for purposes of Web development.
 
 Three people deserve special mention for their excellent work in this area, see [[Other Coders]] for more details.
 - Caitlin Rivers has manually collected outbreak time series data and maintained it in a Github repository, which currently updates API-grade CSV files roughly daily with 27 people contributing to the repository.

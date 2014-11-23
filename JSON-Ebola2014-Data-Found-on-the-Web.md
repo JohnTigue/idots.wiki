@@ -4,12 +4,15 @@ Arguably any machine readable structured data could be called an API. The JSON d
 
 ### Table of contents
 - [HDX](#hdx)
+  - [The 2014-11 API experiment](#hdx-api-experiment)
+  - [The ebola dashboard](#hdx-ebola-dashboard
 - [Simon Johnson](#simon-johnson)
 - [Liberia's site](#Liberias-site)
 - [New York Times](#nytimes)
 
 ### HDX
 For more on the HDX repository, see [[HDX Repository]].
+### HDX API experiment<a name='hdx-api-experiment'></a>
 
 On 2014-11-12 CJ Hendrix blogged about ebola data API experiments going on at HDX [An API for Ebola Data](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/). This is a high level API which does not cover the information modeled in these [[Outbreak API]]. Hopefully, we can work with the on deploying the Outbreak API there.
 
@@ -75,7 +78,7 @@ The heart of that response looks like (heavily edited down):
 ```
 So, basically an assoiciation of Simon Johnson's [Ebola Financial Tracking Dashboard](http://simonbjohnson.github.io/ebola-fts-dashboard/) and [the source of the data for that dashboard](https://data.hdx.rwlabs.org/dataset/fts-ebola-coverage).
 
-#### Data for the HDX ebola dashboard
+#### Data for the HDX ebola dashboard<a name='hdx-dashboard'></a>
 The raw JSON data that HDX's ebola page reads is at:
 data.hdx.rwlabs.org/api/3/action/datastore_search_sql
 
@@ -93,6 +96,25 @@ This requires a HTTP POST. Here's the curl command for that:
 ```
 curl 'https://data.hdx.rwlabs.org/api/3/action/datastore_search_sql' --data $'%7B%22sql%22%3A%22SELECT%20%5C%22Indicator%5C%22%2C%20%5C%22Date%5C%22%2C%20%5C%22Country%5C%22%2C%20value%20FROM%20%5C%22f48a3cf9-110e-4892-bedf-d4c1d725a7d1%5C%22%20WHERE%20%5C%22Indicator%5C%22%3D\'Cumulative%20number%20of%20confirmed%2C%20probable%20and%20suspected%20Ebola%20deaths\'%20OR%20%5C%22Indicator%5C%22%3D\'Cumulative%20number%20of%20confirmed%2C%20probable%20and%20suspected%20Ebola%20cases\'%20ORDER%20BY%20%5C%22Date%5C%22%22%7D' 
 ```
+
+Which essentially returns a flat list in the form of:
+```
+
+{
+  "Date":"2014-10-10T00:00:00",
+  "Country":"Spain",
+  "Indicator":"Cumulative number of confirmed, probable and suspected Ebola cases",
+  "value":1
+},
+{
+  "Date":"2014-10-10T00:00:00",
+  "Country":"Spain",
+  "Indicator":"Cumulative number of confirmed, probable and suspected Ebola deaths",
+  "value":0
+}
+...
+```
+That is, for each (country,day) two objects, one for deaths and one for cases.
 
 ### Simon Johnson
 This has to be paid high attention. This is exactly what I want to standardize.

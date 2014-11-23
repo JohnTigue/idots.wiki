@@ -12,7 +12,8 @@ This page documents the Outbreak API as an abstract model, as JSON, and via Java
   - [Outbreak](#outbreak)
     - [Cases](#cases)
     - [Location](#location)
-- [Formats](#formats)
+- [JavaScript object model](#javascript-object-model)
+- [Serializations](#serializations)
   - [JSON](#json-serialization)
   - [CSV](#csv-serialization)
   - [XML](#xml-serialization)
@@ -112,6 +113,8 @@ No totals initially as that is unnecessarily complicated. Totals are simply deri
 
 
 ### Location<a name='location'></a>
+Note how treatment centers is available as geoJSON; clearly that is how to mark this up in JSON.
+
 Location information can be specified in two ways by name or by (latitude, longitude)
 - By name
   - [ISO 3166](http://en.wikipedia.org/wiki/ISO_3166) specifically ISO 3166-1 and ISO 3166-2.
@@ -135,8 +138,13 @@ Do not expect that to continue to work moving forward (read: deprecated). For de
 var anOutbreak = new Outbreak();
 ...
 
-## Formats 
-Format is the word used but a more technical term would be serializations or, in the case of REST, representations.
+## Outbreak JavaScript object model<a name='javascript-object-model'></a>
+The JavaScript object model is simply the abstract model realized in JavaScript. There is a one-to-one correspondence between each part of the abstract model and the various object types described here.
+
+A good reason to code against the Outbreak JavaScript interfaces rather than simply slice up the JSON is that the Outbreak library also can read CSV files that contain outbreak APIs. So, if you code up a visualization in a browser folks who know how to export data from a spreadsheet program to CSV will be able to reuse your code without modification.
+
+## Serializations
+Format is a less formal word for this; the more technical term is serializations or, in the case of REST, representations.
 
 This is the data format for outbreak info that **EbolaMapper** can read. These are serializations of the in-memory JavaScript objects defined above.
 
@@ -161,7 +169,7 @@ Some of the humanitarian folks have already done the work of compiling outbreak 
 
 The info needed to model an outbreak is rather simple and CSV suffices i.e. a single table. 
 
-
+This is kinda weird from a design perspective but CSV does break down at some level of complexity. So, what we have here is a failure... no we have a HATEOAS API where the leaves of the hyperlinked structure are CSV files. In other words an xhtml file with links to multiple CSV files. The Outbreak JavaScript Library can read this information.
 
 Note that the data source is [JSON](http://en.wikipedia.org/wiki/JSON), that is real JavaScript data which is a better API format than [CSV](http://en.wikipedia.org/wiki/Comma-separated_values), which in this context is usually the result of someone manually exporting data from a spreadsheet. Nonetheless, easy-to-use tools will need to [be able to read CSV files as data feeds (Issue #7)](https://github.com/JohnTigue/EbolaMapper/issues/7).
 

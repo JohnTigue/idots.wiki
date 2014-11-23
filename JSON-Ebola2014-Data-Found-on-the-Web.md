@@ -20,12 +20,6 @@ As CJ Hendrix wrote:
     Appeal Coverage  
     Currently Affected Countries  
 
-
-An example data fetch URL is provided:
-```
-http://data.hdx.rwlabs.org/api/action/datastore_search?resource_id=a02903a9-022b-4047-bbb5-45127b591c85&q=appeal coverage
-```
-
 A link to [the HTML page of an example dataset](https://data.hdx.rwlabs.org/dataset/topline-ebola-outbreak-figures/resource/a02903a9-022b-4047-bbb5-45127b591c85) is provided. Look for the "DATA API" button for more info. There the following text can be found.
 ```
 Query (via SQL)	http://data.hdx.rwlabs.org/api/action/datastore_search_sql
@@ -51,6 +45,33 @@ A simple ajax (JSONP) request to the data API using jQuery.
     }
   });
 ```
+
+To fetch the full 6 values:
+```
+http://data.hdx.rwlabs.org/api/action/datastore_search?resource_id=a02903a9-022b-4047-bbb5-45127b591c85
+```
+
+This URL will fetch just the appeal coverage:
+```
+http://data.hdx.rwlabs.org/api/action/datastore_search?resource_id=a02903a9-022b-4047-bbb5-45127b591c85&q=appeal coverage
+```
+The heart of that response looks like (heavily edited down):
+```
+{
+"latest_date":"2014-11-20T00:00:00",
+"title":"Appeal Coverage",
+"source_link":"https://data.hdx.rwlabs.org/dataset/fts-ebola-coverage",
+"notes":"",
+"value":0.507,
+"source":"OCHA FTS",
+"explore":"http://simonbjohnson.github.io/ebola-fts-dashboard/",
+"_full_count":"1",
+"rank":0.0901673,
+"units":"ratio",
+"_id":3
+}
+```
+So, basically an assoiciation of Simon Johnson's [Ebola Financial Tracking Dashboard](http://simonbjohnson.github.io/ebola-fts-dashboard/) and [the source of the data for that dashboard](https://data.hdx.rwlabs.org/dataset/fts-ebola-coverage).
 
 #### Data for the HDX ebola dashboard
 The raw JSON data that HDX's ebola page reads is at:

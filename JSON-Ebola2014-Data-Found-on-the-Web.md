@@ -77,8 +77,12 @@ So, basically an assoiciation of Simon Johnson's [Ebola Financial Tracking Dashb
 
 #### Data for the HDX ebola dashboard
 The raw JSON data that HDX's ebola page reads is at:
-https://data.hdx.rwlabs.org/api/3/action/datastore_search_sql
+data.hdx.rwlabs.org/api/3/action/datastore_search_sql
 
+The data is fetch via HTTP POST
+<form method='post'>
+<button name='submit'/>
+</from>
 
 The SQL seems to be:
 >SELECT \"Indicator\", \"Date\", \"Country\", value FROM \"f48a3cf9-110e-4892-bedf-d4c1d725a7d1\" WHERE \"Indicator\"='Cumulative number of confirmed, probable and suspected Ebola deaths' OR \"Indicator\"='Cumulative number of confirmed, probable and suspected Ebola cases' ORDER BY \"Date\"

@@ -9,7 +9,7 @@ As of 2014-11-12 they have started [experimenting with an API for ebola data](ht
 >It’s an experiment!  
 We have just started to experiment with the CKAN Datastore and with this dataset in particular. Most of our datasets are not datastore-enabled right now. We may shortly be adding sparklines and other visualizations that require a time series of these data, so the structure of this dataset may change
 
-This is great news because time series is exactly what this project's [[Outbreak API]] addresses. So, John Tigue is interacting with them.
+This is great news because time series is part of exactly what this project's [[Outbreak API]] addresses. So, John Tigue is interacting with them.
 
 2014-11-20: until they have time series data via an API, still need to deal with keeping [[Outbreak API]] data for **EbolaMapper** fresh. See [#9](https://github.com/JohnTigue/EbolaMapper/issues/9) and [#18](https://github.com/JohnTigue/EbolaMapper/issues/18)
 

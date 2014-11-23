@@ -1,5 +1,7 @@
 This page is a curated collection of ebola outbreak data on the Web. This collection provides an overview of the state of the situation via notable examples. It is not meant to be an exhaustive catalog.
 
+[[Recommendations for Data to Use in Web Apps]] is the place to go if looking for data to code against.
+
 The examples are broken down into three types.
 
 1. [Data catalogs](#catalogs): human readable documents and Web sites which enumerate collections of known URLs at which ebola outbreak numbers are available.

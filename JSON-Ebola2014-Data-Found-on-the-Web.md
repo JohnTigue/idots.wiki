@@ -150,14 +150,57 @@ var regionCases = [
     ...
 ```
 ### Liberia's site
-1. [ebolainliberia.org](http://ebolainliberia.org/dashboard.html)  
-Datafeed URL: http://ebolainliberia.org/data/export_main_weekly.json  
-**This is very good work** This is an excellent example for how this should be done. 
+[ebolainliberia.org](http://ebolainliberia.org/dashboard.html)  
 
-**The interesting part**: they have a separate counter for "hcw" i.e. Health Care Workers. This brings in a whole new dimension to the data, sub-sets of people. The API will need to handle this in an expandable way. For example, perhaps the breakdown is "male" and "female" and "child." Point is the API needs to be able to allow use of arbitrary labels for subsets.
+This is good work. This is an excellent example for how this should be done. 
+
+**The interesting part**: they have a separate counter for "hcw" i.e. Health Care Workers. This brings in a whole new dimension to the data, sub-sets of a population. The API will need to handle this in an expandable way. For example, perhaps the breakdown is "male" and "female" and "child." Point is the API needs to be able to allow use of arbitrary labels for subsets. (Call these "population-id" or such? Dunno.)
+
+They also have percentage change fields, e.g. 'pct_change_death_hcw'. Herm, that seems like a derivable number. Not sure if that should go in the API.
 
 One of the maps on that site seems to use this dataset:
 https://unc-crisis-team.cartodb.com/viz/374d1302-3140-11e4-9ca7-0edbca4b5057/public_map
+
+The datafeed URL is http://ebolainliberia.org/data/export_main_weekly.json. That returns a JSON object for each weekly situation report. Pretty printed, each looks like:
+```
+{
+cases_cum_probable: 2104,
+deaths: 16,
+hc_workers: null,
+total_deaths_suspected: 658,
+auto_new_deaths: null,
+hcw_cases_cum: 226,
+sit_rep__day_of_year: 291,
+CFR: "66",
+new_weekly_deaths: 280,
+new_deaths_confirmed: null,
+location__slug: "national",
+new_deaths_probable: null,
+total_deaths_confirmed: 1235,
+total_deaths_probable: 801,
+hcw_deaths_cum: 101,
+total_deaths_all: 2694,
+pct_change_cases: 55.56,
+cases_cum_confirmed: 959,
+new_weekly_deaths_hcw: 8,
+location__name: "National",
+cases_cum_suspected: 1594,
+hcw_cases_new: 2,
+new_weekly_cases_hcw: 20,
+sit_rep__date: "2014-10-18",
+pct_change_death: 30.23,
+new_weekly_cases: 448,
+pct_change_death_hcw: 700,
+cases_new_confirmed: 7,
+cases_new_suspected: 37,
+new_deaths_suspected: null,
+cases_cum: 4657,
+hcw_deaths_new: 0,
+cases_new_total: 64,
+pct_change_cases_hcw: 25,
+cases_new_probable: 20
+}
+```
 
 ### New York Times<a name='nytimes'></a>
 [The New York Times ebola visualization](http://www.nytimes.com/interactive/2014/07/31/world/africa/ebola-virus-outbreak-qa.html) uses 3 URLs for JSON data about the outbreak.

@@ -11,7 +11,7 @@ This page documents the Outbreak API as an abstract model, as JSON, and via Java
   - [Metadata](#metadata)
   - [Outbreak](#outbreak)
     - [Cases](#cases)
-    - [Locations](#locations)
+    - [Location](#location)
 - [Formats](#formats)
   - [JSON](#json-serialization)
   - [CSV](#csv-serialization)
@@ -109,9 +109,13 @@ So there are six case:
 No totals initially as that is unnecessarily complicated. Totals are simply derived numbers. Perhaps this can be added later if there is a need. Perhaps it is simply the same info but over a longer period. KISS for now i.e. basis info only. That's more of a HATEOS context.
 
 
-### Location
-- Standard area names/codes for country and region
-- Lat, Long, Alt info
+### Location<a name='location'></a>
+Location information can be specified in two ways by name or by (latitude, longitude)
+- By name
+  - [ISO 3166](http://en.wikipedia.org/wiki/ISO_3166) specifically ISO 3166-1 and ISO 3166-2.
+  - [GADM database of Global Administrative Areas](http://www.gadm.org/)
+- By geo
+  - (Lat, Long, Alt) altitude is probably overcomplicated
 
 
 ## The Outbreak JavaScript object model

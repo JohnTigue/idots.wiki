@@ -19,31 +19,34 @@ Here are the datasets listed on http://eboladata.org/dataset, [sorted by title](
 | Inbox | Summary | Name |
 |--------|---|----|
 | X | Usable | Caitlin Rivers' GitHub |
-| ? | ? | CrisisNet Ebola data |
-| ? | Ignore |  Democratic Republic of Congo Indicators |
-| ? | Usable | Ebola Treatment Centres, Isolation Wards, Hospitals and Transit Centres |
-| ? | Usable | Ebola Virus Disease in West Africa — The First 9 Months of the Epidemic and Forward Projections |
+| X | ? | CrisisNet Ebola data |
+| X | Ignore |  Democratic Republic of Congo Indicators |
+| X | Usable | Ebola Treatment Centres, Isolation Wards, Hospitals and Transit Centres |
+| X | Usable | Ebola Virus Disease in West Africa — The First 9 Months of the Epidemic and Forward Projections |
+| X | Usable | Ebola in Liberia |
+| X | Ignore | Esri Disaster Response Program |
+| X | Usable | Flowminder Estimated Mobility Patterns for West Africa |
+| X | ? | Guinea official socio economic statistics |
+| X | Usable | Health Map RSS |
 
 | ? | ? |  |
 | ? | ? |  |
 | ? | ? |  |
 | ? | ? |  |
 | ? | ? |  |
+
 | ? | ? |  |
 | ? | ? |  |
 | ? | ? |  |
 | ? | ? |  |
 | ? | ? |  |
+
 | ? | ? |  |
 | ? | ? |  |
 | ? | ? |  |
 | ? | ? |  |
 | ? | ? |  |
-| ? | ? |  |
-| ? | ? |  |
-| ? | ? |  |
-| ? | ? |  |
-| ? | ? |  |
+
 | ? | ? |  |
 | ? | ? |  |
 
@@ -52,8 +55,6 @@ Here are the datasets listed on http://eboladata.org/dataset, [sorted by title](
 1. ReliefWeb
 1. Liberia Ministry of Health & Social Welfare
 2. NetHope Open Humanitarian Data Repository
-3. Esri Disaster Response Program
-4. Ebola in Liberia
 5. Sierra Leone official regional statistics
 6. Liberia official regional statistics
 7. Liberia official economic data
@@ -67,18 +68,19 @@ Here are the datasets listed on http://eboladata.org/dataset, [sorted by title](
 
 # Analysis
 ## Short answer 
-Moving forward with "Sub-national time series data on Ebola cases and deaths in Guinea, Liberia, Sierra Leone, Nigeria and Senegal since March 2014" See [[HDX Repository]] for more details.
+Moving forward with `Sub-national time series data on Ebola cases and deaths in Guinea, Liberia, Sierra Leone, Nigeria and Senegal since March 2014`. See [[HDX Repository]] for more details.
 
-"Caitlin Rivers' GitHub" also looks promising, after a cursory peek.
+`Caitlin Rivers' GitHub` is the place to go for CSV timeseries data.
 
 ## Long answer
 The EbolaMapper widget will need datasources (i.e. the app and the data are separate things, with the data source being specified via an HTTP URL). We'll need to come up with an API aka data structure to that data but first let's see which of the above 14 are candidates for feeding to EbolaMapper.
 
 The following are quick notes on each of the data sources
 ##### Caitlin Rivers' GitHub
-**_This looks promising_**  
 http://eboladata.org/dataset/caitlin-rivers-github  
-The github links have CSV files. The DataMart stuff mentions APIs but download of files required login, so passed on.
+- The github links have high quality CSV files. 
+- The DataMart stuff mentions APIs but download of files required login, so passed on.
+Good stuff. The basis of many folks numbers. See [[Other Coders#caitlin-rivers]] for more info.
 
 ##### Democratic Republic of Congo Indicators
 http://eboladata.org/dataset/democratic-republic-congo-indicators  
@@ -91,22 +93,55 @@ This does have JSON. Not really clear what's going on or what is available. They
 
 ##### Ebola Treatment Centres, Isolation Wards, Hospitals and Transit Centres
 http://eboladata.org/dataset/ebola-treatment-centres-isolation-wards-hospitals-and-transit-centres  
-Essentially a link to a google doc:
-https://docs.google.com/spreadsheets/d/1iR-JFC3CUykIHfw88Plvfoukvww6AZaf-EYYrOn_KYw/edit#gid=1656685143
+Essentially a link to a google doc: http://goo.gl/pVb4GC
+
 This is Simon Johnson and Luis Capelo work so it is good stuff.
 Notice the #HXL being used. Updated daily.
+This on [GitHub as GeoJson](https://github.com/BrcMapsTeam/Ebola_2014_West_Africa_medical_centres/blob/master/Ebola_medical_centres_open_closed_pending.geojson)
 
-#### Ebola Virus Disease in West Africa — The First 9 Months of the Epidemic and Forward Projections
+##### Ebola Virus Disease in West Africa — The First 9 Months of the Epidemic and Forward Projections
 http://eboladata.org/dataset/ebola-virus-disease-west-africa-%E2%80%94-first-9-months-epidemic-and-forward-projections  
 CSV. Quality data.
 
+##### Ebola in Liberia
+http://eboladata.org/dataset/ebola-liberia   
+This is links to ebolainliberia.org  
+High quality stuff.
 
+##### Esri Disaster Response Program
+http://eboladata.org/dataset/esri-disaster-response-program  
 
+Some good visualizations. E.g.
+http://www.esri.com/services/disaster-response/drought-famine-disease/ebola-outbreak-cases
 
+Not free enough with the license:
+"Do not copy or reuse without permission from Direct Relief: http://www.directrelief.org/about/faqs/"
 
+pro: OpenStreetMaps
 
+E.g.
+http://www.esri.com/services/disaster-response/drought-famine-disease/ebola-outbreak-cases
 
+##### Flowminder Estimated Mobility Patterns for West Africa
+http://eboladata.org/dataset/flowminder-estimated-mobility-patterns-west-africa  
 
+Very interesting. Must have come from http://www.flowminder.org/
+Large, e.g. 20Mb, CSV files of predicted motion between regions, based on cell phone data. Might make for an interesting vis.
+
+##### Guinea official socio economic statistics
+http://eboladata.org/dataset/guinea-official-socio-economic-statistics  
+Failed to get to data via UI...
+
+##### Health Map RSS
+http://eboladata.org/dataset/health-map-rss  
+A link to http://healthmap.org/rss/ebola-all.rss  
+Seemingly a collection of news items about ebola.
+Has geo info for each item:
+```xml
+<georss:point>-25.734970 134.489563</georss:point>
+<geo:lat>-25.734970</geo:lat>
+<geo:long>134.489563</geo:long>
+```
 
 ##### ReliefWeb
 _TBD_  
@@ -129,23 +164,6 @@ http://services1.arcgis.com/ZGrptGlLV2IILABw/arcgis/rest/services/EbolaCountries
 
 http://services1.arcgis.com/ZGrptGlLV2IILABw/arcgis/rest/services/EbolaCountriesUpdatedAugust15/FeatureServer/0?f=pjson
 
-##### Esri Disaster Response Program
-_Ignore_  
-http://eboladata.org/dataset/esri-disaster-response-program
-
-Some good visualizations. E.g.
-http://www.esri.com/services/disaster-response/drought-famine-disease/ebola-outbreak-cases
-
-Not free enough with the license:
-"Do not copy or reuse without permission from Direct Relief: http://www.directrelief.org/about/faqs/"
-
-OpenStreetMaps
-
-E.g.
-http://www.esri.com/services/disaster-response/drought-famine-disease/ebola-outbreak-cases
-
-##### Ebola in Liberia
-_TBD_  
 
 ##### Sierra Leone official regional statistics
 _TBD_  

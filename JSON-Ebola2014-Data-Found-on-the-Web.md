@@ -154,6 +154,8 @@ var regionCases = [
 Datafeed URL: http://ebolainliberia.org/data/export_main_weekly.json  
 **This is very good work** This is an excellent example for how this should be done. 
 
+**The interesting part**: they have a separate counter for "hcw" i.e. Health Care Workers. This brings in a whole new dimension to the data, sub-sets of people. The API will need to handle this in an expandable way. For example, perhaps the breakdown is "male" and "female" and "child." Point is the API needs to be able to allow use of arbitrary labels for subsets.
+
 One of the maps on that site seems to use this dataset:
 https://unc-crisis-team.cartodb.com/viz/374d1302-3140-11e4-9ca7-0edbca4b5057/public_map
 

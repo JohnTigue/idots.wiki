@@ -27,7 +27,7 @@ Usable data was widely available by mid 2014-10. Representative sources are cata
 
 Once the data was available high quality ebola outbreak visualizations proliferated, as evidence by [[this wiki's gallery|Gallery of Ebola Visualizations Found Across the Web]]. APIs will make things even better.
 
-Three people deserve special note for their excellent work in this area, see [[Other Coders]] for more details.
+Three people deserve special mention for their excellent work in this area, see [[Other Coders]] for more details.
 - Caitlin Rivers has manually collected outbreak time series data and maintained it in a Github repository, which currently updates API-grade CSV files roughly daily with 27 people contributing to the repository.
 - Simon Johnson has banged out by far the best visualizations to date.
 - Luis Capelo has done excellent work at the HDX on the back end repository and their ebola dashboard.

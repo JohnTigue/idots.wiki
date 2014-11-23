@@ -5,7 +5,7 @@ Arguably any machine readable structured data could be called an API. The JSON d
 ### Table of contents
 - [HDX](#hdx)
   - [The 2014-11 API experiment](#hdx-api-experiment)
-  - [The ebola dashboard](#hdx-ebola-dashboard
+  - [The ebola dashboard](#hdx-ebola-dashboard)
 - [Simon Johnson](#simon-johnson)
 - [Liberia's site](#Liberias-site)
 - [New York Times](#nytimes)
@@ -78,7 +78,7 @@ The heart of that response looks like (heavily edited down):
 ```
 So, basically an assoiciation of Simon Johnson's [Ebola Financial Tracking Dashboard](http://simonbjohnson.github.io/ebola-fts-dashboard/) and [the source of the data for that dashboard](https://data.hdx.rwlabs.org/dataset/fts-ebola-coverage).
 
-#### Data for the HDX ebola dashboard<a name='hdx-dashboard'></a>
+#### Data for the HDX ebola dashboard<a name='hdx-ebola-dashboard'></a>
 The raw JSON data that HDX's ebola page reads is at:
 data.hdx.rwlabs.org/api/3/action/datastore_search_sql
 

@@ -201,7 +201,81 @@ pct_change_cases_hcw: 25,
 cases_new_probable: 20
 }
 ```
+They also have JSON for a weekly drilldown:  
+http://ebolainliberia.org/data/regional_drilldown.json
 
+This has detailed data for each county, for example
+```
+{
+new_weekly_cases: [
+-632,
+3,
+-2,
+91,
+891,
+1090,
+-2068,
+1755,
+-1757,
+1632,
+-1477,
+-158,
+3,
+336,
+-339,
+0,
+17,
+22,
+-39,
+1215,
+-1215,
+46,
+1372,
+-1418,
+228,
+-160,
+60,
+-119,
+492
+],
+cases_cum: 2073,
+location__name: "Montserrado County",
+hcw_cases_cum: 94,
+hcw_deaths_cum: 34,
+total_deaths_all: 1369,
+new_weekly_deaths: [
+-522,
+0,
+1,
+62,
+545,
+761,
+-1366,
+1220,
+-1223,
+1081,
+-949,
+-131,
+0,
+257,
+-258,
+1,
+14,
+20,
+-35,
+741,
+-740,
+36,
+890,
+-926,
+189,
+-136,
+64,
+-109,
+357
+]
+},
+```
 ### New York Times<a name='nytimes'></a>
 [The New York Times ebola visualization](http://www.nytimes.com/interactive/2014/07/31/world/africa/ebola-virus-outbreak-qa.html) uses 3 URLs for JSON data about the outbreak.
 - http://graphics8.nytimes.com/newsgraphics/2014/07/31/ebola-qa/647495c5817baefdea1cc891eface83f8b1e4f57/cases.json

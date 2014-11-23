@@ -2,7 +2,7 @@ This report was prepared by [John Tigue](https://www.linkedin.com/in/johntigue) 
 
 This document surveys the state of Web visualizations of the 2014 ebola outbreak in West Africa, and the data behind those visualization. It also serves as an introduction to the **EbolaMapper** open source software and related [[Outbreak API]] I have been working on, the creation of which was motivated by the situation analysis.
 
-(This document is a page in a github.com hosted wiki. Github is **the** Website where programmers share and collaborate on source code. In this case the project is called EbolaMapper.) 
+This document is a page in a github.com hosted wiki. Github is **the** Website where programmers share and collaborate on source code. In this case the project is called **EbolaMapper**. The list to the right of this text, entitle **Pages**, is simply alphabetical by wiki page title. This document weaves those pages into a coherent story with many links into the rest of this wiki.
 
 ## Table of contents
 - [Survey of the Web's ebola 2014 outbreak data and visualizations](#survey)

@@ -15,7 +15,7 @@ This document is a page in a github.com hosted wiki. Github is **the** Website w
 
 
 ## Survey of the state of affairs<a name='survey'></a>
-The good news is that since our previous meeting, [the Africa Open Data conference call of 2014-11-07](http://www.meetup.com/Africa-Open-Data/events/210071892/), the Web's availability of quality ebola outbreak visualizations has increased significantly. See this wiki's [[Gallery of Ebola Visualizations Found Across the Web]] for many examples.
+The good news is that since our previous meeting, [the Africa Open Data conference call of 2014-11-07](http://www.meetup.com/Africa-Open-Data/events/210071892/), the Web's availability of quality ebola outbreak visualizations has increased significantly. See this wiki's [[Gallery of Ebola Visualizations Found Across the Web]] for lots of eye candy, some of which is highly interactive.
 
 Usable data was widely available by mid 2014-10. Representative sources are cataloged in this wiki's page, [[Data on the Web Overview]]. Some examples are worth noting.
 

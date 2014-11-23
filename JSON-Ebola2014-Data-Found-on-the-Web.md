@@ -9,6 +9,8 @@ Arguably any machine readable structured data could be called an API. The JSON d
 - [New York Times](#nytimes)
 
 ### HDX
+For more on the HDX repository, see [[HDX Repository]].
+
 On 2014-11-12 CJ Hendrix blogged about ebola data API experiments going on at HDX [An API for Ebola Data](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/). This is a high level API which does not cover the information modeled in these [[Outbreak API]]. Hopefully, we can work with the on deploying the Outbreak API there.
 
 As CJ Hendrix wrote:

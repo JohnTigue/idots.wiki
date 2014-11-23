@@ -89,6 +89,8 @@ Well, this might be OutbreakTimeSeries. Perhaps the epi folks have a name for su
 
 
 #### Cases
+- [ ] Need to get sub-populations going `male`, '<10yo', 'heath-care-worker', etc. Clearly these names are values and there is a list of know values/tags to use.
+
 These two should probably be separate columns/fields
 - what
   - death
@@ -98,7 +100,7 @@ These two should probably be separate columns/fields
   - suspected
   - confirmed
 
-So there are six case:
+So there are six permutations:
 - cases, probable
 - cases, suspected
 - cases, confirmed

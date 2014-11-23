@@ -13,12 +13,6 @@ Ebola outbreak data is available at this project via the [[Outbreak API]], licen
 
 The following information was collected early in development while searching for dataset that could be format via the [[Outbreak API]] such that **EbolaMapper** could have some data to visualize. 
 
-## Datasets <a name='#datasets'></a>
-1. UN  
-On 2014-10-16 [Hans Rosling tweeted](https://twitter.com/HansRosling/status/522906648638418944):
-> "The Un data on the Ebola epidemic is now freely available on the Internet"  
-The link goes to the [DataMarket blog](https://blog.datamarket.com/2014/10/15/ebola-data-on-datamarket/). The data was originally manually curated by [Caitlin Rivers](https://github.com/cmrivers/ebola)
-
 ## Catalog documents <a name='#catalogs'></a>
 1. Gapminder's list  
 [List of datasources on the Web](https://docs.google.com/document/d/1heaGh57rLNxvuvgBrnrlu1HKUy6oVqJQBKoSkOgSCFg/edit) (a Google Doc)  

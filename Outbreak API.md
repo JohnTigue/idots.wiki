@@ -174,10 +174,29 @@ D3.js has CSV reading capability built-in.
 
 #### How to structure your own CSV file
 **TBD [Issue #7](https://github.com/JohnTigue/EbolaMapper/issues/7)**
-- (Caitlin Rivers' CSV)[https://github.com/cmrivers/ebola/blob/master/country_timeseries.csv] has column names like `Date`, `Day`, `Cases_Guinea`, `Deaths_Guinea`, ... and it goes on for each country. Note `Cases_UnitedStates` doesn't look like any standard.
+(Caitlin Rivers' CSV)[https://github.com/cmrivers/ebola/blob/master/country_timeseries.csv] has column names like `Date`, `Day`, `Cases_Guinea`, `Deaths_Guinea`, ... and it goes on for each country. Note `Cases_UnitedStates` doesn't look like any standard.
 
-- Surely #HXL belongs in here.  
-  - a HXL demo: http://demo.hxlstandard.org/data/sbtf-lbr-health/map?tag=loc&org=sc-uk
+Johnson and Capelo are using #HXL in [the treatment centers spreadsheet](https://docs.google.com/spreadsheets/d/1iR-JFC3CUykIHfw88Plvfoukvww6AZaf-EYYrOn_KYw/edit#gid=1656685143)
+- #status	
+- #loc_id	
+- #country	
+- #adm1 #adm1_id	
+- #adm2#adm2_id	
+- #loc #loctype	
+- #status	
+- #people_num	
+- #x_notes	
+- #report_date	
+- #source_lnk	
+- #from_date	
+- #to_date	
+- #loc_lnk	
+- #lat_deg	
+- #lon_deg	
+- #x_verified	
+- #people_num
+
+An HXL demo: http://demo.hxlstandard.org/data/sbtf-lbr-health/map?tag=loc&org=sc-uk
 
 #### CSV examples
 **TBD**

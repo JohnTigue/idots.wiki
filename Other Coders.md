@@ -20,6 +20,9 @@ For example, [in 2014-08 he started working](https://github.com/luiscape/Ebola-N
 https://github.com/luiscape/hdx-datastorer-ebola-cases  
 >Collection of scripts to manage datasets on CKAN's DataStore.  
 
+https://github.com/luiscape/hdx-datastorer-ebola-cases/blob/master/data/data.csv  
+A well data typed CSV file that seems to get updated now and again. New info is appended to the end. It has the top line numbers broken out by country. For each country, info like cases (suspected, confirmed, probable), same for deaths, both of those as Case fatality rate (CFR).
+
 [Some code in here](https://github.com/luiscape/hdx-datastorer-ebola-cases/blob/master/code/fetch-file.py) fetches data from an URL: 
 ```
 https://data.hdx.rwlabs.org/api/action/resource_show?id=a02903a9-022b-4047-bbb5-45127b591c85

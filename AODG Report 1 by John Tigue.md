@@ -12,6 +12,8 @@ This document is a page in a github.com hosted wiki. Github is **the** Website w
   - [Develop open source visualizations which read via the Outbreak API](#code)
   - [Apply these tools to the current ebola outbreak](#ebola-mapper)
   - [Promote diffusion of the innovation](#diffuse-innovation)
+- [Call to action](#call-to-action)
+- [Further information](#further-info)
 
 ## Survey of the state of affairs<a name='survey'></a>
 The good news is that since our previous meeting, [the Africa Open Data conference call of 2014-11-07](http://www.meetup.com/Africa-Open-Data/events/210071892/), the Web's availability of quality ebola outbreak visualizations has increased significantly. See this wiki's [[Gallery of Ebola Visualizations Found Across the Web]] for lots of eye candy, some of which is highly interactive.
@@ -118,17 +120,16 @@ Note that these type of tools can work without a network connection (for example
 
 Clearly, one D3.js coder (such as Simon) can work wonders once they have high quality data to work with. If such dashboard widgets were made freely available, then in the future a "script kiddie" could put up a dashboard in a few hours.
  
-## Conclusion <a name='conclusion'></a>
- 
-#Jump in!
+## Call to action <a name='call-to-action'></a>
 So, if this sounds interesting to you please jump in and help with this open source project. All skills, technical or not, can be brought to bear.
+- [The To Do List](https://github.com/JohnTigue/EbolaMapper/wiki/To-Do-List) provides an overview of where things are at.  
+- [The Issue Tracker](https://github.com/JohnTigue/EbolaMapper/issues) is where to find the nitty-gritty.
+
+## Further information <a name='further-info'></a>
+My blog posts on the topic can be found at:
+http://tigue.com/category/ebola/
 
 Most information is in this project's wiki (of which this page is a member):  
 https://github.com/JohnTigue/EbolaMapper/wiki
 
-If you do want to jump in and get involved:  
-[The To Do List](https://github.com/JohnTigue/EbolaMapper/wiki/To-Do-List) provides an overview of where things are at.  
-[The Issue Tracker](https://github.com/JohnTigue/EbolaMapper/issues) is where to find the nitty-gritty.
-
-Follow the blog to stay abreast of developments:
-http://reconstrue.com/category/ebola/
+Feel free to email me at john@tigue.com ("ebola" in the subject line will help me see it)

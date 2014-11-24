@@ -28,9 +28,9 @@ My conclusion of the above mentioned analysis is that Web app usable data was wi
 
 3. On 2014-11-12 [[HDX|HDX Repository]] blogged about [[ebola data API experimentation|HDX Repository#apis]].
 
-Once the data was available high quality ebola outbreak visualizations proliferated, as evidence by [[this wiki's gallery|Gallery of Ebola Visualizations Found Across the Web]]. Web app friendly (read:JSON) APIs would improve the situation greatly.
-
 [[Recommendations for Data to Use in Web Apps]] provides a brief summary of known data useful for purposes of Web development.
+
+Once the data was available high quality ebola outbreak visualizations proliferated, as evidence by [[this wiki's gallery|Gallery of Ebola Visualizations Found Across the Web]]. Web app-friendly APIs (read:JSON) would improve the situation greatly.
 
 Three people deserve special mention for their excellent work in this area, see [[Other Coders]] for more details.
 - Caitlin Rivers has manually collected outbreak time series data and maintained it in a Github repository, which currently updates API-grade CSV files roughly daily with 27 people contributing to the repository.

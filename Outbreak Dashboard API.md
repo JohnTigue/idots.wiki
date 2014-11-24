@@ -2,7 +2,9 @@
 - http://swagger.io/  
 - https://helloreverb.com/developers/swagger
 
-This page documents the Outbreak API as an abstract model, as JSON, and via JavaScript object model. CSV and XML representations are also addressed.
+This page documents the Outbreak Dashboard API as an abstract model and then specific serializations of the abstract model in JSON, CSV, and XML. 
+
+There is separately a JavaScript module, `outbreak-dashboard`, which reads all three serializations defined in this document. `outbreak-dashboard` runs in node.js and in Web browsers. See [[outbreak-dashboard]] for details.
 
 ## Table of Contents
 - [Introduction](#introduction)

@@ -13,7 +13,11 @@ Load it up in full screen, dial in the UI on what you want to discuss, and [[rec
 - Fork it  
 This project is in the public domain
 -->
-# Users
+
+## Motivation
+For a motivational illustrations of **why** this project check out [[Motivation]].
+
+## Users
 Potential users of **EbolaMapper** include:
 - News organizations large and small
 - Governments large and small
@@ -22,7 +26,7 @@ Potential users of **EbolaMapper** include:
 
 Note: these tools were initially developed for the West Africa Ebola Outbreak of 2014. As such they are specifically designed to work in situations where connectivity to the Internet is limited, which is actually one of the features that sharply differentiates this project from other excellent visualizations tools which all require a connection to dynamic Web servers.
 
-# Goals
+## Goals
 **EbolaMapper** is the proof-of-concept, front-end, Web browser-based, white label widget for [single page apps](http://en.wikipedia.org/wiki/Single-page_application) (optionally iframe embeddable) that can read and visualize outbreak data found on the Web. 
 
 Turns out a major task of **EbolaMapper** project is to define [[Outbreak API], curate some outbreak data, and the provide/host the data as a Web service. 
@@ -33,5 +37,5 @@ There are many ebola visualization but very, very few that can be considered exc
 
 A very important goal is to work with news outlets with an eye towards the future. Work with them so that their internal cultures know of the **OutbreakWidgets** and [[Outbreak API]] so that they will know how to get info out earlier. In this view, Ebola2014 is just a trial run for future outbreaks, certainly with regard to these tools which came too late. Next time though...
 
-# How you can help
+## How you can help
 Does this sound interesting? Well, get some caffeine and check out the [[To Do List]] for an overview where things are, and aren't. Of course, [the issue tracker](https://github.com/JohnTigue/EbolaMapper/issues) is where the nitty gritty details get hashed out.

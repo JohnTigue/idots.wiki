@@ -23,12 +23,22 @@ This page documents the Outbreak API as an abstract model, as JSON, and via Java
   - [UN OCHA ReliefWeb APIs](#un-ocha-reliefweb-apis)
 
 ## Introduction
-Outbreak API is as simple as what the name implies: an API for the timeline of an outbreak. The core data model is:
+Outbreak API is an intentionally simply API for information related to the timeline of an outbreak. The core data model is:
 - a sequence of periods of time
-- Each period has a list of locations (each an area ID or Lat+Long coords) 
-- Each location has values for qualified (probable, suspected, or confirmed) deaths and cases
+- Each (time-period) has a list of locations (each an area ID or Lat+Long coords) 
+- Each (time-period, location) has a list of (sub-)populations
+- Each (time-period, location, sub-population) has a few attributes
+  - cases, probable
+  - cases, suspected
+  - cases, confirmed
+  - deaths, probable
+  - deaths, suspected
+  - deaths, confirmed
+  - basis reproductive number
 
-There are other aspects of crisis response. Some have APIs and some do not. This is very specific, intentionally. If this succeeds then maybe other aspects of crisis response can be addressed. Small wins first. And this one would have a big payoff.
+This information is sufficient for high level outbreak dashboards to be easily created. This model is very specific and simple, intentionally. Small wins first. And this one would have a big payoff.
+
+There are other aspects of epidemic outbreaks. Some have APIs and some do not.  If this dashboard-enabling Outbreak API succeeds then maybe other aspects of crisis response can be addressed. 
 
 ## Is there real need for a new standard API?
 There may well be a need for a new API for epidemic outbreak detailed data. At the very least, this project's tools need a simple API to move forward. But more generally this seems to satisfy [the prerequisites for starting a reusable standard](http://cafe.elharo.com/programming/dont-design-for-reuse/

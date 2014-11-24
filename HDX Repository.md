@@ -5,6 +5,8 @@ There are many datasets on HDX, not all of which are related to the ebola outbre
 (Seems that HDX may be [a highly customized instance of CKAN](https://github.com/OCHA-DAP/hdx-ckan).) 
 
 ### APIs
+Since at least 2013-10, these folks have completely understood what needs to be done on the API front, see [Data APIs page on their wiki](https://github.com/OCHA-DAP/ProjectWiki/wiki/Data-APIs).
+
 As of 2014-11-12 they have started [experimenting with an API for ebola data](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/). Initially the information is extremely simple, just top line summaries, not the nitty-gritty that is in the [[Outbreak API]]. As CJ Hendrix wrote in the announcement:
 >It’s an experiment!  
 We have just started to experiment with the CKAN Datastore and with this dataset in particular. Most of our datasets are not datastore-enabled right now. We may shortly be adding sparklines and other visualizations that require a time series of these data, so the structure of this dataset may change

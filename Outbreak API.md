@@ -38,7 +38,7 @@ Outbreak API is an intentionally simply API for information related to the timel
 
 This information is sufficient for high level outbreak dashboards to be easily created. This model is very specific and simple, intentionally. Small wins first. And this one would have a big payoff.
 
-There are other aspects of epidemic outbreaks. Some have APIs and some do not.  If this dashboard-enabling Outbreak API succeeds then maybe other aspects of crisis response can be addressed. 
+There are other aspects of epidemic outbreaks. Some have APIs and some do not. This Outbreak API only cover what was just describe. Mashing that up with other APIs can enable all manner of monitoring tools. If this dashboard-enabling Outbreak API succeeds then maybe other aspects of crisis response can be addressed. 
 
 ## Is there really need for a new standard API?
 There may well be a need for a new API for epidemic outbreak detailed data. At the very least, this project's tools need a simple API to move forward. But more generally this seems to satisfy [the prerequisites for starting a reusable standard](http://cafe.elharo.com/programming/dont-design-for-reuse/

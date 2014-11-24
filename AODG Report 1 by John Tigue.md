@@ -18,7 +18,9 @@ This document is a page in a github.com hosted wiki. Github is **the** Website w
 ## Survey of the state of affairs<a name='survey'></a>
 The good news is that since our previous meeting, [the Africa Open Data conference call of 2014-11-07](http://www.meetup.com/Africa-Open-Data/events/210071892/), the Web's availability of quality ebola outbreak visualizations has increased significantly. See this wiki's [[Gallery of Ebola Visualizations Found Across the Web]] for lots of eye candy, some of which is highly interactive.
 
-Usable data was widely available by mid 2014-10. Representative sources are cataloged in this wiki's page, [[Ebola Outbreak Data on the Web Overview]]. Some examples are worth noting.
+One of my action items from the previous meeting was to review the datasets on http://eboladata.org. See [[Datasets Listed on eboladata.org]] for a high level overview. That page in turn links into some detailed technical analysis of some of the more interesting datasets.
+
+My conclusion of the above mentioned analysis is that Web app usable data was widely available by mid 2014-10. Representative sources are cataloged in this wiki's page, [[Ebola Outbreak Data on the Web Overview]]. Some examples are worth noting.
 
 1. On [2014-10-16 Hans Rosling tweeted](https://twitter.com/HansRosling/status/522906648638418944), "The UN data on the Ebola epidemic is now freely available on the Internet" (data which seems to be based on one of the [[datasets cataloged by the Ebola Data Jam|Datasets Listed on eboladata.org#ebola-data-jam]] of 2014-10-18, specifically [[Caitlin Rivers' GitHub|Other Coders#caitlin-rivers]].  
 

@@ -1,4 +1,9 @@
-There are other software developers working in this space. This page lists notable individuals whose work is worth checking out.
+There are other software developers working in this space. This page lists, alphabetically, notable individuals and their ebola related work.
+
+Table of Contents
+- [Luis Capelo](#luis-capelo)
+- [Simon Johnson](#simon-johnson)
+- [Caitlin Rivers](#caitlin-river)
 
 ## Luis Capelo
 Github: [luiscape](https://github.com/luiscape)  

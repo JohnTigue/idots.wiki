@@ -8,8 +8,8 @@ This document is a page in a github.com hosted wiki. Github is **the** Website w
 - [Survey of the Web's ebola 2014 outbreak data and visualizations](#survey)
 - [Analysis of the situation](#analysis)
 - [Conclusion](#conclusion)
-  - [Define Outbreak API](#apis) 
-  - [Develop open source visualizations](#code)
+  - [Define Outbreak API](#api) 
+  - [Develop open source visualizations which read via the Outbreak API](#code)
   - [Apply these tools to the current ebola outbreak](#ebola-mapper)
   - [Promote diffusion of the innovation](#diffuse-innovation)
 
@@ -48,6 +48,20 @@ The convoluted story of [how usable open data on the ebola outbreak was built up
 Moving forward, it is a goal of this project to very quickly support the deployment of Ebola 2014 Outbreak visualizations on various Websites (news, governmental, NGO, and blogs). Due to the non-pervasive network availability in West African (and in the future, other developing areas in similar situations) these Web page tools have been designed to work without live Internet access. After validation is realized by helping the world to visualize the Ebola 2014 Outbreak, the tools will be thoroughly documented so they are at the ready for the next outbreak, global or local.
 
 Producing and documenting how to use such tools in preparation for whatever infectious disease outbreak next occurs (globally or locally) will be the main deliverable of this project. Those tools will be housed in this repository.
+
+## Conclusion <a name='conclusion' ></a>
+### Define Outbreak API <a name='api'></a>
+### Develop open source visualizations which read data via the Outbreak API <a name='code'></a>
+### Apply these tools to the current ebola outbreak <a name='ebola-mapper' ></a>
+### Promote diffusion of the innovation <a name='diffuse-innovation' ></a>
+- Work with major news outlets, educating them to what is available.
+- Help NGOs and philanthropics deploy **EbolaMapper** widgets
+- Package the JavaScript Outbreak library as a node.js module and publish it on npm
+
+
+
+
+
 
 # Motivation
 In researching this situation, the main conclusion is that readily available, liberally licensed open source tools for producing visually engaging outbreak dashboards can help mobilize a response earlier.

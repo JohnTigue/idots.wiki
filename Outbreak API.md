@@ -40,7 +40,7 @@ This information is sufficient for high level outbreak dashboards to be easily c
 
 There are other aspects of epidemic outbreaks. Some have APIs and some do not.  If this dashboard-enabling Outbreak API succeeds then maybe other aspects of crisis response can be addressed. 
 
-## Is there real need for a new standard API?
+## Is there really need for a new standard API?
 There may well be a need for a new API for epidemic outbreak detailed data. At the very least, this project's tools need a simple API to move forward. But more generally this seems to satisfy [the prerequisites for starting a reusable standard](http://cafe.elharo.com/programming/dont-design-for-reuse/
 ).
 

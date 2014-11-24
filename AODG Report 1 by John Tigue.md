@@ -28,7 +28,7 @@ My conclusion of the above mentioned analysis is that Web app usable data was wi
 
 3. On 2014-11-12 [[HDX|HDX Repository]] blogged about [[ebola data API experimentation|HDX Repository#apis]].
 
-Once the data was available high quality ebola outbreak visualizations proliferated, as evidence by [[this wiki's gallery|Gallery of Ebola Visualizations Found Across the Web]]. APIs will make things even better.
+Once the data was available high quality ebola outbreak visualizations proliferated, as evidence by [[this wiki's gallery|Gallery of Ebola Visualizations Found Across the Web]]. Web app friendly (read:JSON) APIs would improve the situation greatly.
 
 [[Recommendations for Data to Use in Web Apps]] provides a brief summary of known data useful for purposes of Web development.
 

@@ -7,7 +7,7 @@ This document is a page in a github.com hosted wiki. Github is **the** Website w
 ## Table of contents
 - [Survey of the Web's ebola 2014 outbreak data and visualizations](#survey)
 - [Analysis of the situation](#analysis)
-- [Conclusion](#conclusion)
+- [Next actions](#next-actions)
   - [Define Outbreak API](#api) 
   - [Develop open source visualizations which read via the Outbreak API](#code)
   - [Apply these tools to the current ebola outbreak](#ebola-mapper)
@@ -49,7 +49,7 @@ Moving forward, it is a goal of this project to very quickly support the deploym
 
 Producing and documenting how to use such tools in preparation for whatever infectious disease outbreak next occurs (globally or locally) will be the main deliverable of this project. Those tools will be housed in this repository.
 
-## Conclusion <a name='conclusion' ></a>
+## Next Actions <a name='next-actions' ></a>
 ### Define Outbreak API <a name='api'></a>
 ### Develop open source visualizations which read data via the Outbreak API <a name='code'></a>
 ### Apply these tools to the current ebola outbreak <a name='ebola-mapper' ></a>
@@ -57,7 +57,7 @@ Producing and documenting how to use such tools in preparation for whatever infe
 - Work with major news outlets, educating them to what is available.
 - Help NGOs and philanthropics deploy **EbolaMapper** widgets
 - Package the JavaScript Outbreak library as a node.js module and publish it on npm
-
+- Provide introductory HOWTO instructions for various levels of technical expertise on how to deploy these tools during future outbreaks.
 
 
 

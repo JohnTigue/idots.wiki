@@ -38,31 +38,51 @@ Three people deserve special mention for their excellent work in this area, see 
 - Luis Capelo has done excellent work at the HDX on the back end repository and their ebola dashboard.
 
 ## Analysis<a name='analysis'></a>
-In researching this topic it became clear that there is a serious problem with getting outbreak data publicly available and visualized early in an emergency. This seems like a perfect situation for open source code reading open data through some simple APIs. Defining APIs and writing software is what I do in my professional life. So, I have started this outbreak mapping open source project.
+In researching this topic it became clear that there is a serious problem with getting outbreak data publicly available and visualized early in an emergency. This seems like a perfect situation for open source code reading open data through some simple APIs. Defining APIs and writing software is what I do in my professional life. So, I have started this open source project with the following goals.
 
- and software repository provide analysis of Web visualizations of the Ebola 2014 outbreak and, in response, software which is hoped will accelerate the diffusion across the Web of high-quality visualizations of the 2014 Ebola Outbreak and, arguably more valuably, prepare for quickly visualizing future outbreaks. 
-
-Surprisingly, the core issue turns out to be data availability. Once good data can be easily accessed then open source code can illustrate an outbreak story with engaging interactive visualizations. This project aims to address this two part problem, mostly in preparation for future infectious disease outbreaks yet validating such work via the current Ebola 2014 Outbreak data, by:
-  
-1. Defining simple epidemiological [[Outbreak API]] for Web services    
+1. Defining a simple epidemiological [[Outbreak API]] for use by Web services    
 2. Developing open source Web visualizations that engagingly present data read via the Outbreak API
+
+Hopefully, this software will accelerate the diffusion across the Web of high-quality visualizations of the 2014 Ebola Outbreak and, arguably more valuably, prepare for quickly visualizing future outbreaks. 
+
+Surprisingly, the core issue turns out to be data availability. Once good data can be easily accessed then engagingly interactive visualizations can illustrate an outbreak story.   
 
 The convoluted story of [how usable open data on the ebola outbreak was built up](http://docs.hdx.rwlabs.org/a-new-ebola-crisis-page-built-with-open-data/) should never have happened and must be prevented from reoccurring during future outbreaks. Bravo to the folks who worked on the problem but the situation is completely unacceptable in this day and age.
 
-Moving forward, it is a goal of this project to very quickly support the deployment of Ebola 2014 Outbreak visualizations on various Websites (news, governmental, NGO, and blogs). Due to the non-pervasive network availability in West African (and in the future, other developing areas in similar situations) these Web page tools have been designed to work without live Internet access. After validation is realized by helping the world to visualize the Ebola 2014 Outbreak, the tools will be thoroughly documented so they are at the ready for the next outbreak, global or local.
 
-Producing and documenting how to use such tools in preparation for whatever infectious disease outbreak next occurs (globally or locally) will be the main deliverable of this project. Those tools will be housed in this repository.
 
 ## Next Actions <a name='next-actions' ></a>
-### Define Outbreak API <a name='api'></a>
-### Develop open source visualizations which read data via the Outbreak API <a name='code'></a>
-### Apply these tools to the current ebola outbreak <a name='ebola-mapper' ></a>
-### Promote diffusion of the innovation <a name='diffuse-innovation' ></a>
-- Work with major news outlets, educating them to what is available.
-- Help NGOs and philanthropics deploy **EbolaMapper** widgets
-- Package the JavaScript Outbreak library as a node.js module and publish it on npm
-- Provide introductory HOWTO instructions for various levels of technical expertise on how to deploy these tools during future outbreaks.
+As [Rob Baker(@rrbaker)](https://twitter.com/rrbaker) at USAID [tweeted](https://twitter.com/rrbaker/status/530760280448704512):
+>A main takeaway from #iccmnyc: stop building closed off, complex shit. Help an org turn their Excel files into APIs.
 
+Moving forward, it is a goal of this project to very quickly support the deployment of Ebola 2014 Outbreak visualizations on various Websites (news, governmental, NGO, and blogs).
+
+After validation of this effort is realized by helping the world to visualize the 2014 Ebola Outbreak in West Africa, the tools will be thoroughly documented so that they are at the ready for the next outbreak, global or local.
+
+### Define Outbreak API <a name='api'></a>
+
+### Develop open source visualizations which read data via the Outbreak API <a name='code'></a>
+
+#### Internet and/or Internot
+[GoogleCrisisResponse (@GoogleCR)](https://twitter.com/GoogleCR/status/530750584228691968) on twitter:
+>Hongyi Hu: Humanitarian design principles to live by: Usable, Inexpensive, Robust, Portable #iccmnyc
+
+As the 2014 Ebola Outbreak in West Africa has demonstrated, tools need to work in contexts without pervasive Internet connectivity. Considering future outbreaks, West Africa is certainly not the only place where a network connection to Web server can be assumed. These Web page based tools are being designed to work without live Internet access. 
+
+The context does not need to be a global outbreak. It could be a much more localize event. 
+How do we enable the future lone [John Snow's](http://www.ph.ucla.edu/epi/snow/mapsbroadstreet.html) of this world? For up-country developing world contexts, how does such a person get the job done where the network is nothing more than, say, some [OPLC laptops](http://one.laptop.org/) with USB sticks moving over a [sneakernet](http://en.wikipedia.org/wiki/Sneakernet) serving as the long haul network? 
+
+That can be done rather easily with nothing more unusual than modern Web browsers, if the low-connectivity design goal is followed from the beginning.
+
+### Apply these tools to the current ebola outbreak <a name='ebola-mapper' ></a>
+
+### Promote diffusion of the innovation <a name='diffuse-innovation' ></a>
+#### Work with major news outlets, educating them to what is available.
+#### Help NGOs and philanthropics deploy **EbolaMapper** widgets
+#### Package the JavaScript Outbreak library as a node.js module and publish it on npm
+#### Provide introductory HOWTO instructions for various levels of technical expertise on how to deploy these tools during future outbreaks.
+
+Producing and documenting how to use such tools in preparation for whatever infectious disease outbreak next occurs (globally or locally) will be the main deliverable of this project. Those tools will be housed in this repository.
 
 
 
@@ -70,9 +90,9 @@ Producing and documenting how to use such tools in preparation for whatever infe
 # Motivation
 In researching this situation, the main conclusion is that readily available, liberally licensed open source tools for producing visually engaging outbreak dashboards can help mobilize a response earlier.
 
+
+
 ## Epidemic data
-As [Rob Baker(@rrbaker)](https://twitter.com/rrbaker) at USAID [tweeted](https://twitter.com/rrbaker/status/530760280448704512):
->A main takeaway from #iccmnyc: stop building closed off, complex shit. Help an org turn their Excel files into APIs.
 
 The first case reports of the West Africa ebola outbreak were in February 2014 in Guinea, although it seems [it started in December](http://blogs.unicef.org/2014/10/27/ebola-finding-patient-zero/). The WHO released their [outbreak data](https://blog.datamarket.com/2014/10/15/ebola-data-on-datamarket/) in mid October 2014. 
 
@@ -81,16 +101,6 @@ What if someone in Guinea could have started engagingly publishing their own dat
 ## Map data
 As the recent financial support contributed by MSF and the Red Cross to [HOT's](http://hot.openstreetmap.org/) recent [MissingMaps.org](http://www.economist.com/news/international/21632520-rich-countries-are-deluged-data-developing-ones-are-suffering-drought) project demonstrates, the need for quality maps needs to be solved proactively for future outbreak and other disaster responses. Clearly, HOT is a successful open source community yet in the software start-up context such projects are actually funded by commercial interests. Now with the added fuel, MissingMaps.org's work will proceed much more quickly. But now ask: what tools will locals use that track an outbreak, using the OSM maps? 
 
-## Internet and/or Internot
-[GoogleCrisisResponse (@GoogleCR)](https://twitter.com/GoogleCR/status/530750584228691968) on twitter:
->Hongyi Hu: Humanitarian design principles to live by: Usable, Inexpensive, Robust, Portable #iccmnyc
-
-As the West Africa Ebola 2014 outbreak has demonstrated, tools need to work in contexts where Internet connectivity cannot be assumed.
-
-The context does not need to be a global outbreak. It could be a much more localize event. 
-How do we enable the future lone [John Snow's](http://www.ph.ucla.edu/epi/snow/mapsbroadstreet.html) of this world? For up-country developing world contexts, how does such a person get the job done where the network is nothing more than, say, some [OPLC laptops](http://one.laptop.org/) with USB sticks moving over a [sneakernet](http://en.wikipedia.org/wiki/Sneakernet) serving as the long haul network? 
-
-That can be done rather easily with nothing more unusual than modern Web browsers, if the low-connectivity design goal is followed from the beginning.
 
 # See the vision
 

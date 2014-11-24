@@ -2,7 +2,7 @@ This report was prepared by [John Tigue](https://www.linkedin.com/in/johntigue) 
 
 This document surveys the state of Web visualizations of the 2014 ebola outbreak in West Africa, and the data behind those visualizations. It also serves as an introduction to the **EbolaMapper** open source software and related [[Outbreak API]] I have been working on, the creation of which was motivated by the situation analysis.
 
-This document is a page in a github.com hosted wiki. Github is **the** Website where programmers share and collaborate on source code. In this case the project is called **EbolaMapper**. The sidebar to the right of this text, entitle **Pages**, list all the pages in this wiki alphabetical by title. This document weaves those pages into a coherent story with many links into the rest of this wiki.
+This document is a page in a github.com hosted wiki. Github is **the** Website where programmers share and collaborate on source code. In this case the project is called **EbolaMapper**. The sidebar to the right of this text, entitle **Pages**, list all the pages in this wiki alphabetical by title. This document weaves those pages into a coherent story with many links into the rest of this wiki. This report is short and high level but following the links can quickly get you down into the technical nitty gritty of an open source project. 
 
 ## Table of contents
 - [Survey of the Web's ebola 2014 outbreak data and visualizations](#survey)
@@ -55,13 +55,9 @@ The convoluted story of [how usable open data on the ebola outbreak was built up
 As [Rob Baker(@rrbaker)](https://twitter.com/rrbaker) at USAID [tweeted](https://twitter.com/rrbaker/status/530760280448704512):
 >A main takeaway from #iccmnyc: stop building closed off, complex shit. Help an org turn their Excel files into APIs.
 
-Moving forward, it is a goal of this project to very quickly support the deployment of Ebola 2014 Outbreak visualizations on various Websites (news, governmental, NGO, and blogs).
+Moving forward, it is a goal of this project to very quickly support the deployment of Ebola 2014 Outbreak visualizations on various Websites (news, governmental, NGO, and blogs). This will help maintain the problems visibility in the public's mind.
 
 After validation of this effort is realized by helping the world to visualize the 2014 Ebola Outbreak in West Africa, the tools will be thoroughly documented so that they are at the ready for the next outbreak, global or local.
-
-### Define Outbreak API <a name='api'></a>
-
-### Develop open source visualizations which read data via the Outbreak API <a name='code'></a>
 
 #### Internet and/or Internot
 [GoogleCrisisResponse (@GoogleCR)](https://twitter.com/GoogleCR/status/530750584228691968) on twitter:
@@ -73,64 +69,6 @@ The context does not need to be a global outbreak. It could be a much more local
 How do we enable the future lone [John Snow's](http://www.ph.ucla.edu/epi/snow/mapsbroadstreet.html) of this world? For up-country developing world contexts, how does such a person get the job done where the network is nothing more than, say, some [OPLC laptops](http://one.laptop.org/) with USB sticks moving over a [sneakernet](http://en.wikipedia.org/wiki/Sneakernet) serving as the long haul network? 
 
 That can be done rather easily with nothing more unusual than modern Web browsers, if the low-connectivity design goal is followed from the beginning.
-
-### Apply these tools to the current ebola outbreak <a name='ebola-mapper' ></a>
-
-### Promote diffusion of the innovation <a name='diffuse-innovation' ></a>
-#### Work with major news outlets, educating them to what is available.
-#### Help NGOs and philanthropics deploy **EbolaMapper** widgets
-#### Package the JavaScript Outbreak library as a node.js module and publish it on npm
-#### Provide introductory HOWTO instructions for various levels of technical expertise on how to deploy these tools during future outbreaks.
-
-Producing and documenting how to use such tools in preparation for whatever infectious disease outbreak next occurs (globally or locally) will be the main deliverable of this project. Those tools will be housed in this repository.
-
-
-
-
-# Motivation
-In researching this situation, the main conclusion is that readily available, liberally licensed open source tools for producing visually engaging outbreak dashboards can help mobilize a response earlier.
-
-
-
-## Epidemic data
-
-The first case reports of the West Africa ebola outbreak were in February 2014 in Guinea, although it seems [it started in December](http://blogs.unicef.org/2014/10/27/ebola-finding-patient-zero/). The WHO released their [outbreak data](https://blog.datamarket.com/2014/10/15/ebola-data-on-datamarket/) in mid October 2014. 
-
-What if someone in Guinea could have started engagingly publishing their own data back in February 2014? What if MSF had been able to cheaply and easily deploy compelling visualizations on their Website? Open data served up via standard [[Outbreak API]] to outbreak visualization tools pre-built and licensed [gratis and libre](http://en.wikipedia.org/wiki/Gratis_versus_libre) would have helped.
-
-## Map data
-As the recent financial support contributed by MSF and the Red Cross to [HOT's](http://hot.openstreetmap.org/) recent [MissingMaps.org](http://www.economist.com/news/international/21632520-rich-countries-are-deluged-data-developing-ones-are-suffering-drought) project demonstrates, the need for quality maps needs to be solved proactively for future outbreak and other disaster responses. Clearly, HOT is a successful open source community yet in the software start-up context such projects are actually funded by commercial interests. Now with the added fuel, MissingMaps.org's work will proceed much more quickly. But now ask: what tools will locals use that track an outbreak, using the OSM maps? 
-
-
-# See the vision
-
-Intrigued? Here are some sites which provide evidence that the ideas presented in this report are easily realizable.
-
-## This project's blog
-[ebolalobe.com](http://ebolalobe.com)  
-
-This project's ongoing story record is arguably the best place on the Web for pictures of and links to Ebola 2014 visualizations. Reading through those posts is a great way to see what motivated this project.  
-
-**Aside:** Unintentionally, this [[informal survey of ebola outbreak visualizations|Gallery of Ebola Visualizations Found Across the Web]] is also good way to get an overview of where the various news outlets stand in terms of their internal visualization talent in 2014. The NYTimes hiring [Mike Bostock, a creator of D3.js](https://github.com/mbostock/d3/wiki/Gallery) was a very good move. A distant second place goes to The Economist, or maybe National Geographic. See this wiki's [[Gallery of Ebola Visualizations Found Across the Web]] page for a collection of sample ebola visualizations.
-
-## Liberian government's dashboard
-[ebolainliberia.org](http://ebolainliberia.org/)  
-
-As the site states  
->This project commissioned by Liberia's Ministry of Information and Communication seeks to provide a central location for the latest data about the Ebola Epidemic.  
-
-This is the sort of thing that should just come out of the box for future epidemics. Note that [15 professionals](http://ebolainliberia.org/about.html) were involved in producing that site. The goal of this project is for such a team to consist of one amateur in the future.
-
-## Simon Johnson's work
-[simonbjohnson.github.io](https://simonbjohnson.github.io/) 
-
-Simon Johnson's ebola visualization work is very good. Note that his gallery is more about getting the code working. Then he let's others run with it and pretty it up for public consumption, as happened in the case of [his Ebola Narrative](http://simonbjohnson.github.io/Ebola-Narrative/) which [Le Temps deployed successfully](http://www.letemps.ch/tout_le_temps/le_temps/infographie/2014/ebola/).
-
-Consider it as evidence that the project's goal (a single amateur being able to easily and freely produced an outbreak dashboard) is achievable. Simon, who is very much not an amateur, nonetheless is essentially cranking out his visualizations solo. 
-
-Note that these type of tools can work without a network connection (for example, [The Ebola Narrative](http://simonbjohnson.github.io/Ebola-Narrative/) has been tested and proven to work when loaded via file:// URLs of a local hard drive).
-
-Clearly, one D3.js coder (such as Simon) can work wonders once they have high quality data to work with. If such dashboard widgets were made freely available, then in the future a "script kiddie" could put up a dashboard in a few hours.
  
 ## Call to action <a name='call-to-action'></a>
 So, if this sounds interesting to you please jump in and help with this open source project. All skills, technical or not, can be brought to bear.

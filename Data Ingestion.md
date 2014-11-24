@@ -3,6 +3,8 @@ Unbelievably (or more appropriately, disappointingly) the world seems to be at a
 To address this insanity, Luis Capelo banged out [a tool](https://github.com/luiscape/who-new-figures-alert):
 >Simple, ScraperWiki-based email-alert script that sends a warning every time WHO updates their Ebola cases figure.
 
+Then I guess screen scrappers go off and collect the info. E.g. https://github.com/luiscape/hdxscraper-cdc-ebola-historic
+
 # HDX
 For example, the dataset on HDX seems to be built via multiple scrapers. Here's one:
 https://github.com/luiscape/hdxscraper-cdc-ebola-historic/blob/master/code/scraper.R

@@ -4,7 +4,7 @@
 
 This page documents the Outbreak Dashboard API as an abstract model and then specific serializations of the abstract model in JSON, CSV, and XML. 
 
-There is separately a JavaScript module, `outbreak-dashboard`, which reads all three serializations defined in this document. `outbreak-dashboard` runs in node.js and in Web browsers. See [[outbreak-dashboard]] for details.
+There is separately a JavaScript module, `outbreak-dashboard`, which reads all three serializations defined in this document. `outbreak-dashboard` runs in node.js based servers and in Web browsers. See [[outbreak-dashboard]] for details.
 
 ## Table of Contents
 - [Introduction](#introduction)

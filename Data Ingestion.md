@@ -1,5 +1,8 @@
 Unbelievably (or more appropriately, disappointingly) the world seems to be at a state where ebola data acquisition revolves around screen scraping of Web pages from the CDC, WHO, etc.
 
+To address this insanity, Luis Capelo banged out [a tool](https://github.com/luiscape/who-new-figures-alert):
+>Simple, ScraperWiki-based email-alert script that sends a warning every time WHO updates their Ebola cases figure.
+
 # HDX
 For example, the dataset on HDX seems to be built via multiple scrapers. Here's one:
 https://github.com/luiscape/hdxscraper-cdc-ebola-historic/blob/master/code/scraper.R

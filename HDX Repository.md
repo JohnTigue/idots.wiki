@@ -1,8 +1,8 @@
-[The Humanitarian Data Exchange](https://data.hdx.rwlabs.org/) (HDX) is **the** place to pay attention to for ebola outbreak data in terms of actually hosting data. See [the HDX ebola dashboard](https://data.hdx.rwlabs.org/ebola) for proof.
+[The Humanitarian Data Exchange](https://data.hdx.rwlabs.org/) (HDX) is **the** place to pay attention to for ebola outbreak data in terms of actual hosted data. See [the HDX ebola dashboard](https://data.hdx.rwlabs.org/ebola) for proof, the code for which may well be at [](https://github.com/OCHA-DAP/hdxviz-ebola-cases-total)
 
 There are many datasets on HDX, not all of which are related to the ebola outbreak. This page focuses on some of the ebola datasets. This is only a high level overview. For detailed analysis of JSON and API at HDX, see [[JSON Ebola2014 Data Found on the Web#hdx]]
 
-(Seems that HDX may be [a highly customized instance of CKAN](https://github.com/luiscape/hdx-datastorer-ebola-cases/blob/master/code/update-resource.py).) 
+(Seems that HDX may be [a highly customized instance of CKAN](https://github.com/OCHA-DAP/hdx-ckan).) 
 
 ### APIs
 As of 2014-11-12 they have started [experimenting with an API for ebola data](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/). Initially the information is extremely simple, just top line summaries, not the nitty-gritty that is in the [[Outbreak API]]. As CJ Hendrix wrote in the announcement:

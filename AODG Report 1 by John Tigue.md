@@ -76,10 +76,10 @@ So, if this sounds interesting to you please jump in and help with this open sou
 - [The Issue Tracker](https://github.com/JohnTigue/EbolaMapper/issues) is where to find the nitty-gritty.
 
 ## Further information <a name='further-info'></a>
-My blog posts on the topic can be found at:
+My blog posts on the topic can be found at:  
 http://tigue.com/category/ebola/
 
-Most information is in this project's wiki (of which this page is a member):  
+Most information is in this project's wiki:  
 https://github.com/JohnTigue/EbolaMapper/wiki
 
-Feel free to email me at john@tigue.com ("ebola" in the subject line will help me see it)
+To contact me, [myLinkedIn profile](https://www.linkedin.com/in/johntigue) has the info.

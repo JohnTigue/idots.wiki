@@ -2,7 +2,7 @@
 
 There are many datasets on HDX, not all of which are related to the ebola outbreak. This page focuses on some of the ebola datasets. This is only a high level overview. For detailed analysis of JSON and API at HDX, see [[JSON Ebola2014 Data Found on the Web#hdx]]
 
-(Seems that HDX may be [a highly customized instance of CKAN](https://github.com/OCHA-DAP/hdx-ckan).) 
+(Seems that the HDX is [a highly customized instance of CKAN](https://github.com/OCHA-DAP/hdx-ckan).) 
 
 ### APIs
 Since at least 2013-10, these folks have completely understood what needs to be done on the API front, see [Data APIs page on their wiki](https://github.com/OCHA-DAP/ProjectWiki/wiki/Data-APIs).

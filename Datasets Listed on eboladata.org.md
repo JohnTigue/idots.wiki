@@ -9,13 +9,17 @@ Sounds like 81 folks were involved. Apparently they searched the Web for Ebola20
  
 # Datasets
 The datasets are listed at http://eboladata.org/dataset. The first dataset seems to have been added 2014-10-07. Data sets continue to be added.
-- On 2014-11-15 the count was up to 17
-- On 2014-11-22 the count was up to 27
-- On 2014-11-14 the count was up to 30
+
+| Date | Count |
+|------|-------|
+| 2014-11-15 | 17 |
+| 2014-11-22 | 27 |
+| 2014-11-23 | 30 |
+| 2014-11-24 | 32 |
 
 [This link](http://eboladata.org/dataset?sort_by=changed&sort_order=DESC) lists the datasets by date-modified, useful for checking for new stuff. 
 
-Following are the datasets listed on http://eboladata.org/dataset, [sorted by title](http://eboladata.org/dataset?query=&sort_by=title&sort_order=ASC). The `Useful` column indicates whether the dataset might be useful for developing the [[Outbreak API]] and visualizations that would use Outbreak API. This essentially means JSON, well structured XML (not some random xhtml page), or CSV. This is not a judgement of the dataset's usefulness in other contexts.
+Following are the datasets listed on http://eboladata.org/dataset, [as sorted by title by eboladata.org](http://eboladata.org/dataset?query=&sort_by=title&sort_order=ASC). The `Useful` column indicates whether the dataset might be useful for developing the [[Outbreak Dashboard API]] and visualizations that would use Outbreak Dashboard API. This essentially means JSON, well structured XML (not some random xhtml page), or CSV. This is not a judgement of the dataset's usefulness in other contexts.
 
 | Useful | Name |
 |---|----|
@@ -26,6 +30,7 @@ Following are the datasets listed on http://eboladata.org/dataset, [sorted by ti
 | ? | Ebola Twitter Data |
 | Yes | Ebola Virus Disease in West Africa — The First 9 Months of the Epidemic and Forward Projections |
 | Yes | Ebola in Liberia |
+| Yes | EbolaBigData.org Case Counts |
 | No | Esri Disaster Response Program |
 | Yes | Flowminder Estimated Mobility Patterns for West Africa |
 | ? | Guinea official socio economic statistics |
@@ -45,10 +50,10 @@ Following are the datasets listed on http://eboladata.org/dataset, [sorted by ti
 | No | Sierra Leone official regional statistics |
 | Yes | Spatio-Temporal Epidemiological Modeler Ebola Parameter Comparison |
 | Yes |    Sub-national time series data on Ebola cases and deaths in Guinea, Liberia, Sierra Leone, Nigeria and Senegal since March 2014  |
-| ? |  |
-| ? |  |
-| ? |  |
-| ? |  |
+| Yes | The Microbe-scope |
+| Yes | UK redcross data on cases, deaths, treatment centers |
+| Yes | Wikipedia Case Counts |
+| Yes | Worldwide Flights |
 
 # Analysis
 ## Short answer 
@@ -95,6 +100,10 @@ CSV. Quality data.
 http://eboladata.org/dataset/ebola-liberia   
 This is links to ebolainliberia.org  
 High quality stuff.
+
+##### EbolaBigData.org Case Counts
+http://eboladata.org/dataset/ebolabigdataorg-case-counts  
+A link to http://ebolabigdata.org/ where there is a small XLS file with 5 columns: Date, Cases, Death, Diff, Noofdays. Usable but ignore this as there are better, more detailed spreadsheets available else where.
 
 ##### Esri Disaster Response Program
 http://eboladata.org/dataset/esri-disaster-response-program  
@@ -217,8 +226,34 @@ http://eboladata.org/dataset/sub-national-time-series-data-ebola-cases-and-death
 >Ebola outbreak time series data at national and sub national levels since March 2014. Data compiled manually from a number of published reports. Updated by OCHA ROWCA every working day.
   
 JFT(2014-11-14): Wow, this is the name of the HDX dataset I finally settled on using. Sadly there was no link to be found on eboladata.org. Well, whatever, a week later: https://data.hdx.rwlabs.org/dataset/rowca-ebola-cases
-##### 1
-##### 2
-##### 3
-##### 4
 
+##### The Microbe-scope
+http://eboladata.org/dataset/microbe-scope  
+A CSV with numbers on 40 different infectious disease. Lists attributes of each disease: Fatality rate, basic reproductive number, survival time, yearly fatalities, and lots more. This could be useful if one wants to compare ebola to other diseases.
+
+##### UK redcross data on cases, deaths, treatment centers
+http://eboladata.org/dataset/uk-redcross-data-cases-deaths-treatment-centers  
+Good stuff.  
+2 links to Simon Johnsons Ebola Dashboard.
+the viz: http://simonbjohnson.github.io/Ebola_Dashboard/
+the github: https://github.com/SimonbJohnson/Ebola_Dashboard/tree/gh-pages
+
+##### Wikipedia Case Counts
+http://eboladata.org/dataset/wikipedia-case-counts  
+>Wikipedia record of major Ebola virus outbreaks by country and by date – 3 September to most recent WHO / Gov update.
+
+A link to http://en.wikipedia.org/wiki/Ebola_virus_epidemic_in_West_Africa#Understanding_the_data_and_its_limitations
+
+##### World Health Organisation - Ebola data
+http://eboladata.org/dataset/world-health-organisation-ebola-data  
+>Ebola data and news maintained by the World Health Organisation... Not an API but the WHO website with news and data.
+
+A link to: http://www.who.int/csr/disease/ebola/en/
+
+Not accepted for this project since others are working on the screen scraping route.
+
+##### Worldwide Flights
+http://eboladata.org/dataset/worldwide-flights  
+>All airports, airlines, and routes available from OpenFlights http://openflights.org/data.html. In addition, there are compiled files which make the data more useful for analysis.
+
+Two files: Flights Shapefile and CSV of known flights.

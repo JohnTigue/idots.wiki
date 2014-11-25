@@ -21,7 +21,7 @@ There is separately a JavaScript module, `outbreak-dashboard-data`, which reads 
   - [UN OCHA ReliefWeb APIs](#un-ocha-reliefweb-apis)
 
 ## Introduction
-Outbreak API is an intentionally simply API for information related to the timeline of an outbreak. The core data model is:
+Outbreak Dashboard API is an intentionally simply API for information related to the timeline of an outbreak. The core data model is:
 - a sequence of periods of time
 - Each (time-period) has a list of locations (each an area ID or Lat+Long coords) 
 - Each (time-period, location) has a list of (sub-)populations
@@ -36,7 +36,7 @@ Outbreak API is an intentionally simply API for information related to the timel
 
 This information is sufficient for high level outbreak dashboards to be easily created. This model is very specific and simple, intentionally. Small wins first. And this one would have a big payoff.
 
-There are other aspects of epidemic outbreaks. Some have APIs and some do not. This Outbreak API only cover what was just describe. Mashing that up with other APIs can enable all manner of monitoring tools. If this dashboard-enabling Outbreak API succeeds then maybe other aspects of crisis response can be addressed. 
+There are other aspects of epidemic outbreaks. Some have APIs and some do not. This Outbreak Dashboard API only cover what was just describe. Mashing that up with other APIs can enable all manner of monitoring tools. If this dashboard-enabling Outbreak Dashboard API succeeds then maybe other aspects of crisis response can be addressed. 
 
 ## Is there really need for a new standard API?
 There may well be a need for a new API for epidemic outbreak detailed data. At the very least, this project's tools need a simple API to move forward. But more generally this seems to satisfy [the prerequisites for starting a reusable standard](http://cafe.elharo.com/programming/dont-design-for-reuse/
@@ -50,9 +50,9 @@ This is a fancy was of saying file or Web page. If an app wants data to work wit
 
 ## Requirements
 ### Be able to work via file:// URLs
-This is so that that consumers of Outbreak API data, e.g.  **EbolaMapper**, can be distributed via, say, USB sticks. In a `file://` context URL query terms do not serve to qualify what data should be loaded from the file. This also means that HTTP POST must not be a dependency.
+This is so that that consumers of Outbreak Dashboard API data, e.g.  **EbolaMapper**, can be distributed via, say, USB sticks. In a `file://` context URL query terms do not serve to qualify what data should be loaded from the file. This also means that HTTP POST must not be a dependency.
 
-This requirement does **not** mean that Web services providing Outbreak API data via HTTP GET with URL query terms or using the HTTP POST method fail to comply. It simply means that working via `file://` URLs is a design goal of this project.
+This requirement does **not** mean that Web services providing Outbreak Dashboard API data via HTTP GET with URL query terms or using the HTTP POST method fail to comply. It simply means that working via `file://` URLs is a design goal of this project.
 
 ### Enable HTTP caching
 Any standard API which cannot be realized in a cache friendly manner is deeply flawed. This dovetails well with the `file://` URL requirement as that implies that the API's data can be realized as static files, which by their very nature are cache friendly.
@@ -60,9 +60,9 @@ Any standard API which cannot be realized in a cache friendly manner is deeply f
 This requirement implies that URL query terms are not a great thing as they by definition do not play well with caching. But that does not mean that an implementation that uses URL query terms (`Content-Type: application/x-www-form-urlencoded`) fails to comply with this standard. It simply means that being HTTP cache friendly is a design goal of this project.
 
 ### Be able to express all information in a single serialization
-The Outbreak API must have a mechanism by which all information about an outbreak can be represented in a single file or HTTP Resource. This is useful for serializations via XML or especially CSV. For the CSV case, this enables someone to export from a spreadsheet and use the CSV file to feed, say, **EbolaMapper**.
+The Outbreak Dashboard API must have a mechanism by which all information about an outbreak can be represented in a single file or HTTP Resource. This is useful for serializations via XML or especially CSV. For the CSV case, this enables someone to export from a spreadsheet and use the CSV file to feed, say, **EbolaMapper**.
 
-On the other hand, there are ways of using the Outbreak API which does not return all data available on an outbreak. For example, time series data on cases and deaths can be a sizable chunk of bits. If that information is not needed, there has to be a way of not calling for all that.
+On the other hand, there are ways of using the Outbreak Dashboard API which does not return all data available on an outbreak. For example, time series data on cases and deaths can be a sizable chunk of bits. If that information is not needed, there has to be a way of not calling for all that.
 
 ### Do but do not require HATEOAS
 For more complex cases (multiple files/ HTTP Resources) a HATEOAS XML formatted interlink API with associated XSL stylesheet enabling navigating the data via a Web browsers should be possible.
@@ -230,7 +230,7 @@ Relevant:
 - https://www.npmjs.org/package/xml2js
 
 ## Related standards<a name='#revious-work'></a>
-See [issue #18](https://github.com/JohnTigue/EbolaMapper/issues/18) regarding proxying any JSON through Outbreak API.
+See [issue #18](https://github.com/JohnTigue/EbolaMapper/issues/18) regarding proxying any JSON through Outbreak Dashboard API.
 
 
 
@@ -268,4 +268,4 @@ These are JSON via HTTP URLs.
 - http://reliefweb.int/help/api/advanced
 - [the API field](http://reliefweb.int/help/api/field-definitions) do not have fields for epidemic tracking details like "cases supsected in period XYZ."
 
-Basically it looks like the ReliefWeb APIs do not overlap with this Outbreak API. Maybe the country codes could be seen as useful.
+Basically it looks like the ReliefWeb APIs do not overlap with this Outbreak Dashboard API. Maybe the country codes could be seen as useful.

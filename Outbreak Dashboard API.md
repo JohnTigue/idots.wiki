@@ -144,23 +144,6 @@ So there are six permutations i.e. six different pre-defined attributes for desc
 No totals initially as that is unnecessarily complicated. Totals are simply derived numbers. Perhaps this can be added later if there is a need. Perhaps it is simply the same info but over a longer period. KISS for now i.e. basis info only. That's more of a HATEOS context.
 
 
-### Backwards compatibility
-**EbolaMapper** can currently read from a few non Outbreak API JSON feeds of Ebola2014 data that are on the Web. This was only simply to prove the reusability of the JavaScript object model and to hopefully encourage the adoption of the Outbreak API by the three known cases:
-- Johnson
-- HDX
-- ebolainliberia.org
-
-Do not expect that to continue to work moving forward (read: deprecated). For details see [[JSON Ebola2014 Data Found on the Web]].
-
-### Examples
-var anOutbreak = new Outbreak();
-...
-
-## Outbreak JavaScript object model<a name='javascript-object-model'></a>
-The JavaScript object model is simply the abstract model realized in JavaScript. There is a one-to-one correspondence between each part of the abstract model and the various object types described here.
-
-A good reason to code against the Outbreak JavaScript interfaces rather than simply slice up the JSON is that the Outbreak library also can read CSV files that contain outbreak APIs. So, if you code up a visualization in a browser folks who know how to export data from a spreadsheet program to CSV will be able to reuse your code without modification.
-
 ## Serializations
 Format is a less formal word for this; the more technical term is serializations or, in the case of REST, representations.
 

@@ -1,6 +1,8 @@
 This page provides a technical analysis of the 4 know JSON feeds of Ebola2014 data found on the Web. This was done in order to ensure that the [[Outbreak Dashboard API]] would serve potential adopters well.
 
-Arguably any machine readable structured data could be called an API. The JSON data feeds discussed on this page could be called APIs. They are private though in that they were (I assume) banged out simply to get outbreak data from a particular Web server to one of the site's pages running JavaScript in someone's Web browser. The goal of the [[Outbreak Dashboard API]] is to have a public API. The HDX is obviously heading in [the direction of a public API as well](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/). John Tigue is approach them to see if they might consider the [[Outbreak Dashboard API]] defined in this project.
+Arguably any machine readable structured data could be called an API. The JSON data feeds discussed on this page could be called APIs. They are private APIs, though, in that they were (I assume) banged out simply to get Ebola2014 outbreak data from a particular Web server to one of the site's pages running JavaScript in a Web browser. 
+
+The goal of the [[Outbreak Dashboard API]] is to have a public API, and that it not be Ebola2014 specific. HDX is obviously heading in [the direction of a public API as well](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/). John Tigue is approach them to see if they might consider the [[Outbreak Dashboard API]] defined in this project.
 
 ### Table of contents
 - [HDX](#hdx)
@@ -79,12 +81,15 @@ The heart of that response looks like (heavily edited down):
 So, basically an association of Simon Johnson's [Ebola Financial Tracking Dashboard](http://simonbjohnson.github.io/ebola-fts-dashboard/) and [the source of the data for that dashboard](https://data.hdx.rwlabs.org/dataset/fts-ebola-coverage).
 
 #### The HDX ebola dashboard<a name='hdx-ebola-dashboard'></a>
-URL: https://data.hdx.rwlabs.org/ebola
+URL: https://data.hdx.rwlabs.org/ebola  
 GitHub repo: https://github.com/OCHA-DAP/hdxviz-ebola-cases-total
 
 Internally the visualization app is called `ebolaVizApp`. AngularJS and C3.js (et ergo D3.js) are used.
 
-The raw JSON data that HDX's ebola page reads is at
+The `ebolaVizApp`'s code is at:  
+https://github.com/OCHA-DAP/hdxviz-ebola-cases-total/blob/gh-pages/js/ebolaviz-app.js
+
+The raw JSON data that `ebolaVizApp` reads is at
 ```
 data.hdx.rwlabs.org/api/3/action/datastore_search_sql
 ```
@@ -123,9 +128,6 @@ That is, for each (country,day) two objects, one for deaths and one for cases.
 
 The server code that generates this data fetches is from scraperwiki.com:    
 https://github.com/OCHA-DAP/hdxviz-ebola-cases-total/blob/gh-pages/js/ebolaviz-services.js
-
-The `ebolaVizApp`'s D3/C3 based code is at:  
-https://github.com/OCHA-DAP/hdxviz-ebola-cases-total/blob/gh-pages/js/ebolaviz-app.js
 
 ### Simon Johnson
 Simon's work is some of the very best on the Web for ebola outbreak and response. 

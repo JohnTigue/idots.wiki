@@ -94,7 +94,8 @@ Andrej Verity @andrejverity · Nov 7
 
 
 ### OutbreakTimeline<a name='outbreak-timeline'></a>
-Well, this might be OutbreakTimeSeries. Perhaps the epi folks have a name for such a thing already. 
+Well, this might be OutbreakTimeSeries ([HDX says timeseries](https://github.com/OCHA-DAP/hdxviz-ebola-cases-total/blob/gh-pages/js/ebolaviz-app.js)). Perhaps the epi folks have a name for such a thing already. 
+
 
 The core of the model is:
 - a sequence of periods of time
@@ -127,6 +128,13 @@ Location information can be specified in two ways by name or by (latitude, longi
 
 ##### Populations <a name='populations' ></a>
 - [ ] Need to get sub-populations going `male`, '<10yo', 'heath-care-worker', etc. Clearly these names are values and there is a list of know values/tags to use.
+
+Note that HDX uses `population` as well:
+https://github.com/OCHA-DAP/hdxviz-ebola-cases-total/blob/gh-pages/js/ebolaviz-app.js
+$scope.indicators = dataService.getIndicators();  
+$scope.selectedIndicator = "population";
+Not sure if that is the same thing.
+
 
 ###### Populations attributes <a name='attributes'></a>
 

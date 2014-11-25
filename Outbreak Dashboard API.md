@@ -7,9 +7,10 @@ There is separately a JavaScript module, `outbreak-dashboard`, which reads all t
 - [Requirements](#requirements)
 - [Abstract data model](#abstract-data-model)
   - [Metadata](#metadata)
-  - [Outbreak](#outbreak)
-    - [Cases](#cases)
-    - [Location](#location)
+  - [OutbreakTimeline](#outbreak-timeline)
+    - [Locations](#locations)
+      - [Populations](#populations)
+        - [Attributes](#Attributes)
 - [JavaScript object model](#javascript-object-model)
 - [Serializations](#serializations)
   - [JSON](#json-serialization)
@@ -88,8 +89,11 @@ In some cases this information will be shown to end users, in titles and graph k
 Andrej Verity @andrejverity · Nov 7
 >licencing of CODs much trickier than most imagine - it is often mashed together from multiple sources with own licences #iccmnyc
 
-### OutbreakTimeline
-Well, this might be OutbreakTimeSeries. Perhaps the epi folks have a name for such a thing already. Since the whole API is called Outbreak, a sub "class" called Outbreak is potentially confusing. And this API will grow over time to cover more aspects of an outbreak. so, not just "Outbreak" on this part of the model.
+
+### OutbreakTimeline<a name='outbreak-timeline'></a>
+Well, this might be OutbreakTimeSeries. Perhaps the epi folks have a name for such a thing already. 
+
+The core of the model is:
 - a sequence of periods of time
   - (periods do not overlap; if different length periods are desired (say you want both eachWeek and eachMonth then that info would need to be supplied by different Resources.)
 - Each (time-period) has a list of locations 
@@ -106,8 +110,20 @@ Well, this might be OutbreakTimeSeries. Perhaps the epi folks have a name for su
 
 Not all of the above attributes are guaranteed to be in an Outbreak Dashboard Resource. Other attributes assignments may also be included. This API is designed to be extensible in the names of attributes.
 
-#### Cases
+#### Locations<a name='locations'></a>
+Note how treatment centers is available as geoJSON; clearly that is how to mark this up in JSON.
+
+Location information can be specified in two ways by name or by (latitude, longitude)
+- By name
+  - [ISO 3166](http://en.wikipedia.org/wiki/ISO_3166) specifically ISO 3166-1 and ISO 3166-2.
+  - [GADM database of Global Administrative Areas](http://www.gadm.org/)
+- By geo
+  - (Lat, Long, Alt) altitude is probably overcomplicated
+
+##### Populations <a name='populations' ></a>
 - [ ] Need to get sub-populations going `male`, '<10yo', 'heath-care-worker', etc. Clearly these names are values and there is a list of know values/tags to use.
+
+###### Populations attributes <a name='attributes'></a>
 
 These two should probably be separate columns/fields
 - what
@@ -118,30 +134,16 @@ These two should probably be separate columns/fields
   - suspected
   - confirmed
 
-So there are six permutations:
-- cases, probable
-- cases, suspected
-- cases, confirmed
-- deaths, probable
-- deaths, suspected
-- deaths, confirmed
+So there are six permutations i.e. six different pre-defined attributes for describing this info:
+- casesProbable
+- casesSuspected
+- casesConfirmed
+- deathsProbable
+- deathsSuspected
+- deathsConfirmed
 
 No totals initially as that is unnecessarily complicated. Totals are simply derived numbers. Perhaps this can be added later if there is a need. Perhaps it is simply the same info but over a longer period. KISS for now i.e. basis info only. That's more of a HATEOS context.
 
-
-### Location<a name='location'></a>
-Note how treatment centers is available as geoJSON; clearly that is how to mark this up in JSON.
-
-Location information can be specified in two ways by name or by (latitude, longitude)
-- By name
-  - [ISO 3166](http://en.wikipedia.org/wiki/ISO_3166) specifically ISO 3166-1 and ISO 3166-2.
-  - [GADM database of Global Administrative Areas](http://www.gadm.org/)
-- By geo
-  - (Lat, Long, Alt) altitude is probably overcomplicated
-
-
-## The Outbreak JavaScript object model
-These are the "classes" that map one to one with abstract model defined above.
 
 ### Backwards compatibility
 **EbolaMapper** can currently read from a few non Outbreak API JSON feeds of Ebola2014 data that are on the Web. This was only simply to prove the reusability of the JavaScript object model and to hopefully encourage the adoption of the Outbreak API by the three known cases:

@@ -1,6 +1,6 @@
 [The Humanitarian Data Exchange](https://data.hdx.rwlabs.org/) (HDX) is **the** place to pay attention to for ebola outbreak data in terms of actual hosted data. See [the HDX ebola dashboard](https://data.hdx.rwlabs.org/ebola) for proof, the code for which seems to be in [a HDX GitHub repo](https://github.com/OCHA-DAP/hdxviz-ebola-cases-total).
 
-The HDX team is not your grandfathers UN. They are very much of the open source mentality and they have a lot of code in public GitHub repos. They also do a lot of the group management in public. This is most encouraging.
+The HDX team is not your grandfather's UN. They are very much of the open source mentality and they have a lot of code in public GitHub repos. They also do a lot of the group management in public. This is most encouraging.
 
 The HDX site itself is [a highly customized instance of CKAN](https://github.com/OCHA-DAP/hdx-ckan). [CKAN](http://ckan.org/) is a "data portal" document repository open source codebase popular with the government and humanitarian types.
 

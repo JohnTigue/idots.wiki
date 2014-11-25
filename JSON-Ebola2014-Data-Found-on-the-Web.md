@@ -1,6 +1,6 @@
-This page provides a technical analysis of the 4 know JSON feeds of Ebola2014 data found on the Web. This was done in order to ensure that the [[Outbreak API]] would serve potential adopters well.
+This page provides a technical analysis of the 4 know JSON feeds of Ebola2014 data found on the Web. This was done in order to ensure that the [[Outbreak Dashboard API]] would serve potential adopters well.
 
-Arguably any machine readable structured data could be called an API. The JSON data feeds discussed on this page could be called APIs. They are private though in that they were (I assume) banged out simply to get outbreak data from a particular Web server to one of the site's pages running JavaScript in someone's Web browser. The goal of the [[Outbreak API]] is to have a public API. The HDX is obviously heading in [the direction of a public API as well](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/). John Tigue is approach them to see if they might consider the [[Outbreak API]] defined in this project.
+Arguably any machine readable structured data could be called an API. The JSON data feeds discussed on this page could be called APIs. They are private though in that they were (I assume) banged out simply to get outbreak data from a particular Web server to one of the site's pages running JavaScript in someone's Web browser. The goal of the [[Outbreak Dashboard API]] is to have a public API. The HDX is obviously heading in [the direction of a public API as well](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/). John Tigue is approach them to see if they might consider the [[Outbreak Dashboard API]] defined in this project.
 
 ### Table of contents
 - [HDX](#hdx)
@@ -14,7 +14,7 @@ Arguably any machine readable structured data could be called an API. The JSON d
 For more on the HDX repository, see [[HDX Repository]].
 ### HDX API experiment<a name='hdx-api-experiment'></a>
 
-On 2014-11-12 CJ Hendrix blogged about ebola data API experiments going on at HDX [An API for Ebola Data](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/). This is a high level API which does not cover the information modeled in these [[Outbreak API]]. Hopefully, we can work with the on deploying the Outbreak API there.
+On 2014-11-12 CJ Hendrix blogged about ebola data API experiments going on at HDX [An API for Ebola Data](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/). This is a high level API which does not cover the information modeled in this [[Outbreak Dashboard API]]. Hopefully, we can work with the on deploying the Outbreak Dashboard API there.
 
 As CJ Hendrix wrote:
 >HDX maintains a dataset of top line figures for the Ebola crisis.  It contains information for six indicators:  

@@ -78,7 +78,10 @@ The heart of that response looks like (heavily edited down):
 ```
 So, basically an assoiciation of Simon Johnson's [Ebola Financial Tracking Dashboard](http://simonbjohnson.github.io/ebola-fts-dashboard/) and [the source of the data for that dashboard](https://data.hdx.rwlabs.org/dataset/fts-ebola-coverage).
 
-#### Data for the HDX ebola dashboard<a name='hdx-ebola-dashboard'></a>
+#### The HDX ebola dashboard<a name='hdx-ebola-dashboard'></a>
+The repo for the code is:
+https://github.com/OCHA-DAP/hdxviz-ebola-cases-total
+
 The raw JSON data that HDX's ebola page reads is at:
 data.hdx.rwlabs.org/api/3/action/datastore_search_sql
 

@@ -12,7 +12,7 @@ Do not expect that to continue to work moving forward (read: deprecated). For de
 
 
 #### CSV
-`outbreak-dashboard-data` can read the CSV at:
+`outbreak_dashboard_data` can read the CSV at:
 https://github.com/luiscape/hdx-datastorer-ebola-cases/blob/master/data/data.csv
 Although this must not be **the one true** because it is not getting updated frequently. So, where is that?
 

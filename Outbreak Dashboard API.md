@@ -44,6 +44,10 @@ There may well be a need for a new API for epidemic outbreak detailed data. At t
 
 If there are any relevant APIs which already exist and here the wheel is being reinvented, no big problem: the model is so simple that migrating to any pre-existing API will be trivial.
 
+## Terminology
+### Resource
+This is a fancy was of saying file or Web page. If an app wants data to work with it loads it via a Resource. If the Resource identity starts with `file://` then the Resource will be the contents of a file. If the Resource identity starts with `http://` then the Resource will be the body of an HTTP response.
+
 ## Requirements
 ### Be able to work via file:// URLs
 This is so that that consumers of Outbreak API data, e.g.  **EbolaMapper**, can be distributed via, say, USB sticks. In a `file://` context URL query terms do not serve to qualify what data should be loaded from the file. This also means that HTTP POST must not be a dependency.

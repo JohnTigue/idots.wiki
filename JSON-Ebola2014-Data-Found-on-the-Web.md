@@ -79,9 +79,10 @@ The heart of that response looks like (heavily edited down):
 So, basically an association of Simon Johnson's [Ebola Financial Tracking Dashboard](http://simonbjohnson.github.io/ebola-fts-dashboard/) and [the source of the data for that dashboard](https://data.hdx.rwlabs.org/dataset/fts-ebola-coverage).
 
 #### The HDX ebola dashboard<a name='hdx-ebola-dashboard'></a>
-The repo for the code is  
-https://github.com/OCHA-DAP/hdxviz-ebola-cases-total
+URL: https://data.hdx.rwlabs.org/ebola
+GitHub repo: https://github.com/OCHA-DAP/hdxviz-ebola-cases-total
 
+Internally the visualization app is called `ebolaVizApp`. AngularJS and C3.js (et ergo D3.js) are used.
 
 The raw JSON data that HDX's ebola page reads is at
 ```

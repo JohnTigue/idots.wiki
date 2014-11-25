@@ -4,7 +4,7 @@ The HDX team is not your grandfather's UN. They are very much of the open source
 
 The HDX site itself is [a highly customized instance of CKAN](https://github.com/OCHA-DAP/hdx-ckan). [CKAN](http://ckan.org/) is a "data portal" document repository open source codebase popular with the government and humanitarian types.
 
-There are many datasets on HDX, not all of which are related to the ebola outbreak. This page focuses on some of the ebola datasets. This is only a high level overview. For detailed analysis of JSON and API at HDX, see [[JSON Ebola2014 Data Found on the Web#hdx]]
+There are many datasets on HDX, not all of which are related to the ebola outbreak. This page focuses on some of the ebola datasets. This is only a high level overview. For detailed analysis of JSON and API at HDX, see [[JSON Ebola2014 Data Found on the Web|JSON Ebola2014 Data Found on the Web#hdx]]
 
 Table of Contents
 - [Code, behind HDX and visualizations](#code)
@@ -24,9 +24,7 @@ We have just started to experiment with the CKAN Datastore and with this dataset
 
 This is great news because time series is part of exactly what this project's [[Outbreak Dashboard API]] addresses. So, John Tigue is interacting with them.
 
-2014-11-20: until they have time series data via an API, still need to deal with keeping [[Outbreak Dashboard API]] data for **EbolaMapper** fresh. See [#9](https://github.com/JohnTigue/EbolaMapper/issues/9) and [#18](https://github.com/JohnTigue/EbolaMapper/issues/18)
-
-For detailed analysis of ebola related JSON from HDX see [[JSON Ebola2014 Data Found on the Web]].
+For detailed analysis of ebola related JSON from HDX see [[JSON Ebola2014 Data Found on the Web|JSON Ebola2014 Data Found on the Web#hdx]].
 
 #### Sub-national time series data on Ebola cases and deaths
 This one that needs to be paid attention to is:  
@@ -76,4 +74,3 @@ https://data.hdx.rwlabs.org/dataset/evd-cases-by-district
 >This data is made available from the WHO - Global Health Observatory. Data on new probable and confirmed cases by epi week and district. There is a file for each country Liberia, Sierra Leone, and Guinea.
 All the data from the countries can be found at http://apps.who.int/gho/data/node.ebola-sitrep.ebola-country?lang=en
 There are 2 values for each district. One is from the Ministry of Health SitRep. The other is from the patient database maintained in country. There is latency in getting the patient database is updated therefore the numbers are lower in the latest weeks.
-

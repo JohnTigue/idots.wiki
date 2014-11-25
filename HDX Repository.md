@@ -1,4 +1,4 @@
-[The Humanitarian Data Exchange](https://data.hdx.rwlabs.org/) (HDX) is **the** place to pay attention to for ebola outbreak data in terms of actual hosted data. See [the HDX ebola dashboard](https://data.hdx.rwlabs.org/ebola) for proof, the code for which seems to be in [a HDX GitHub repo](https://github.com/OCHA-DAP/hdxviz-ebola-cases-total).
+[The Humanitarian Data Exchange](https://data.hdx.rwlabs.org/) (HDX) is **the** place to pay attention to for ebola outbreak data in terms of actual hosted data. See [the HDX ebola dashboard](https://data.hdx.rwlabs.org/ebola) for quick proof.
 
 The HDX team is not your grandfather's UN. They are very much of the open source mentality and they have a lot of code in public GitHub repos. They also do a lot of the group management in public. This is most encouraging.
 
@@ -26,20 +26,13 @@ This is great news because time series is part of exactly what this project's [[
 
 For detailed analysis of ebola related JSON from HDX see [[JSON Ebola2014 Data Found on the Web|JSON Ebola2014 Data Found on the Web#hdx]].
 
-#### Sub-national time series data on Ebola cases and deaths
-This one that needs to be paid attention to is:  
-https://data.hdx.rwlabs.org/dataset/rowca-ebola-cases  
-License: public domain  
-> Sub-national time series data on Ebola cases and deaths in Guinea, Liberia, Sierra Leone, Nigeria, Senegal and Mali since March 2014
-><br/>
-> Ebola outbreak time series data at national and sub national levels since March 2014. Data compiled manually from a number of published reports. Updated by OCHA ROWCA every working day.
+#### The HDX ebola dashboard
+URL: https://data.hdx.rwlabs.org/ebola  
+GitHub: https://github.com/OCHA-DAP/hdxviz-ebola-cases-total
 
-This is the first highly usable data I found. The data is available as an Excell spreadsheet, Data Ebola (Public).xlsx. So, they still need to figure out how to get that information easily and automatically available via HTTP but it seems they are working on that.  
-https://github.com/luiscape/hdx-datastorer-ebola-cases
+This is very important, see [[JSON Ebola2014 Data Found on the Web|JSON Ebola2014 Data Found on the Web#the-hdx-ebola-dashboard]] for detailed analysis.
 
-On 2014-11-14, JFT downloaded this and used it for development purposes.
-
-#### A HDX data gather and store
+#### A HDX data gatherer and storer
 https://github.com/luiscape/hdx-datastorer-ebola-cases  
 >Collection of scripts to manage datasets on CKAN's DataStore.  
 
@@ -56,11 +49,24 @@ https://docs.google.com/spreadsheets/d/1LcGzK41O5xANVxTvympUwBBz_eioQJ7VJqzRh6r5
 ```
 Which is a direct download of a CSV file of which contains the exact information which comes out of [[the HDX top line numbers experimental API|JSON-Ebola2014-Data-Found-on-the-Web#hdx-api-experiment]]. So, I guess the former feeds the latter.
 
+#### The ebola narrative
+[In 2014-08 Capelo was contributing](https://github.com/luiscape/Ebola-Narrative/network) to [an ebola narrative](http://simonbjohnson.github.io/Ebola-Narrative/). It's D3.js-based and can run (tested by JFT) via file:// URLs so it should be easily offlined, which is one of the things I am interested in.
+
 
 
 ### Data <a name='data'></a>
-#### The ebola narrative
-[In 2014-08 Capelo was contributing](https://github.com/luiscape/Ebola-Narrative/network) to [an ebola narrative](http://simonbjohnson.github.io/Ebola-Narrative/). It's D3.js-based and can run (tested by JFT) via file:// URLs so it should be easily offlined, which is one of the things I am interested in.
+#### Sub-national time series data on Ebola cases and deaths
+This one that needs to be paid attention to is:  
+https://data.hdx.rwlabs.org/dataset/rowca-ebola-cases  
+License: public domain  
+> Sub-national time series data on Ebola cases and deaths in Guinea, Liberia, Sierra Leone, Nigeria, Senegal and Mali since March 2014
+><br/>
+> Ebola outbreak time series data at national and sub national levels since March 2014. Data compiled manually from a number of published reports. Updated by OCHA ROWCA every working day.
+
+This is the first highly usable data I found. The data is available as an Excell spreadsheet, Data Ebola (Public).xlsx. So, they still need to figure out how to get that information easily and automatically available via HTTP but it seems they are working on that.  
+https://github.com/luiscape/hdx-datastorer-ebola-cases
+
+On 2014-11-14, JFT downloaded this and used it for development purposes.
 
 #### Number of Ebola cases in Guinea, Liberia, Sierra Leone, Nigeria, Mali, Spain and USA
 https://data.hdx.rwlabs.org/dataset/ebola-cases-2014

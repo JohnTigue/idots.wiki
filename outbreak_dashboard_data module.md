@@ -1,6 +1,6 @@
 ### Backwards compatibility
 #### JSON
-`outbreak-dashboard-data` can currently read from a few non Outbreak API JSON feeds of Ebola2014 data that are on the Web. This was only simply to prove the reusability of the JavaScript object model and to hopefully encourage the adoption of the Outbreak API by the three known cases:
+`outbreak_dashboard_data` can currently read from a few non Outbreak API JSON feeds of Ebola2014 data that are on the Web. This was only simply to prove the reusability of the JavaScript object model and to hopefully encourage the adoption of the Outbreak API by the three known cases:
 - Johnson
 - HDX
 - ebolainliberia.org

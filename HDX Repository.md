@@ -15,7 +15,7 @@ We have just started to experiment with the CKAN Datastore and with this dataset
 
 This is great news because time series is part of exactly what this project's [[Outbreak Dashboard API]] addresses. So, John Tigue is interacting with them.
 
-2014-11-20: until they have time series data via an API, still need to deal with keeping [[Outbreak DashboardAPI]] data for **EbolaMapper** fresh. See [#9](https://github.com/JohnTigue/EbolaMapper/issues/9) and [#18](https://github.com/JohnTigue/EbolaMapper/issues/18)
+2014-11-20: until they have time series data via an API, still need to deal with keeping [[Outbreak Dashboard API]] data for **EbolaMapper** fresh. See [#9](https://github.com/JohnTigue/EbolaMapper/issues/9) and [#18](https://github.com/JohnTigue/EbolaMapper/issues/18)
 
 For hard core analysis of ebola related JSON from HDX see [[JSON Ebola2014 Data Found on the Web]].
 

@@ -32,6 +32,9 @@ GitHub: https://github.com/OCHA-DAP/hdxviz-ebola-cases-total
 
 This is very important, see [[JSON Ebola2014 Data Found on the Web|JSON Ebola2014 Data Found on the Web#the-hdx-ebola-dashboard]] for detailed analysis.
 
+#### The ebola narrative
+[In 2014-08 Capelo was contributing](https://github.com/luiscape/Ebola-Narrative/network) to [an ebola narrative](http://simonbjohnson.github.io/Ebola-Narrative/). It's D3.js-based and can run (tested by JFT) via file:// URLs so it should be easily offlined, which is one of the things I am interested in.
+
 #### A HDX data gatherer and storer
 https://github.com/luiscape/hdx-datastorer-ebola-cases  
 >Collection of scripts to manage datasets on CKAN's DataStore.  
@@ -48,11 +51,6 @@ Which points to
 https://docs.google.com/spreadsheets/d/1LcGzK41O5xANVxTvympUwBBz_eioQJ7VJqzRh6r5XJc/export?format=csv
 ```
 Which is a direct download of a CSV file of which contains the exact information which comes out of [[the HDX top line numbers experimental API|JSON-Ebola2014-Data-Found-on-the-Web#hdx-api-experiment]]. So, I guess the former feeds the latter.
-
-#### The ebola narrative
-[In 2014-08 Capelo was contributing](https://github.com/luiscape/Ebola-Narrative/network) to [an ebola narrative](http://simonbjohnson.github.io/Ebola-Narrative/). It's D3.js-based and can run (tested by JFT) via file:// URLs so it should be easily offlined, which is one of the things I am interested in.
-
-
 
 ### Data <a name='data'></a>
 #### Sub-national time series data on Ebola cases and deaths

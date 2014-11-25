@@ -44,3 +44,23 @@ https://data.hdx.rwlabs.org/dataset/ebola-cases-2014
 
 Related but not outbreak numbers
 - [Health facilities in Guinea, Liberia, Mali and Sierra Leone](https://data.hdx.rwlabs.org/dataset/health-facilities-in-guinea-liberia-mali-and-sierra-leone)
+
+### The ebola narrative
+[In 2014-08 Capelo was contributing](https://github.com/luiscape/Ebola-Narrative/network) to [an ebola narrative](http://simonbjohnson.github.io/Ebola-Narrative/). It's D3.js-based and can run (tested by JFT) via file:// URLs so it should be easily offlined, which is one of the things I am interested in.
+
+### A HDX data gather and store
+https://github.com/luiscape/hdx-datastorer-ebola-cases  
+>Collection of scripts to manage datasets on CKAN's DataStore.  
+
+https://github.com/luiscape/hdx-datastorer-ebola-cases/blob/master/data/data.csv  
+A well data typed CSV file that seems to get updated now and again. New info is appended to the end. It has the top line numbers broken out by country. For each country, info like cases (suspected, confirmed, probable), same for deaths, both of those as Case fatality rate (CFR).
+
+[Some code in here](https://github.com/luiscape/hdx-datastorer-ebola-cases/blob/master/code/fetch-file.py) fetches data from an URL: 
+```
+https://data.hdx.rwlabs.org/api/action/resource_show?id=a02903a9-022b-4047-bbb5-45127b591c85
+```
+Which points to 
+```
+https://docs.google.com/spreadsheets/d/1LcGzK41O5xANVxTvympUwBBz_eioQJ7VJqzRh6r5XJc/export?format=csv
+```
+Which is a direct download of a CSV file of which contains the exact information which comes out of [[the HDX top line numbers experimental API|JSON-Ebola2014-Data-Found-on-the-Web#hdx-api-experiment]]. So, I guess the former feeds the latter.

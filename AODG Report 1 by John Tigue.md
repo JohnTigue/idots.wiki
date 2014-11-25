@@ -1,6 +1,6 @@
 This report was prepared by [John Tigue](https://www.linkedin.com/in/johntigue) ahead of [the Africa Open Data (AODG) conference call of 2014-12-05](https://github.com/JohnTigue/EbolaMapper/wiki/Africa-Open-Data-Group#meetup-of-2014-12-05).
 
-This document surveys the state of Web visualizations of the 2014 ebola outbreak in West Africa, and the data behind those visualizations. It also serves as an introduction to the **EbolaMapper** open source software and related [[Outbreak API]] I have been working on, the creation of which was motivated by the situation analysis.
+This document surveys the state of Web visualizations of the 2014 Ebola Outbreak in West Africa, and the data behind those visualizations. It also serves as an introduction to the **EbolaMapper** open source software and related [[Outbreak Dashboard API]] I have been working on, the creation of which was motivated by the situation analysis.
 
 This document is a page in a github.com hosted wiki. Github is **the** Website where programmers share and collaborate on source code. In this case the project is called **EbolaMapper**. The sidebar to the right of this text, entitle **Pages**, list all the pages in this wiki alphabetical by title. 
 
@@ -59,8 +59,8 @@ As [Rob Baker(@rrbaker)](https://twitter.com/rrbaker) at USAID [tweeted](https:/
 
 Once good data can be easily accessed then engagingly interactive visualizations can illustrate an outbreak story. This seems like a perfect situation for open source code reading open data through some simple API. Defining APIs and writing software is what I do in my professional life. So, I have started this open source project with the following goals.
 
-1. Defining a simple epidemiological [[Outbreak API]] for use by Web services    
-2. Developing open source Web visualizations that engagingly present data read via the Outbreak API
+1. Defining a simple epidemiological [[Outbreak Dashboard API]] for use by Web services    
+2. Developing open source Web visualizations that engagingly present data read via the Outbreak Dashboard API
 
 Hopefully, this software will accelerate the diffusion across the Web of high-quality visualizations of the 2014 Ebola Outbreak and, arguably more valuably, prepare for quickly visualizing future outbreaks. 
 

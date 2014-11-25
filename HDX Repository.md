@@ -1,10 +1,19 @@
 [The Humanitarian Data Exchange](https://data.hdx.rwlabs.org/) (HDX) is **the** place to pay attention to for ebola outbreak data in terms of actual hosted data. See [the HDX ebola dashboard](https://data.hdx.rwlabs.org/ebola) for proof, the code for which seems to be in [a HDX GitHub repo](https://github.com/OCHA-DAP/hdxviz-ebola-cases-total).
 
+The HDX team is not your grandfathers UN. They are very much of the open source mentality and they have a lot of code in public GitHub repos. They also do a lot of the group management in public. This is most encouraging.
+
+The HDX site itself is [a highly customized instance of CKAN](https://github.com/OCHA-DAP/hdx-ckan). [CKAN](http://ckan.org/) is a "data portal" document repository open source codebase popular with the government and humanitarian types.
+
 There are many datasets on HDX, not all of which are related to the ebola outbreak. This page focuses on some of the ebola datasets. This is only a high level overview. For detailed analysis of JSON and API at HDX, see [[JSON Ebola2014 Data Found on the Web#hdx]]
 
-The HDX site is [a highly customized instance of CKAN](https://github.com/OCHA-DAP/hdx-ckan). [CKAN](http://ckan.org/) is a "data portal" document repository open source codebase popular with the government and humanitarian types.
+Table of Contents
+- [Code, behind HDX and visualizations](#code)
+- [Ebola data stored at HDX](#data)
 
-### APIs
+### Code<a name='code'></a>
+This section reports on code from the HDX folks that was found on GitHub. First I mention their API experiment which clearly indicates that they have the big picture in mind (read: Web service API data feeds in JSON).
+
+#### APIs
 Since at least 2013-10, these folks have completely understood what needs to be done on the API front, see [Data APIs page on their wiki](https://github.com/OCHA-DAP/ProjectWiki/wiki/Data-APIs).
 
 In 2014-07, experiments on this front can be seen: https://github.com/luiscape/hdx_api
@@ -19,7 +28,7 @@ This is great news because time series is part of exactly what this project's [[
 
 For detailed analysis of ebola related JSON from HDX see [[JSON Ebola2014 Data Found on the Web]].
 
-### Sub-national time series data on Ebola cases and deaths
+#### Sub-national time series data on Ebola cases and deaths
 This one that needs to be paid attention to is:  
 https://data.hdx.rwlabs.org/dataset/rowca-ebola-cases  
 License: public domain  
@@ -32,23 +41,7 @@ https://github.com/luiscape/hdx-datastorer-ebola-cases
 
 On 2014-11-14, JFT downloaded this and used it for development purposes.
 
-### EVD Cases by district
-https://data.hdx.rwlabs.org/dataset/evd-cases-by-district
->This data is made available from the WHO - Global Health Observatory. Data on new probable and confirmed cases by epi week and district. There is a file for each country Liberia, Sierra Leone, and Guinea.
-All the data from the countries can be found at http://apps.who.int/gho/data/node.ebola-sitrep.ebola-country?lang=en
-There are 2 values for each district. One is from the Ministry of Health SitRep. The other is from the patient database maintained in country. There is latency in getting the patient database is updated therefore the numbers are lower in the latest weeks.
-
-### Number of Ebola cases in Guinea, Liberia, Sierra Leone, Nigeria, Mali, Spain and USA
-https://data.hdx.rwlabs.org/dataset/ebola-cases-2014
->Total number of probable, confirmed and suspected Ebola cases and deaths in Guinea, Liberia, Sierra Leone, Nigeria, Senegal, Mali, Spain and USA. Extracted from WHO: Ebola Response Roadmap Situation Reports, the latest of which was on 19 November 2014
-
-Related but not outbreak numbers
-- [Health facilities in Guinea, Liberia, Mali and Sierra Leone](https://data.hdx.rwlabs.org/dataset/health-facilities-in-guinea-liberia-mali-and-sierra-leone)
-
-### The ebola narrative
-[In 2014-08 Capelo was contributing](https://github.com/luiscape/Ebola-Narrative/network) to [an ebola narrative](http://simonbjohnson.github.io/Ebola-Narrative/). It's D3.js-based and can run (tested by JFT) via file:// URLs so it should be easily offlined, which is one of the things I am interested in.
-
-### A HDX data gather and store
+#### A HDX data gather and store
 https://github.com/luiscape/hdx-datastorer-ebola-cases  
 >Collection of scripts to manage datasets on CKAN's DataStore.  
 
@@ -64,3 +57,23 @@ Which points to
 https://docs.google.com/spreadsheets/d/1LcGzK41O5xANVxTvympUwBBz_eioQJ7VJqzRh6r5XJc/export?format=csv
 ```
 Which is a direct download of a CSV file of which contains the exact information which comes out of [[the HDX top line numbers experimental API|JSON-Ebola2014-Data-Found-on-the-Web#hdx-api-experiment]]. So, I guess the former feeds the latter.
+
+
+
+### Data <a name='data'></a>
+#### The ebola narrative
+[In 2014-08 Capelo was contributing](https://github.com/luiscape/Ebola-Narrative/network) to [an ebola narrative](http://simonbjohnson.github.io/Ebola-Narrative/). It's D3.js-based and can run (tested by JFT) via file:// URLs so it should be easily offlined, which is one of the things I am interested in.
+
+#### Number of Ebola cases in Guinea, Liberia, Sierra Leone, Nigeria, Mali, Spain and USA
+https://data.hdx.rwlabs.org/dataset/ebola-cases-2014
+>Total number of probable, confirmed and suspected Ebola cases and deaths in Guinea, Liberia, Sierra Leone, Nigeria, Senegal, Mali, Spain and USA. Extracted from WHO: Ebola Response Roadmap Situation Reports, the latest of which was on 19 November 2014
+
+Related but not outbreak numbers
+- [Health facilities in Guinea, Liberia, Mali and Sierra Leone](https://data.hdx.rwlabs.org/dataset/health-facilities-in-guinea-liberia-mali-and-sierra-leone)
+
+#### EVD Cases by district
+https://data.hdx.rwlabs.org/dataset/evd-cases-by-district
+>This data is made available from the WHO - Global Health Observatory. Data on new probable and confirmed cases by epi week and district. There is a file for each country Liberia, Sierra Leone, and Guinea.
+All the data from the countries can be found at http://apps.who.int/gho/data/node.ebola-sitrep.ebola-country?lang=en
+There are 2 values for each district. One is from the Ministry of Health SitRep. The other is from the patient database maintained in country. There is latency in getting the patient database is updated therefore the numbers are lower in the latest weeks.
+

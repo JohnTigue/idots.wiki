@@ -25,7 +25,7 @@ Outbreak API is an intentionally simply API for information related to the timel
 - a sequence of periods of time
 - Each (time-period) has a list of locations (each an area ID or Lat+Long coords) 
 - Each (time-period, location) has a list of (sub-)populations
-- Each (time-period, location, sub-population) has a few attributes
+- Each (time-period, location, sub-population) can have arbitrary attributes. These include the following pre-defined attributes:
   - cases, probable
   - cases, suspected
   - cases, confirmed
@@ -88,14 +88,23 @@ In some cases this information will be shown to end users, in titles and graph k
 Andrej Verity @andrejverity · Nov 7
 >licencing of CODs much trickier than most imagine - it is often mashed together from multiple sources with own licences #iccmnyc
 
-### OutbreakSomethingOrOthers
+### OutbreakTimeline
 Well, this might be OutbreakTimeSeries. Perhaps the epi folks have a name for such a thing already. Since the whole API is called Outbreak, a sub "class" called Outbreak is potentially confusing. And this API will grow over time to cover more aspects of an outbreak. so, not just "Outbreak" on this part of the model.
 - a sequence of periods of time
-  - periods do not overlap
-- Each period has a list of locations 
-  - (each an area ID or Lat+Long coords)
-- Each location has values for qualified (probable, suspected, or confirmed) deaths and cases
+  - (periods do not overlap; if different length periods are desired (say you want both eachWeek and eachMonth then that info would need to be supplied by different Resources.)
+- Each (time-period) has a list of locations 
+  - (each an area ID or Lat+Long coords) 
+- Each (time-period, location) has a list of (sub-)populations
+- Each (time-period, location, sub-population) can have arbitrary attributes. These include the following pre-defined attributes:
+  - casesProbable
+  - casesSuspected
+  - casesConfirmed
+  - deathsProbable
+  - deathsSuspected
+  - deathsConfirmed
+  - basisReproductiveNumber
 
+Not all of the above attributes are guaranteed to be in an Outbreak Dashboard Resource. Other attributes assignments may also be included. This API is designed to be extensible in the names of attributes.
 
 #### Cases
 - [ ] Need to get sub-populations going `male`, '<10yo', 'heath-care-worker', etc. Clearly these names are values and there is a list of know values/tags to use.

@@ -1,8 +1,8 @@
-[The Humanitarian Data Exchange](https://data.hdx.rwlabs.org/) (HDX) is **the** place to pay attention to for ebola outbreak data in terms of actual hosted data. See [the HDX ebola dashboard](https://data.hdx.rwlabs.org/ebola) for proof, the code for which may well be at [](https://github.com/OCHA-DAP/hdxviz-ebola-cases-total)
+[The Humanitarian Data Exchange](https://data.hdx.rwlabs.org/) (HDX) is **the** place to pay attention to for ebola outbreak data in terms of actual hosted data. See [the HDX ebola dashboard](https://data.hdx.rwlabs.org/ebola) for proof, the code for which seems to be in [a HDX GitHub repo](https://github.com/OCHA-DAP/hdxviz-ebola-cases-total).
 
 There are many datasets on HDX, not all of which are related to the ebola outbreak. This page focuses on some of the ebola datasets. This is only a high level overview. For detailed analysis of JSON and API at HDX, see [[JSON Ebola2014 Data Found on the Web#hdx]]
 
-(Seems that the HDX is [a highly customized instance of CKAN](https://github.com/OCHA-DAP/hdx-ckan).) 
+The HDX site is [a highly customized instance of CKAN](https://github.com/OCHA-DAP/hdx-ckan). [CKAN](http://ckan.org/) is a "data portal" document repository open source codebase popular with the government and humanitarian types.
 
 ### APIs
 Since at least 2013-10, these folks have completely understood what needs to be done on the API front, see [Data APIs page on their wiki](https://github.com/OCHA-DAP/ProjectWiki/wiki/Data-APIs).

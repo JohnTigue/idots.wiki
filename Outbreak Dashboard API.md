@@ -46,7 +46,7 @@ If there are any relevant APIs which already exist and here the wheel is being r
 
 ## Terminology
 ### Resource
-This is a fancy was of saying file or Web page. If an app wants data to work with it loads it via a Resource. If the Resource identity starts with `file://` then the Resource will be the contents of a file. If the Resource identity starts with `http://` then the Resource will be the body of an HTTP response.
+This is a fancy was of saying file or Web page. If an app wants data to work with it loads it via a Resource. If the Resource identity starts with `file://` then the Resource will be the contents of a file. If the Resource identity starts with `http://` then the Resource will be the body of an HTTP response. The goal of this document is to define the structure of such a Resource.
 
 ## Requirements
 ### Be able to work via file:// URLs

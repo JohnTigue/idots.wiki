@@ -29,6 +29,9 @@ Do not expect that to continue to work moving forward (read: this is deprecated 
 
 ### CSV
 `outbreak_dashboard_data` can read the CSV at:
+https://github.com/cmrivers/ebola/
+
+What about:  
 https://github.com/luiscape/hdx-datastorer-ebola-cases/blob/master/data/data.csv
-Although this must not be **the one true** because it is not getting updated frequently. So, where is that?
+That is not getting updated frequently. So, perhaps not important. That's just one guy versus the Caitlin Rivers' team of 27 updating daily.
 

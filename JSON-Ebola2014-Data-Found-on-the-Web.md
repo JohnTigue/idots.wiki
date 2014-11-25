@@ -76,30 +76,27 @@ The heart of that response looks like (heavily edited down):
 "_id":3
 }
 ```
-So, basically an assoiciation of Simon Johnson's [Ebola Financial Tracking Dashboard](http://simonbjohnson.github.io/ebola-fts-dashboard/) and [the source of the data for that dashboard](https://data.hdx.rwlabs.org/dataset/fts-ebola-coverage).
+So, basically an association of Simon Johnson's [Ebola Financial Tracking Dashboard](http://simonbjohnson.github.io/ebola-fts-dashboard/) and [the source of the data for that dashboard](https://data.hdx.rwlabs.org/dataset/fts-ebola-coverage).
 
 #### The HDX ebola dashboard<a name='hdx-ebola-dashboard'></a>
-The repo for the code is
-```
+The repo for the code is  
 https://github.com/OCHA-DAP/hdxviz-ebola-cases-total
-```
+
 
 The raw JSON data that HDX's ebola page reads is at
 ```
 data.hdx.rwlabs.org/api/3/action/datastore_search_sql
 ```
 
-The data is fetched via HTTP POST
-<form method='post'>
-<button name='submit'/>
-</from>
-
 The SQL seems to be:
->SELECT \"Indicator\", \"Date\", \"Country\", value FROM \"f48a3cf9-110e-4892-bedf-d4c1d725a7d1\" WHERE \"Indicator\"='Cumulative number of confirmed, probable and suspected Ebola deaths' OR \"Indicator\"='Cumulative number of confirmed, probable and suspected Ebola cases' ORDER BY \"Date\"
-
+```sql
+SELECT \"Indicator\", \"Date\", \"Country\", value FROM \"f48a3cf9-110e-4892-bedf-d4c1d725a7d1\" 
+WHERE \"Indicator\"='Cumulative number of confirmed, probable and suspected Ebola deaths' OR \"Indicator\"='Cumulative number of confirmed, probable and suspected Ebola cases' 
+ORDER BY \"Date\"
+```
 i.e. for case and deaths, get Indicator(text), Date(timestamp), Country(text)
 
-This requires a HTTP POST. Here's the curl command for that:
+The data is fetched via HTTP POST. Here's the curl command for that:
 ```
 curl 'https://data.hdx.rwlabs.org/api/3/action/datastore_search_sql' --data $'%7B%22sql%22%3A%22SELECT%20%5C%22Indicator%5C%22%2C%20%5C%22Date%5C%22%2C%20%5C%22Country%5C%22%2C%20value%20FROM%20%5C%22f48a3cf9-110e-4892-bedf-d4c1d725a7d1%5C%22%20WHERE%20%5C%22Indicator%5C%22%3D\'Cumulative%20number%20of%20confirmed%2C%20probable%20and%20suspected%20Ebola%20deaths\'%20OR%20%5C%22Indicator%5C%22%3D\'Cumulative%20number%20of%20confirmed%2C%20probable%20and%20suspected%20Ebola%20cases\'%20ORDER%20BY%20%5C%22Date%5C%22%22%7D' 
 ```
@@ -122,6 +119,12 @@ Which essentially returns a flat list in the form of:
 ...
 ```
 That is, for each (country,day) two objects, one for deaths and one for cases.
+
+The server code that generates this data fetches is from scraperwiki.com:    
+https://github.com/OCHA-DAP/hdxviz-ebola-cases-total/blob/gh-pages/js/ebolaviz-services.js
+
+The `ebolaVizApp`'s D3/C3 based code is at:  
+https://github.com/OCHA-DAP/hdxviz-ebola-cases-total/blob/gh-pages/js/ebolaviz-app.js
 
 ### Simon Johnson
 Simon's work is some of the very best on the Web for ebola outbreak and response. 

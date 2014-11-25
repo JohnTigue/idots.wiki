@@ -1,4 +1,4 @@
-This is the wiki for **EbolaMapper**, a collection of open source Web page widgets and related tools for visualizing the ebola outbreak. This project also defines the [[Outbreak Dashboare API]] which is critical for software to efficiently deal with outbreak data, and seemingly there is no standard API for this sort of information.
+This is the wiki for **EbolaMapper**, a collection of open source Web page widgets and related tools for visualizing the ebola outbreak. This project also defines the [[Outbreak Dashboard API]] which is critical for software to efficiently deal with outbreak data, and seemingly there is no standard API for this sort of information.
 
 The project has been mindfully designed with an eye for multiple use, that is there is nothing ebola specific under the hood. As such the software will be at the ready for the next outbreak which will happen within three or four year (according to folks who know about such things). Hopefully this will help accelerate the crisis response next time.
 

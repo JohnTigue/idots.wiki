@@ -18,20 +18,21 @@ The good news is that since our previous meeting, [the Africa Open Data conferen
 
 One of my action items from the previous meeting was to review the datasets on http://eboladata.org. See [[Datasets Listed on eboladata.org]] for a high level overview. That page in turn links into some detailed technical analysis of some of the more interesting datasets.
 
-My conclusion of the above mentioned analysis is that Web app usable data was widely available by mid 2014-10. Representative sources are cataloged in this wiki's page, [[Ebola Outbreak Data on the Web Overview]]. Some examples are worth noting.
+My conclusion of the above mentioned analysis is that by mid 2014-10 Web app usable data was available, in the form of CSV files and [[a smattering of JSON hiding in places|JSON Ebola2014 Data Found on the Web]]. Representative sources are cataloged in this wiki's page, [[Ebola Outbreak Data on the Web Overview]]. Some examples are worth noting.
 
 1. On [2014-10-16 Hans Rosling tweeted](https://twitter.com/HansRosling/status/522906648638418944), "The UN data on the Ebola epidemic is now freely available on the Internet" (data which seems to be based on one of the [[datasets cataloged by the Ebola Data Jam|Datasets Listed on eboladata.org#ebola-data-jam]] of 2014-10-18, specifically [[Caitlin Rivers' GitHub|Other Coders#caitlin-rivers]].  
 
-2. Currently, [The UN's OCHA ROWCA](http://www.unocha.org/ochain/2010/rowca.html) is updated a quality dataset on [the UN OCHA Humanitarian Data Exchange (HDX)](https://data.hdx.rwlabs.org/dataset/rowca-ebola-cases). (The Ebola Data Jam also [found this dataset](http://eboladata.org/dataset/sub-national-time-series-data-ebola-cases-and-deaths-guinea-liberia-sierra-leone-nigeria-and).) This dataset is getting widely used, for example see [the New York Times' ebola visualization](http://www.nytimes.com/interactive/2014/07/31/world/africa/ebola-virus-outbreak-qa.html). It is assumed that it also drives [the HDX ebola outbreak visualization](https://data.hdx.rwlabs.org/ebola).
+2. Currently, [The UN's OCHA ROWCA](http://www.unocha.org/ochain/2010/rowca.html) is updating a quality dataset on [the UN OCHA Humanitarian Data Exchange (HDX)](https://data.hdx.rwlabs.org/dataset/rowca-ebola-cases). (The Ebola Data Jam also [found this dataset](http://eboladata.org/dataset/sub-national-time-series-data-ebola-cases-and-deaths-guinea-liberia-sierra-leone-nigeria-and).) This dataset is getting widely used, for example see [the New York Times' ebola visualization](http://www.nytimes.com/interactive/2014/07/31/world/africa/ebola-virus-outbreak-qa.html). It is assumed that it also drives [the HDX ebola outbreak visualization](https://data.hdx.rwlabs.org/ebola).
 
 3. On 2014-11-12 [[HDX|HDX Repository]] blogged about [[ebola data API experimentation|HDX Repository#apis]].
 
 [[Recommendations for Data to Use in Web Apps]] provides a brief summary of known data useful for purposes of Web development.
 
-Once the data was available high quality ebola outbreak visualizations proliferated, as evidence by [[this wiki's gallery|Gallery of Ebola Visualizations Found Across the Web]]. Web app-friendly APIs (read:JSON) would improve the situation greatly.
+Once data was available the count of high quality ebola outbreak visualizations increased, as evidence by [[this wiki's gallery|Gallery of Ebola Visualizations Found Across the Web]]. Yet, Web app-friendly APIs (read: well defined JSON) would improve the situation greatly.
 
+### Individuals of note
 Three people deserve special mention for their excellent work in this area, see [[Other Coders]] for more details.
-- Caitlin Rivers has manually collected outbreak time series data and maintained it in a Github repository, which currently updates API-grade CSV files roughly daily with 27 people contributing to the repository.
+- Caitlin Rivers has manually collected outbreak time series data and maintained it in a Github repository, which currently gets updated API-grade CSV files roughly daily with 27 people contributing to the repository.
 - Simon Johnson has banged out by far the best visualizations to date.
 - Luis Capelo has done excellent work at the HDX on the back end repository and their ebola dashboard.
 

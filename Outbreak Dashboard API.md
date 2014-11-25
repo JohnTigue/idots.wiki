@@ -116,6 +116,8 @@ Not all of the above attributes are guaranteed to be in an Outbreak Dashboard Re
 #### Locations<a name='locations'></a>
 Note how treatment centers is available as geoJSON; clearly that is how to mark this up in JSON.
 
+It might seem obvious that constantly repeating a string for location name repeatedly should be replace by a reference to an ID in order to make the JSON more compact. This starts to get complicated for folks manually exporting data from a spreadsheet to CSV. A future version of this API may well address this inefficiency.
+
 Location information can be specified in two ways by name or by (latitude, longitude)
 - By name
   - [ISO 3166](http://en.wikipedia.org/wiki/ISO_3166) specifically ISO 3166-1 and ISO 3166-2.

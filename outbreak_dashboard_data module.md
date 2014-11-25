@@ -7,6 +7,10 @@
 
 Do not expect that to continue to work moving forward (read: deprecated). For details see [[JSON Ebola2014 Data Found on the Web]].
 
+2014-11-20: until HDX have time series data via an API, still need to deal with keeping [[Outbreak Dashboard API]] data for **EbolaMapper** fresh. See [#9](https://github.com/JohnTigue/EbolaMapper/issues/9) and [#18](https://github.com/JohnTigue/EbolaMapper/issues/18)
+
+
+
 #### CSV
 `outbreak-dashboard-data` can read the CSV at:
 https://github.com/luiscape/hdx-datastorer-ebola-cases/blob/master/data/data.csv

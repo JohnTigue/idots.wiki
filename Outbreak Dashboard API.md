@@ -7,7 +7,7 @@ There is separately a JavaScript module, `outbreak_dashboard_data`, which reads 
 - [Requirements](#requirements)
 - [Abstract data model](#abstract-data-model)
   - [Metadata](#metadata)
-  - [OutbreakTimeline](#outbreak-timeline)
+  - [OutbreakTimeSeries](#outbreak-time-series)
     - [Locations](#locations)
       - [Populations](#populations)
         - [Population attributes](#attributes)
@@ -21,7 +21,7 @@ There is separately a JavaScript module, `outbreak_dashboard_data`, which reads 
   - [UN OCHA ReliefWeb APIs](#un-ocha-reliefweb-apis)
 
 ## Introduction
-Outbreak Dashboard API is an intentionally simply API for information related to the timeline of an outbreak. The core data model is:
+Outbreak Dashboard API is an intentionally simply API for information related to the time series of an outbreak. The core data model is:
 - a sequence of periods of time
 - Each (time-period) has a list of locations (each an area ID or Lat+Long coords) 
 - Each (time-period, location) has a list of (sub-)populations
@@ -75,7 +75,7 @@ This is the abstract model for the data. This abstract model can be represented 
 **TBD** [Issue #8: Define abstract data model, map it to JSON, CSV, etc.](https://github.com/JohnTigue/EbolaMapper/issues/8)
  
 ### Metadata
-This should also be summary info. The info in this section may be all the client wants. No need to bring down the relatively larger full timeline. HDX calls this topline numbers.
+This should also be summary info. The info in this section may be all the client wants. No need to bring down the relatively larger full time series. HDX calls this topline numbers.
 
 In some cases this information will be shown to end users, in titles and graph keys.
 - Title
@@ -93,12 +93,10 @@ Andrej Verity @andrejverity · Nov 7
 >licencing of CODs much trickier than most imagine - it is often mashed together from multiple sources with own licences #iccmnyc
 
 
-### OutbreakTimeline<a name='outbreak-timeline'></a>
-Well, this might be OutbreakTimeSeries ([HDX says timeseries](https://github.com/OCHA-DAP/hdxviz-ebola-cases-total/blob/gh-pages/js/ebolaviz-app.js)). Perhaps the epi folks have a name for such a thing already. 
-
+### OutbreakTimeSeries<a name='outbreak-time-series'></a>
 
 The core of the model is:
-- a sequence of periods of time
+- a time series (sequence of periods of time
   - (periods do not overlap; if different length periods are desired (say you want both eachWeek and eachMonth then that info would need to be supplied by different Resources.)
 - Each (time-period) has a list of locations 
   - (each an area ID or Lat+Long coords) 
@@ -113,6 +111,11 @@ The core of the model is:
   - basisReproductiveNumber
 
 Not all of the above attributes are guaranteed to be in an Outbreak Dashboard Resource. Other attributes assignments may also be included. This API is designed to be extensible in the names of attributes.
+
+http://en.wikipedia.org/wiki/Time_series
+- time interval (full start and end time of time series)
+- time series
+- 
 
 #### Locations<a name='locations'></a>
 Note how treatment centers is available as geoJSON; clearly that is how to mark this up in JSON.
@@ -138,6 +141,8 @@ Not sure if that is the same thing.
 
 ###### Populations attributes <a name='attributes'></a>
 
+HDX likes having an "all".
+
 These two should probably be separate columns/fields
 - what
   - death
@@ -146,17 +151,19 @@ These two should probably be separate columns/fields
   - probable
   - suspected
   - confirmed
+  - all
 
-So there are six permutations i.e. six different pre-defined attributes for describing this info:
+So there are eight permutations i.e. eight different pre-defined attributes for describing this info:
 - casesProbable
 - casesSuspected
 - casesConfirmed
+- casesAll
 - deathsProbable
 - deathsSuspected
 - deathsConfirmed
+- deathsAll
 
-No totals initially as that is unnecessarily complicated. Totals are simply derived numbers. Perhaps this can be added later if there is a need. Perhaps it is simply the same info but over a longer period. KISS for now i.e. basis info only. That's more of a HATEOS context.
-
+`all` is included in the predefineds because sometime there is not a breakdown into `probable`, `suspected`, `confirmed` with which to apply the equation `all = probable + suspected + confirmed` and that equation may not even be true. 
 
 ## Serializations
 Format is a less formal word for this; the more technical term is serializations or, in the case of REST, representations.

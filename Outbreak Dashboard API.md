@@ -26,19 +26,38 @@ Outbreak Dashboard API is an intentionally simply API for information related to
 - Each (`time-interval`) has a list of locations (each an area ID or Lat+Long coords) 
 - Each (`time-interval`, `location`) has a list of (sub-)populations
 - Each (`time-interval`, `location`, `population`) can have arbitrary attributes. These include the following pre-defined attributes:
-  - `casesProbable`
-  - `casesSuspected`
-  - `casesConfirmed`
-  - `casesAll`
-  - `deathsProbable`
-  - `deathsSuspected`
-  - `deathsConfirmed`
-  - `deathsAll`
-  - `basisReproductiveNumber`
+  - `cases_probable`
+  - `cases_suspected`
+  - `cases_confirmed`
+  - `cases_all`
+  - `deaths_probable`
+  - `deaths_suspected`
+  - `deaths_confirmed`
+  - `deaths_all`
+  - `basis_reproductive_number`
 
 This information is sufficient for high level outbreak dashboards to be easily created. This model is very specific and simple, intentionally. Small wins first. And this one would have a big payoff.
 
 There are, of course, other aspects of epidemic outbreaks. Some have APIs and some do not. This Outbreak Dashboard API only cover what was just describe. Mashing this up with other APIs can enable all manner of monitoring tools. If this dashboard-enabling Outbreak Dashboard API succeeds then maybe other aspects of crisis response can be addressed. 
+
+## Quick example
+Since the envisioned main use case for the API is Web apps, here is a cut down example of what a Outbreak Dashboard API JSON document would look like:
+```JavaScript
+{
+outbreak: 
+  {
+  metadata: {},
+  outbreak_time_series:
+    [
+      {
+      },
+      {
+      },
+      ...
+    ]
+  }
+}
+```
 
 ## Terminology
 ### Resource
@@ -172,6 +191,19 @@ This is the data format for outbreak info that **EbolaMapper** can read. These a
 JSON is JavaScript Object Notation. JSON is the default, de facto format for Web services.
 
 Note that there is a design requirement in V1 of this API that all information be fetchable via a single HTTP Request/Response i.e. the number of HTTP Resources required to acquire the full info set is one. This is to ensure simplicity of deployment if someone wants to just produce a single data file and package it up with **EbolaMapper** for deployment for contexts where there is not permanent Internet connectivity. For example, **EbolaMapper** could be distributed via USB sticks for remote locations without any network connectivity. So, yes, this could be used as a RESTful API interface, and in the case of http://outbreakapis.com served data that is exactly what it is.
+
+Aside: consider a JSON document of the form:
+```
+{
+foo:
+  {
+  bar: {},
+  bas: [],
+  baz: 123
+  }
+}
+```
+This is sometimes referred to as a data envelope; `foo` is arguably cruft. This API is intentionally being design to work in non-HTTP contexts which have on HTTP headers, so having an envelope provides a place to put info that would be in HTTP headers.
 
 #### JSON examples
 This will fetch all the information about the Ebola outbreak of 2014 for the whole world (e.g. that includes the USA and Spain cases):  

@@ -22,27 +22,23 @@ There is separately a JavaScript module, `outbreak_dashboard_data`, which reads 
 
 ## Introduction
 Outbreak Dashboard API is an intentionally simply API for information related to the time series of an outbreak. The core data model is:
-- a sequence of periods of time
-- Each (time-period) has a list of locations (each an area ID or Lat+Long coords) 
-- Each (time-period, location) has a list of (sub-)populations
-- Each (time-period, location, sub-population) can have arbitrary attributes. These include the following pre-defined attributes:
-  - cases, probable
-  - cases, suspected
-  - cases, confirmed
-  - deaths, probable
-  - deaths, suspected
-  - deaths, confirmed
-  - basis reproductive number
+- an `outbreak` has metadata and a `timeSeries` which is a sequence of time intervals
+- Each (`time-interval`) has a list of locations (each an area ID or Lat+Long coords) 
+- Each (`time-interval`, `location`) has a list of (sub-)populations
+- Each (`time-interval`, `location`, `population`) can have arbitrary attributes. These include the following pre-defined attributes:
+  - `casesProbable`
+  - `casesSuspected`
+  - `casesConfirmed`
+  - `casesAll`
+  - `deathsProbable`
+  - `deathsSuspected`
+  - `deathsConfirmed`
+  - `deathsAll`
+  - `basisReproductiveNumber`
 
 This information is sufficient for high level outbreak dashboards to be easily created. This model is very specific and simple, intentionally. Small wins first. And this one would have a big payoff.
 
-There are other aspects of epidemic outbreaks. Some have APIs and some do not. This Outbreak Dashboard API only cover what was just describe. Mashing that up with other APIs can enable all manner of monitoring tools. If this dashboard-enabling Outbreak Dashboard API succeeds then maybe other aspects of crisis response can be addressed. 
-
-## Is there really need for a new standard API?
-There may well be a need for a new API for epidemic outbreak detailed data. At the very least, this project's tools need a simple API to move forward. But more generally this seems to satisfy [the prerequisites for starting a reusable standard](http://cafe.elharo.com/programming/dont-design-for-reuse/
-).
-
-If there are any relevant APIs which already exist and here the wheel is being reinvented, no big problem: the model is so simple that migrating to any pre-existing API will be trivial.
+There are, of course, other aspects of epidemic outbreaks. Some have APIs and some do not. This Outbreak Dashboard API only cover what was just describe. Mashing this up with other APIs can enable all manner of monitoring tools. If this dashboard-enabling Outbreak Dashboard API succeeds then maybe other aspects of crisis response can be addressed. 
 
 ## Terminology
 ### Resource

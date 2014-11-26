@@ -3,14 +3,23 @@
 The main reason to use `outbreak_dashboard_data` rather than just directly ripping up the data through [the JSON object](https://es5.github.io/x15.12.html) is that you get an easy to use model of the data that you can dot into yet the data might have come from any 3 of the serializations defined in [[Outbreak Dashboard API]]: JSON, CSV (do not underestimate CSV in this context; lots of humanitarians are simply dumping data from a spreadsheet to CSV), or XML. So, if you code up a visualization in a browser then folks who know how to export data from a spreadsheet program to CSV will be able to reuse your code without modification.
 
 ## Outbreak Dashboard JavaScript object model<a name='javascript-object-model'></a>
-The Outbreak Dashboard JavaScript object model is simply the abstract model of the [[Outbreak Dashboard API]] realized in JavaScript. There is a one-to-one correspondence between each part of the abstract model and the various object types described here.
+The Outbreak Dashboard JavaScript object model is simply the abstract model of the [[Outbreak Dashboard API]] realized in JavaScript. There is a one-to-one correspondence between each part of the abstract model and the various object types described here. There are also conveniences added in, e.g.:
+
+```
+aPopulation.deaths.confirmed === aPopulation.attributes( "deathsConfirmed" ).value;
+aPopulation.deaths.suspected === aPopulation.attributes( "deathsSuspected" ).value;
+```
+
+### Outbreak 
+An outbreak has some metadata.
+#### 
+#### DataAvailable
+This is a quick summary of what data attributes where actually found while parsing a Resource.
 
 
 ### Examples
 var anOutbreak = require("outbreak_dashboard_data");
 ...
-
-
 
 ## Backwards compatibility
 `outbreak_dashboard_data` was originally developed during the 2014 Ebola Outbreak in West Africa (Ebola2014). There were a handful of non-compatible JSON structures independently developed. The [[Outbreak Dashboard API]] was developed to harmonized them. The main goal was to not have this happen in the future, thereby accelerating the diffusion of outbreak information for future outbreaks. 

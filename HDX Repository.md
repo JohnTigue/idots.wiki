@@ -2,7 +2,7 @@
 
 The HDX team is not your grandfather's UN. They are very much of the open source mentality and they have a lot of code in public GitHub repos. They also do a lot of the group management in public. This is most encouraging.
 
-The HDX site itself is [a highly customized instance of CKAN](https://github.com/OCHA-DAP/hdx-ckan). [CKAN](http://ckan.org/) is a "data portal" document repository open source codebase popular with the government and humanitarian types.
+The HDX site itself is [a highly customized instance of CKAN](https://github.com/OCHA-DAP/hdx-ckan). [CKAN](http://ckan.org/) is a "data portal" document repository open source codebase popular with the government and humanitarian tech crowds.
 
 There are many datasets on HDX, not all of which are related to the ebola outbreak. This page focuses on some of the ebola datasets. This is only a high level overview. For detailed analysis of JSON and API at HDX, see [[JSON Ebola2014 Data Found on the Web|JSON Ebola2014 Data Found on the Web#hdx]]
 

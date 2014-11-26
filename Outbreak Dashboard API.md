@@ -277,9 +277,8 @@ Relevant:
 ## Related standards<a name='#revious-work'></a>
 See [issue #18](https://github.com/JohnTigue/EbolaMapper/issues/18) regarding proxying any JSON through Outbreak Dashboard API.
 
-
-
 ### Inbox
+[RFC 4180: Common Format and MIME Type for Comma-Separated Values (CSV) Files](http://tools.ietf.org/html/rfc4180)
 - [OCHA's standard hashtags](https://app.box.com/s/yvobt4n9wptqa8sd0887)
   - http://irevolution.net/2014/11/05/social-media-hashtag-standards-disaster-response/
 - CODs/FODs  Common Operational Datasets/ Fundamental Operational Datasets

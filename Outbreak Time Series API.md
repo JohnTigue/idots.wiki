@@ -1,9 +1,11 @@
-This page documents the Outbreak Time Series API as an abstract model and then specific serializations of the abstract model in JSON, CSV, and XML. The abstract model allows for a perfect translation between the JSON, CSV, and XML serializations.
+This page documents the Outbreak Time Series API as an abstract model and then specific serializations of the abstract model in JSON, CSV, and XML. The abstract model allows for a one-to-one mapping between the JSON, CSV, and XML serializations.
 
 There is separately a JavaScript module, `outbreak_time_series_reader`, which reads all three serializations defined in this document. `outbreak_time_series_reader` runs in node.js based servers and in Web browsers. See [[outbreak_time_series_reader module]] for details.
 
 ## Table of Contents
 - [Introduction](#introduction)
+- [Quick Examples](#quick-examples)
+- [Terminology](#terminology)
 - [Requirements](#requirements)
 - [Abstract data model](#abstract-data-model)
   - [Metadata](#metadata)
@@ -44,7 +46,7 @@ This Outbreak Time Series API only cover what was describe above. Mashing this u
 
 If this outbreak data syndication and dashboard-enabling work succeeds then maybe other aspects of crisis response can be addressed. But that is so much more complicated. This is quick pick low hanging fruit without complications of privacy issues.
 
-## Quick example
+## Quick examples <a name='quick-examples'></a>
 Since the envisioned main use case for the API is Web apps, here is a cut down example of what a Outbreak Time Series API JSON document would look like:
 ```JavaScript
 {
@@ -63,11 +65,11 @@ outbreak:
 }
 ```
 
-## Terminology
+## Terminology <a name='terminology'></a>
 ### Resource
 This is a fancy was of saying file or Web page. If an app wants data to work with it loads it via a Resource. If the Resource identity starts with `file://` then the Resource will be the contents of a file. If the Resource identity starts with `http://` then the Resource will be the body of an HTTP response. The goal of this document is to define the structure of such a Resource.
 
-## Requirements
+## Requirements <a name='requirements'></a>
 ### Be able to work via file:// URLs
 This is so that that consumers of Outbreak Time Series API data, e.g.  **EbolaMapper**, can be distributed via, say, USB sticks. In a `file://` context URL query terms do not serve to qualify what data should be loaded from the file. This also means that HTTP POST must not be a dependency.
 

@@ -2,7 +2,7 @@ This is the Outbreak Time Series Specification, as very simple specification for
 
 Various implementations conformant to this specification may make available outbreak time series information in many ways, examples include: as XML attachments to blog posts, as a single CSV file on a USB stick, as a set of HTTP URLs with can be used to fetch the information as JSON. 
 
-For a recommendation for how to do the latter ("a Web service API") case, see [[Outbreak Time Series Web Service API Recommendations]]. To actually code against a realization of those recommendations, there is a GitHub repository which maintains an example set of HTTP URLs which provide GETable data on the 2014 Ebola Outbreak in West Africa, see [[Outbreak Time Series Web Service API for 2014 Ebola Outbreak in West Africa]]. Also maintained is a set of CSV files which is conformant and provides the same information.
+For a recommendation for how to do the latter ("a Web service API") case, see [[Outbreak Time Series Web Service API Design Recommendations]]. To actually code against a realization of those recommendations, there is a GitHub repository which maintains an example set of HTTP URLs which provide GETable data on the 2014 Ebola Outbreak in West Africa, see [[2014 Ebola Outbreak in West Africa data available via Outbreak Time Series Web Service API]]. Also maintained is a set of CSV files which is conformant and provides the same information.
  
 Separately, there is a JavaScript module, `outbreak_time_series_reader`, which reads all three serializations defined in this document. `outbreak_time_series_reader` runs in node.js based servers and in Web browsers, compatible with various popular frameworks (AngularJS, Meteor, etc.). See [[outbreak_time_series_reader module]] for details.
 
@@ -261,6 +261,7 @@ D3.js has CSV reading capability built-in.
 
 #### How to structure your own CSV file
 **TBD [Issue #7](https://github.com/JohnTigue/EbolaMapper/issues/7)**
+
 (Caitlin Rivers' CSV)[https://github.com/cmrivers/ebola/blob/master/country_timeseries.csv] has column names like `Date`, `Day`, `Cases_Guinea`, `Deaths_Guinea`, ... and it goes on for each country. Note `Cases_UnitedStates` doesn't look like any standard.
 
 Johnson and Capelo are using #HXL in [the treatment centers spreadsheet](https://docs.google.com/spreadsheets/d/1iR-JFC3CUykIHfw88Plvfoukvww6AZaf-EYYrOn_KYw/edit#gid=1656685143)
@@ -287,8 +288,14 @@ An HXL demo: http://demo.hxlstandard.org/data/sbtf-lbr-health/map?tag=loc&org=sc
 
 #### CSV examples
 **TBD**
-### XML <a name='xml-serialization'></a>
 
+#### HTML
+The same #HXL tags as used in the CSV serialization can also be put in an HTML table. 
+
+If the page/blog post has the hashtag #outbreak_time_series then GOMNO can find it via search engines and index the numbers.
+
+
+### XML <a name='xml-serialization'></a>
 #### Why XML 
 - The WHO data stores produces XML and hopefully will adopt this spec.
 - Having a well defined (yet simple) XML schema will enable namespacing Outbreak Time Series info into Atom feeds. 
@@ -298,11 +305,11 @@ D3.js can read XML:
 - http://bl.ocks.org/mbostock/1080941
 - https://gist.github.com/lgrammel/2772585
 
-
 "Upcasting" from JSON to XML is pretty straight forward. XML --> JSON is where things can get sticky. So, by focusing on JSON first, XML will be easy. But I want XML for HATEOAS rendering via XSLT but that only comes into play later. The current effort is will have all data in one file so no "H" in HATEOS, yet.
 - http://www.internetsociety.org/articles/using-json-ietf-protocols
   - watch out for mixed content and metadata (is that attributes?)
 
+There should be an XML-to-HTML converter.
 
 Relevant:
 - https://www.npmjs.org/package/js2xmlparser

@@ -8,9 +8,6 @@ There is separately a JavaScript module, `outbreak_time_series_reader`, which re
 - [Quick Examples](#quick-examples)
 - [Terminology](#terminology)
 - [Relevant standards](#relevant-standards)
-  - [OSM HOT](#osm-hot)
-  - [#HXL](#hxl)
-  - [UN OCHA ReliefWeb APIs](#un-ocha-reliefweb-apis)
 - [Requirements](#requirements)
 - [Abstract data model](#abstract-data-model)
   - [Metadata](#metadata)
@@ -75,42 +72,10 @@ outbreak:
 ## Related standards<a name='#revious-work'></a>
 See [issue #18](https://github.com/JohnTigue/EbolaMapper/issues/18) regarding proxying any outbreak JSON which isn't designed for this spec through Outbreak Time Series API.
 
-### Inbox
-[RFC 4180: Common Format and MIME Type for Comma-Separated Values (CSV) Files](http://tools.ietf.org/html/rfc4180)
-- [OCHA's standard hashtags](https://app.box.com/s/yvobt4n9wptqa8sd0887)
-  - http://irevolution.net/2014/11/05/social-media-hashtag-standards-disaster-response/
-- CODs/FODs  Common Operational Datasets/ Fundamental Operational Datasets
-- http://www.humanitarianresponse.info/applications/data
-- https://www.mapbox.com/blog/introducing-the-surface-api/  
-- **ANYTHING OF USE?** [ICCM 2014 - Open Data Collaboration - SOS](https://docs.google.com/document/d/14y74wvgALLeU7mI4zKhoUV_2lvtJMQ9i2wzW5LnphXE/edit#heading=h.5loyp2snqk9p)
+- [RFC 4180: Common Format and MIME Type for Comma-Separated Values (CSV) Files](http://tools.ietf.org/html/rfc4180)
+- [RFC 4627: The application/json Media Type for JavaScript Object Notation (JSON)](http://www.ietf.org/rfc/rfc4627.txt)
+- [#HXL](http://hxlstandard.org/) and its [standard dictionary](http://hxlstandard.org/standard/dictionary/)  
 
-
-### OSM HOT
-http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Tags
-This does not seem to have outbreak data.
-
-### #HXL
-http://hxlstandard.org/
-Certainly for the CSV, what about the JSON, and even the abstract model?
-
-http://hxlstandard.org/standard/dictionary/  
-- #crisis	Crisis description
-- #data_lnk	Data origin link
-- #lat_deg	Latitude
-- #lon_deg	Longitude
-
-But no outbreak timeline data  
-http://www.humanitarianinnovation.org/blog/UNOCHA/HXL-Reaches-Alpha
-
-http://simonbjohnson.github.io/HXL-Lat-Long-Mapper/
-
-### UN OCHA ReliefWeb APIs
-These are JSON via HTTP URLs.
-- http://reliefweb.int/help/api
-- http://reliefweb.int/help/api/advanced
-- [the API field](http://reliefweb.int/help/api/field-definitions) do not have fields for epidemic tracking details like "cases supsected in period XYZ."
-
-Basically it looks like the ReliefWeb APIs do not overlap with this Outbreak Time Series API. Maybe the country codes could be seen as useful.
 ## Terminology <a name='terminology'></a>
 ### Resource
 This is a fancy was of saying file or Web page. If an app wants data to work with it loads it via a Resource. If the Resource identity starts with `file://` then the Resource will be the contents of a file. If the Resource identity starts with `http://` then the Resource will be the body of an HTTP response. The goal of this document is to define the structure of such a Resource.
@@ -271,6 +236,12 @@ Some of the humanitarian folks have already done the work of compiling outbreak 
 
 The info needed to model an outbreak is rather simple and CSV suffices i.e. a single table. 
 
+(http://hxlstandard.org/standard/dictionary/)  
+- #crisis	Crisis description
+- #data_lnk	Data origin link
+- #lat_deg	Latitude
+- #lon_deg	Longitude
+
 This is kinda weird from a design perspective but CSV does break down at some level of complexity. So, what we have here is a failure... no we have a HATEOAS API where the leaves of the hyperlinked structure are CSV files. In other words an xhtml file with links to multiple CSV files. The Outbreak JavaScript Library can read this information.
 
 Note that the data source is [JSON](http://en.wikipedia.org/wiki/JSON), that is real JavaScript data which is a better API format than [CSV](http://en.wikipedia.org/wiki/Comma-separated_values), which in this context is usually the result of someone manually exporting data from a spreadsheet. Nonetheless, easy-to-use tools will need to [be able to read CSV files as data feeds (Issue #7)](https://github.com/JohnTigue/EbolaMapper/issues/7).
@@ -323,7 +294,11 @@ D3.js can read XML:
 - http://bl.ocks.org/mbostock/1080941
 - https://gist.github.com/lgrammel/2772585
 
+
 "Upcasting" from JSON to XML is pretty straight forward. XML --> JSON is where things can get sticky. So, by focusing on JSON first, XML will be easy. But I want XML for HATEOAS rendering via XSLT but that only comes into play later. The current effort is will have all data in one file so no "H" in HATEOS, yet.
+- http://www.internetsociety.org/articles/using-json-ietf-protocols
+  - watch out for mixed content and metadata (is that attributes?)
+
 
 Relevant:
 - https://www.npmjs.org/package/js2xmlparser

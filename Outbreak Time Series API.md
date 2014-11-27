@@ -1,4 +1,4 @@
-This page documents the Outbreak Time Series API as an abstract model and then specific serializations of the abstract model in JSON, CSV, and XML. 
+This page documents the Outbreak Time Series API as an abstract model and then specific serializations of the abstract model in JSON, CSV, and XML. The abstract model allows for a perfect translation between the JSON, CSV, and XML serializations.
 
 There is separately a JavaScript module, `outbreak_time_series_reader`, which reads all three serializations defined in this document. `outbreak_time_series_reader` runs in node.js based servers and in Web browsers. See [[outbreak_time_series_reader module]] for details.
 

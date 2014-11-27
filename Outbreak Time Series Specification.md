@@ -2,7 +2,7 @@ This page documents the Outbreak Time Series Specification as an abstract model 
 
 Various implementations conformant to this specification may make available outbreak time series information in many ways, examples include: as XML attachments to blog posts, as a single CSV file on a USB stick, as a set of HTTP URLs with can be used to fetch the information as JSON. 
 
-For a recommendation for how to do the latter ("a Web service API") case, see [[Outbreak Time Series Web Service API Recommendations]]. To actually code against a realization of those recommendations, this GitHub repository maintains an example set of HTTP URLs which provide GETable data on the 2014 Ebola Outbreak in West Africa, see [[Outbreak Time Series Web Service API for 2014 Ebola Outbreak in West Africa]]. Also maintained is a set of CSV files which is conformant and provides the same information.
+For a recommendation for how to do the latter ("a Web service API") case, see [[Outbreak Time Series Web Service API Recommendations]]. To actually code against a realization of those recommendations, there is a GitHub repository which maintains an example set of HTTP URLs which provide GETable data on the 2014 Ebola Outbreak in West Africa, see [[Outbreak Time Series Web Service API for 2014 Ebola Outbreak in West Africa]]. Also maintained is a set of CSV files which is conformant and provides the same information.
  
 Separately, there is a JavaScript module, `outbreak_time_series_reader`, which reads all three serializations defined in this document. `outbreak_time_series_reader` runs in node.js based servers and in Web browsers, compatible with various popular frameworks (AngularJS, Meteor, etc.). See [[outbreak_time_series_reader module]] for details.
 

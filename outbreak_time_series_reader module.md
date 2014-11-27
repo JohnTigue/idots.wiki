@@ -28,9 +28,6 @@ This is a quick summary of what data attributes where actually found while parsi
 var anOutbreak = require("outbreak_time_series_reader");
 ...
 
-## Backwards compatibility
-`outbreak_time_series_reader` was originally developed during the 2014 Ebola Outbreak in West Africa (Ebola2014). There were a handful of non-compatible JSON structures independently developed. The [[Outbreak Time Series API]] was developed to harmonized them. The main goal was to not have this happen in the future, thereby accelerating the diffusion of outbreak information for future outbreaks. 
-
 ### JSON
 Nonetheless, in order to work with the existing data feeds (and confirm the Outbreak Time Series API would  cover of the most important use cases), `outbreak_time_series_reader` can read from the pre-existing JSON feed.
 

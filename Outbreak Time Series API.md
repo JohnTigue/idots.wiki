@@ -4,8 +4,13 @@ There is separately a JavaScript module, `outbreak_time_series_reader`, which re
 
 ## Table of Contents
 - [Introduction](#introduction)
+- [Scope](#scope)
 - [Quick Examples](#quick-examples)
 - [Terminology](#terminology)
+- [Relevant standards](#relevant-standards)
+  - [OSM HOT](#osm-hot)
+  - [#HXL](#hxl)
+  - [UN OCHA ReliefWeb APIs](#un-ocha-reliefweb-apis)
 - [Requirements](#requirements)
 - [Abstract data model](#abstract-data-model)
   - [Metadata](#metadata)
@@ -17,12 +22,13 @@ There is separately a JavaScript module, `outbreak_time_series_reader`, which re
   - [JSON](#json-serialization)
   - [CSV](#csv-serialization)
   - [XML](#xml-serialization)
-- [Relevant standards](#relevant-standards)
-  - [OSM HOT](#osm-hot)
-  - [#HXL](#hxl)
-  - [UN OCHA ReliefWeb APIs](#un-ocha-reliefweb-apis)
 
 ## Introduction
+
+
+## Scope <a name='scope'></a>
+
+### In scope
 Outbreak Time Series API is an intentionally simply API for information related to the time series of an outbreak. The core data model is:
 - an `outbreak` has metadata and a `timeSeries` which is a sequence of time intervals
 - Each (`time-interval`) has a list of locations (each an area ID or Lat+Long coords) 
@@ -38,8 +44,9 @@ Outbreak Time Series API is an intentionally simply API for information related 
   - `deaths_all`
   - `basis_reproductive_number`
 
-This information is sufficient for high level outbreak dashboards to be easily created and for the . This model is very specific and simple, intentionally. Small wins first. And this one would have a big payoff.
+This information is sufficient for high level outbreak dashboards and similar visualization to be easily created. This model is very specific and simple, intentionally: small wins first yet this one might have a big payoff quickly if the rapid diffusion of this innovation meant more eyeballs engagingly being kept aware of the 2014 Ebola Outbreak in West Africa.
 
+### Out of scope
 There are, of course, other aspects of epidemic outbreaks that could benefit from Web-native specs and APIs. This Outbreak Time Series API is only a simple high-level API. It is not intended to address things like contact listing or contact tracing or any other information which might identify individuals. That is a whole different level of complexity: technically, socially, and politically. The information this spec defines is simply the time series of summary information of an outbreak down to the level of sub-populations, the summary information which should be publicly available and easily propagated.
 
 This Outbreak Time Series API only cover what was describe above. Mashing this up with other APIs can enable all manner of monitoring tools. For example, the geo location information can be used to mashup with maps such as OpenStreetMaps. 
@@ -65,6 +72,45 @@ outbreak:
 }
 ```
 
+## Related standards<a name='#revious-work'></a>
+See [issue #18](https://github.com/JohnTigue/EbolaMapper/issues/18) regarding proxying any outbreak JSON which isn't designed for this spec through Outbreak Time Series API.
+
+### Inbox
+[RFC 4180: Common Format and MIME Type for Comma-Separated Values (CSV) Files](http://tools.ietf.org/html/rfc4180)
+- [OCHA's standard hashtags](https://app.box.com/s/yvobt4n9wptqa8sd0887)
+  - http://irevolution.net/2014/11/05/social-media-hashtag-standards-disaster-response/
+- CODs/FODs  Common Operational Datasets/ Fundamental Operational Datasets
+- http://www.humanitarianresponse.info/applications/data
+- https://www.mapbox.com/blog/introducing-the-surface-api/  
+- **ANYTHING OF USE?** [ICCM 2014 - Open Data Collaboration - SOS](https://docs.google.com/document/d/14y74wvgALLeU7mI4zKhoUV_2lvtJMQ9i2wzW5LnphXE/edit#heading=h.5loyp2snqk9p)
+
+
+### OSM HOT
+http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Tags
+This does not seem to have outbreak data.
+
+### #HXL
+http://hxlstandard.org/
+Certainly for the CSV, what about the JSON, and even the abstract model?
+
+http://hxlstandard.org/standard/dictionary/  
+- #crisis	Crisis description
+- #data_lnk	Data origin link
+- #lat_deg	Latitude
+- #lon_deg	Longitude
+
+But no outbreak timeline data  
+http://www.humanitarianinnovation.org/blog/UNOCHA/HXL-Reaches-Alpha
+
+http://simonbjohnson.github.io/HXL-Lat-Long-Mapper/
+
+### UN OCHA ReliefWeb APIs
+These are JSON via HTTP URLs.
+- http://reliefweb.int/help/api
+- http://reliefweb.int/help/api/advanced
+- [the API field](http://reliefweb.int/help/api/field-definitions) do not have fields for epidemic tracking details like "cases supsected in period XYZ."
+
+Basically it looks like the ReliefWeb APIs do not overlap with this Outbreak Time Series API. Maybe the country codes could be seen as useful.
 ## Terminology <a name='terminology'></a>
 ### Resource
 This is a fancy was of saying file or Web page. If an app wants data to work with it loads it via a Resource. If the Resource identity starts with `file://` then the Resource will be the contents of a file. If the Resource identity starts with `http://` then the Resource will be the body of an HTTP response. The goal of this document is to define the structure of such a Resource.
@@ -282,43 +328,3 @@ D3.js can read XML:
 Relevant:
 - https://www.npmjs.org/package/js2xmlparser
 - https://www.npmjs.org/package/xml2js
-
-## Related standards<a name='#revious-work'></a>
-See [issue #18](https://github.com/JohnTigue/EbolaMapper/issues/18) regarding proxying any outbreak JSON which isn't designed for this spec through Outbreak Time Series API.
-
-### Inbox
-[RFC 4180: Common Format and MIME Type for Comma-Separated Values (CSV) Files](http://tools.ietf.org/html/rfc4180)
-- [OCHA's standard hashtags](https://app.box.com/s/yvobt4n9wptqa8sd0887)
-  - http://irevolution.net/2014/11/05/social-media-hashtag-standards-disaster-response/
-- CODs/FODs  Common Operational Datasets/ Fundamental Operational Datasets
-- http://www.humanitarianresponse.info/applications/data
-- https://www.mapbox.com/blog/introducing-the-surface-api/  
-- **ANYTHING OF USE?** [ICCM 2014 - Open Data Collaboration - SOS](https://docs.google.com/document/d/14y74wvgALLeU7mI4zKhoUV_2lvtJMQ9i2wzW5LnphXE/edit#heading=h.5loyp2snqk9p)
-
-
-### OSM HOT
-http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Tags
-This does not seem to have outbreak data.
-
-### #HXL
-http://hxlstandard.org/
-Certainly for the CSV, what about the JSON, and even the abstract model?
-
-http://hxlstandard.org/standard/dictionary/  
-- #crisis	Crisis description
-- #data_lnk	Data origin link
-- #lat_deg	Latitude
-- #lon_deg	Longitude
-
-But no outbreak timeline data  
-http://www.humanitarianinnovation.org/blog/UNOCHA/HXL-Reaches-Alpha
-
-http://simonbjohnson.github.io/HXL-Lat-Long-Mapper/
-
-### UN OCHA ReliefWeb APIs
-These are JSON via HTTP URLs.
-- http://reliefweb.int/help/api
-- http://reliefweb.int/help/api/advanced
-- [the API field](http://reliefweb.int/help/api/field-definitions) do not have fields for epidemic tracking details like "cases supsected in period XYZ."
-
-Basically it looks like the ReliefWeb APIs do not overlap with this Outbreak Time Series API. Maybe the country codes could be seen as useful.

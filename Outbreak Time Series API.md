@@ -264,7 +264,7 @@ An HXL demo: http://demo.hxlstandard.org/data/sbtf-lbr-health/map?tag=loc&org=sc
 
 #### Why XML 
 - The WHO data stores produces XML and hopefully will adopt this spec.
-- Outbreak Time Series documents will be propagated around the world in Atom feeds.
+- Having a well defined (yet simple) XML schema will enable namespacing Outbreak Time Series info into Atom feeds. 
 - (... and [I was a member of the XML 1.0 Working Group](http://www.w3.org/TR/1998/REC-xml-19980210#sec-xml-wg) so I have a soft spot in my mind for the beast.)
 
 D3.js can read XML:

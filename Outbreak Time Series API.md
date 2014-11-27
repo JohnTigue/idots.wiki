@@ -38,9 +38,11 @@ Outbreak Time Series API is an intentionally simply API for information related 
 
 This information is sufficient for high level outbreak dashboards to be easily created and for the . This model is very specific and simple, intentionally. Small wins first. And this one would have a big payoff.
 
-There are, of course, other aspects of epidemic outbreaks that could benefit from spec and APIs. This Outbreak Time Series API is only a simple high-level API. It is not intended to address things like contact listing or contact tracing or any other information which might identify individuals. That is a whole different level of complexity. The information this spec defines is simply the time series of summary information of an outbreak down to the level of sub-populations, the summary information which should be publicly available and easily propagated.
+There are, of course, other aspects of epidemic outbreaks that could benefit from Web-native specs and APIs. This Outbreak Time Series API is only a simple high-level API. It is not intended to address things like contact listing or contact tracing or any other information which might identify individuals. That is a whole different level of complexity: technically, socially, and politically. The information this spec defines is simply the time series of summary information of an outbreak down to the level of sub-populations, the summary information which should be publicly available and easily propagated.
 
-This Outbreak Time Series API only cover what was just describe. Mashing this up with other APIs can enable all manner of monitoring tools. If this outbreak data syndication and dashboard-enabling work succeeds then maybe other aspects of crisis response can be addressed. But that is so much more complicated. This is quick pick low hanging fruit without complications of privacy issues.
+This Outbreak Time Series API only cover what was describe above. Mashing this up with other APIs can enable all manner of monitoring tools. For example, the geo location information can be used to mashup with maps such as OpenStreetMaps. 
+
+If this outbreak data syndication and dashboard-enabling work succeeds then maybe other aspects of crisis response can be addressed. But that is so much more complicated. This is quick pick low hanging fruit without complications of privacy issues.
 
 ## Quick example
 Since the envisioned main use case for the API is Web apps, here is a cut down example of what a Outbreak Time Series API JSON document would look like:

@@ -1,4 +1,4 @@
-This page documents the Outbreak Time Series Specification as an abstract model and then specific serializations of the abstract model in JSON, CSV, and XML. The abstract model allows for a one-to-one mapping between the JSON, CSV, and XML serializations.
+This is the Outbreak Time Series Specification, as very simple specification for interchange of outbreak time series information. The core of the specification is a simple abstract model for which specific serializations in JSON, CSV, and XML are defined. The abstract model allows for a one-to-one mapping between the JSON, CSV, and XML serializations.
 
 Various implementations conformant to this specification may make available outbreak time series information in many ways, examples include: as XML attachments to blog posts, as a single CSV file on a USB stick, as a set of HTTP URLs with can be used to fetch the information as JSON. 
 

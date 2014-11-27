@@ -1,6 +1,6 @@
-This page documents the Outbreak Dashboard API as an abstract model and then specific serializations of the abstract model in JSON, CSV, and XML. 
+This page documents the Outbreak Time Series API as an abstract model and then specific serializations of the abstract model in JSON, CSV, and XML. 
 
-There is separately a JavaScript module, `outbreak_dashboard_data`, which reads all three serializations defined in this document. `outbreak_dashboard_data` runs in node.js based servers and in Web browsers. See [[outbreak_dashboard_data module]] for details.
+There is separately a JavaScript module, `outbreak_time_series_reader`, which reads all three serializations defined in this document. `outbreak_time_series_reader` runs in node.js based servers and in Web browsers. See [[outbreak_time_series_reader module]] for details.
 
 ## Table of Contents
 - [Introduction](#introduction)
@@ -21,7 +21,7 @@ There is separately a JavaScript module, `outbreak_dashboard_data`, which reads 
   - [UN OCHA ReliefWeb APIs](#un-ocha-reliefweb-apis)
 
 ## Introduction
-Outbreak Dashboard API is an intentionally simply API for information related to the time series of an outbreak. The core data model is:
+Outbreak Time Series API is an intentionally simply API for information related to the time series of an outbreak. The core data model is:
 - an `outbreak` has metadata and a `timeSeries` which is a sequence of time intervals
 - Each (`time-interval`) has a list of locations (each an area ID or Lat+Long coords) 
 - Each (`time-interval`, `location`) has a list of (sub-)populations
@@ -36,12 +36,12 @@ Outbreak Dashboard API is an intentionally simply API for information related to
   - `deaths_all`
   - `basis_reproductive_number`
 
-This information is sufficient for high level outbreak dashboards to be easily created. This model is very specific and simple, intentionally. Small wins first. And this one would have a big payoff.
+This information is sufficient for high level outbreak dashboards to be easily created and for the . This model is very specific and simple, intentionally. Small wins first. And this one would have a big payoff.
 
-There are, of course, other aspects of epidemic outbreaks. Some have APIs and some do not. This Outbreak Dashboard API only cover what was just describe. Mashing this up with other APIs can enable all manner of monitoring tools. If this dashboard-enabling Outbreak Dashboard API succeeds then maybe other aspects of crisis response can be addressed. 
+There are, of course, other aspects of epidemic outbreaks. Some have APIs and some do not. This Outbreak Time Series API only cover what was just describe. Mashing this up with other APIs can enable all manner of monitoring tools. If this outbreak data syndication and dashboard-enabling work succeeds then maybe other aspects of crisis response can be addressed. 
 
 ## Quick example
-Since the envisioned main use case for the API is Web apps, here is a cut down example of what a Outbreak Dashboard API JSON document would look like:
+Since the envisioned main use case for the API is Web apps, here is a cut down example of what a Outbreak Time Series API JSON document would look like:
 ```JavaScript
 {
 outbreak: 
@@ -65,9 +65,9 @@ This is a fancy was of saying file or Web page. If an app wants data to work wit
 
 ## Requirements
 ### Be able to work via file:// URLs
-This is so that that consumers of Outbreak Dashboard API data, e.g.  **EbolaMapper**, can be distributed via, say, USB sticks. In a `file://` context URL query terms do not serve to qualify what data should be loaded from the file. This also means that HTTP POST must not be a dependency.
+This is so that that consumers of Outbreak Time Series API data, e.g.  **EbolaMapper**, can be distributed via, say, USB sticks. In a `file://` context URL query terms do not serve to qualify what data should be loaded from the file. This also means that HTTP POST must not be a dependency.
 
-This requirement does **not** mean that Web services providing Outbreak Dashboard API data via HTTP GET with URL query terms or using the HTTP POST method fail to comply. It simply means that working via `file://` URLs is a design goal of this project.
+This requirement does **not** mean that Web services providing Outbreak Time Series API data via HTTP GET with URL query terms or using the HTTP POST method fail to comply. It simply means that working via `file://` URLs is a design goal of this project.
 
 ### Enable HTTP caching
 Any standard API which cannot be realized in a cache friendly manner is deeply flawed. This dovetails well with the `file://` URL requirement as that implies that the API's data can be realized as static files, which by their very nature are cache friendly.
@@ -75,9 +75,9 @@ Any standard API which cannot be realized in a cache friendly manner is deeply f
 This requirement implies that URL query terms are not a great thing as they by definition do not play well with caching. But that does not mean that an implementation that uses URL query terms (`Content-Type: application/x-www-form-urlencoded`) fails to comply with this standard. It simply means that being HTTP cache friendly is a design goal of this project.
 
 ### Be able to express all information in a single serialization
-The Outbreak Dashboard API must have a mechanism by which all information about an outbreak can be represented in a single file or HTTP Resource. This is useful for serializations via XML or especially CSV. For the CSV case, this enables someone to export from a spreadsheet and use the CSV file to feed, say, **EbolaMapper**.
+The Outbreak Time Series API must have a mechanism by which all information about an outbreak can be represented in a single file or HTTP Resource. This is useful for serializations via XML or especially CSV. For the CSV case, this enables someone to export from a spreadsheet and use the CSV file to feed, say, **EbolaMapper**.
 
-On the other hand, there are ways of using the Outbreak Dashboard API which does not return all data available on an outbreak. For example, time series data on cases and deaths can be a sizable chunk of bits. If that information is not needed, there has to be a way of not calling for all that.
+On the other hand, there are ways of using the Outbreak Time Series API which does not return all data available on an outbreak. For example, time series data on cases and deaths can be a sizable chunk of bits. If that information is not needed, there has to be a way of not calling for all that.
 
 ### Do but do not require HATEOAS
 For more complex cases (multiple files/ HTTP Resources) a HATEOAS XML formatted interlink API with associated XSL stylesheet enabling navigating the data via a Web browsers should be possible.
@@ -125,7 +125,7 @@ The core of the model is:
   - deathsConfirmed
   - basisReproductiveNumber
 
-Not all of the above attributes are guaranteed to be in an Outbreak Dashboard Resource. Other attributes assignments may also be included. This API is designed to be extensible in the names of attributes.
+Not all of the above attributes are guaranteed to be in an Outbreak Time Series Resource. Other attributes assignments may also be included. This API is designed to be extensible in the names of attributes.
 
 http://en.wikipedia.org/wiki/Time_series
 - time interval (full start and end time of time series)
@@ -260,9 +260,12 @@ An HXL demo: http://demo.hxlstandard.org/data/sbtf-lbr-health/map?tag=loc&org=sc
 
 #### CSV examples
 **TBD**
-
 ### XML <a name='xml-serialization'></a>
-Why? One would expect this format to come out of the WHO data stores which does XML but none was found.
+
+#### Why XML 
+- The WHO data stores produces XML and hopefully will adopt this spec.
+- Outbreak Time Series documents will be propagated around the world in Atom feeds.
+- (... and [I was a member of the XML 1.0 Working Group](http://www.w3.org/TR/1998/REC-xml-19980210#sec-xml-wg) so I have a soft spot in my mind for the beast.)
 
 D3.js can read XML:
 - http://bl.ocks.org/mbostock/1080941
@@ -275,7 +278,7 @@ Relevant:
 - https://www.npmjs.org/package/xml2js
 
 ## Related standards<a name='#revious-work'></a>
-See [issue #18](https://github.com/JohnTigue/EbolaMapper/issues/18) regarding proxying any JSON through Outbreak Dashboard API.
+See [issue #18](https://github.com/JohnTigue/EbolaMapper/issues/18) regarding proxying any outbreak JSON which isn't designed for this spec through Outbreak Time Series API.
 
 ### Inbox
 [RFC 4180: Common Format and MIME Type for Comma-Separated Values (CSV) Files](http://tools.ietf.org/html/rfc4180)
@@ -312,4 +315,4 @@ These are JSON via HTTP URLs.
 - http://reliefweb.int/help/api/advanced
 - [the API field](http://reliefweb.int/help/api/field-definitions) do not have fields for epidemic tracking details like "cases supsected in period XYZ."
 
-Basically it looks like the ReliefWeb APIs do not overlap with this Outbreak Dashboard API. Maybe the country codes could be seen as useful.
+Basically it looks like the ReliefWeb APIs do not overlap with this Outbreak Time Series API. Maybe the country codes could be seen as useful.

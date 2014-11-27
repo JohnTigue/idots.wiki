@@ -1,8 +1,5 @@
 This simply defines some terminology used in the project.
 
-## JFT
-John Tigue's initials are `JFT`. I use those 3 characters as **TODO** makers in my textual life in general. I am killing them off in this project. If you find any, that's what is going on.
-
 ## Ebola2014
 `Ebola2014` is this project's short name for the big ebola outbreak of 2014.
 
@@ -13,3 +10,10 @@ The WHO does not seem to have a naming convention for [outbreaks of ebola](http:
 Shoot, judging by how they started naming ebola back in 1976, perhaps they could call it the `2013 Ebola Outbreak near Equatorial Eastern Atlantic.` In other words: denial, it's not just a river; and [neither is Ebola](http://en.wikipedia.org/wiki/Ebola_River). 
 
 I just do not want type out any of those options many, many times so in this project `Ebola2014` is used as the the short name for the famous 2014 Ebola outbreak, even though there is a separate ebola outbreak in The DRC as I type this... 
+
+## JFT
+John Tigue's initials are `JFT`. I use those 3 characters as **TODO** makers in my textual life in general. I am killing them off in this project. If you find any, that's what is going on.
+
+## Ti Mon Bo
+Theme song of this project, off Tito Puente's 1957 album, Top Percussion. 
+>"Ti" refers to Tito Puente on timbales, "Mon" is Mongo Santamaria and "Bo" is Willie Bobo on bongos. [[NPR](http://www.npr.org/2009/05/26/104548567/give-the-drummer-some-conga-timbal-duos)]

@@ -100,6 +100,14 @@ The Outbreak Time Series API must have a mechanism by which all information abou
 
 On the other hand, there are ways of using the Outbreak Time Series API which does not return all data available on an outbreak. For example, time series data on cases and deaths can be a sizable chunk of bits. If that information is not needed, there has to be a way of not calling for all that.
 
+### Enable blogging infrastructure 
+Be cognizant of Atom and AtomPub.
+
+Someone should be able to attach a single file to a blog post:  
+http://codex.wordpress.org/Using_Image_and_File_Attachments
+
+Someone should be able to publish a report by simply writing a blog post without file attachments. This would be someone typing in the context "Ebola in City, State, Country", a doc-type-id-ing hashtag, and then just a list of dates with their cases.
+
 ### Do but do not require HATEOAS
 For more complex cases (multiple files/ HTTP Resources) a HATEOAS XML formatted interlink API with associated XSL stylesheet enabling navigating the data via a Web browsers should be possible.
 

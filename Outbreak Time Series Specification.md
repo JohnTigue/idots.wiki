@@ -114,9 +114,7 @@ attributes: {}
 - `basic_reproductive_number` (which, of course, will usually not be an integer)
 
 
-## Related standards<a name='#revious-work'></a>
-See [issue #18](https://github.com/JohnTigue/EbolaMapper/issues/18) regarding proxying any outbreak JSON which isn't designed for this spec through Outbreak Time Series API.
-
+## Related standards<a name='#related-standards'></a>
 - [RFC 2119: Key words for use in RFCs to Indicate Requirement Levels](https://www.ietf.org/rfc/rfc2119.txt)
 - [RFC 4180: Common Format and MIME Type for Comma-Separated Values (CSV) Files](http://tools.ietf.org/html/rfc4180)
 - [RFC 4627: The application/json Media Type for JavaScript Object Notation (JSON)](http://www.ietf.org/rfc/rfc4627.txt)

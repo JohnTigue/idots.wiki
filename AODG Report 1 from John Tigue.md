@@ -1,11 +1,11 @@
 This report, prepared by [John Tigue](https://www.linkedin.com/in/johntigue) ahead of [the Africa Open Data Group (AODG) conference call of December 5th, 2014](https://github.com/JohnTigue/EbolaMapper/wiki/Africa-Open-Data-Group#meetup-of-2014-12-05), includes a status report of Tigue's action items from the group's previous meeting. It also introduces various things produced while following through on the action items, including:
-- Outbreak Time Series Specification, an open data spec for epidemic outbreak time series APIs
-- Open source software, **EbolaMapper**, which can read data conformant to the spec
-- A survey of all datasets listed on http://eboladata.org
-- A survey of Ebola outbreak visualizations from across the Web  
-- This wiki
+- [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]], an open data spec for epidemic outbreak time series APIs
+- [EbolaMapper](https://github.com/JohnTigue/EbolaMapper), open source software which can read data conformant to the spec
+- [[A survey|Datasets Listed on eboladata.org]] of all datasets listed on http://eboladata.org
+- [[A survey|Gallery of Ebola Visualizations Found Across the Web]] of Ebola outbreak visualizations from across the Web  
+- [[The EbolaMapper wiki|Home]], of which this report is a member.
 
-Hopefully, the Outbreak Time Series Specification can break future log jams preventing the early, factual dissemination of outbreak numbers, and the **EbolaMapper** tools will facilitate wide spread quality visualizations of outbreaks.
+The primary take away is that the surveys made clear deeper issues which Tigue believes can be addressed with the proposed Outbreak Time Series Specification, which hopefully can break future log jams preventing the early, factual dissemination of outbreak numbers. The secondary take away is that the **EbolaMapper** visualization tools will facilitate wide spread quality visualizations of outbreaks, both the current 2014 Ebola Outbreak in West Africa as well as future outbreaks to come.
 
 ## Table of contents
 - [Introduction](#introduction)
@@ -26,7 +26,7 @@ In the process of following through on the above action items, deeper issues bec
 - The [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]] is a simple spec for defining Web service APIs and machine readable documents which represent time series of epidemic outbreaks.
 - [**EbolaMapper**](https://github.com/JohnTigue/EbolaMapper) is a new open source software project for Web components which can read data conformant to the Outbreak Time Series Specification, and optionally visualize such outbreaks. 
 
-### The context of the report is a wiki <a name='context'></a>
+### The context of this report is a wiki <a name='context'></a>
 This document is a page in a github.com hosted wiki. Github is **the** Website where programmers share and collaborate on source code. In this case the project is called **EbolaMapper**. The sidebar to the right of this text, entitle **Pages**, list all the pages in this wiki alphabetical by title. 
 
 This document weaves this wiki into a coherent story with many links into the rest of this wiki. This report is short and high level, yet the links quickly lead down into the technical nitty gritty of an open source project.
@@ -64,7 +64,7 @@ As [Rob Baker(@rrbaker)](https://twitter.com/rrbaker) at USAID [tweeted](https:/
 Once good data can be easily accessed then engagingly interactive visualizations can illustrate an outbreak story. This seems like a perfect situation for open source code reading open data through some simple API. Defining APIs and writing software is what I do in my professional life. So, I have started this open source project with the following goals.
 
 1. Define a simple epidemiological [[Outbreak Time Series Specification]] for use by Web services    
-2. Develope open source Web visualizations that engagingly present data read via the Outbreak Dashboard API
+2. Develop open source Web visualizations that engagingly present data read via the Outbreak Dashboard API
 
 Hopefully, the above mentioned spec and software will accelerate the diffusion across the Web of high-quality visualizations of the 2014 Ebola Outbreak and, arguably more valuably, prepare for quickly visualizing future outbreaks. 
 

@@ -81,12 +81,11 @@ populations = [ "adults", "healthcare works", ... ]
 `time_series` is an array of `outbreak-interval`s. Each `outbreak-interval` looks like the following:
 ```JavaScript
 {
-interval_start_to_end: "2014-05-01T00:00:00Z/2015-05-07T23:59:59Z",  
+intervals_index: 48,  
 locations: [ {}, {}, ... ]
 }
 ```
-
-`interval_start_to_end` is an [ISO8601 time interval](http://en.wikipedia.org/wiki/ISO_8601#Time_intervals).
+The `intervals_index` is derived from the `period` and `periodicity` information in the `metadata`. Note that some `intervals_index` MAY be missing.
 
 Each location looks like
 ```JavaScript
@@ -118,6 +117,7 @@ attributes: {}
 ## Related standards<a name='#revious-work'></a>
 See [issue #18](https://github.com/JohnTigue/EbolaMapper/issues/18) regarding proxying any outbreak JSON which isn't designed for this spec through Outbreak Time Series API.
 
+- [RFC 2119: Key words for use in RFCs to Indicate Requirement Levels](https://www.ietf.org/rfc/rfc2119.txt)
 - [RFC 4180: Common Format and MIME Type for Comma-Separated Values (CSV) Files](http://tools.ietf.org/html/rfc4180)
 - [RFC 4627: The application/json Media Type for JavaScript Object Notation (JSON)](http://www.ietf.org/rfc/rfc4627.txt)
 - [#HXL](http://hxlstandard.org/) and its [standard dictionary](http://hxlstandard.org/standard/dictionary/)  

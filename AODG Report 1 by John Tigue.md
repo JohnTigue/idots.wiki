@@ -1,4 +1,4 @@
-This report was prepared by [John Tigue](https://www.linkedin.com/in/johntigue) ahead of [the Africa Open Data Group (AODG) conference call of 2014-12-05](https://github.com/JohnTigue/EbolaMapper/wiki/Africa-Open-Data-Group#meetup-of-2014-12-05).
+This report was prepared by [John Tigue](https://www.linkedin.com/in/johntigue) ahead of [the Africa Open Data Group (AODG) conference call of December 5th, 2014](https://github.com/JohnTigue/EbolaMapper/wiki/Africa-Open-Data-Group#meetup-of-2014-12-05).
 
 This document surveys the state of Web visualizations of the 2014 Ebola Outbreak in West Africa, and the data behind those visualizations. It also serves as an introduction to the **EbolaMapper** open source software and related [[Outbreak Time Series Specification]] (for defining APIs) I have been working on, the creation of which was motivated by the situation analysis.
 
@@ -15,11 +15,11 @@ This document weaves this wiki into a coherent story with many links into the re
 - [Further information](#further-info)
 
 ## Survey of the Web's ebola 2014 outbreak data and visualizations<a name='survey'></a>
-The good news is that since our previous meeting, [the Africa Open Data conference call of 2014-11-07](http://www.meetup.com/Africa-Open-Data/events/210071892/), the Web's availability of quality ebola outbreak visualizations has increased significantly. See this wiki's [[Gallery of Ebola Visualizations Found Across the Web]] for multiple examples, some of which are highly interactive.
+The good news is that since our previous meeting, [the Africa Open Data Group conference call of 2014-11-07](http://www.meetup.com/Africa-Open-Data/events/210071892/), the Web's availability of quality ebola outbreak visualizations has increased significantly. See this wiki's [[Gallery of Ebola Visualizations Found Across the Web]] for multiple examples, some of which are highly interactive.
 
 One of my action items from the previous meeting was to review the datasets on http://eboladata.org. See [[Datasets Listed on eboladata.org]] for a high level overview. That page in turn links into some detailed technical analysis of some of the more interesting datasets. The conclusion is a short list which can be found at [[Recommendations for Data to Use in Web Apps]].
 
-My conclusion of the above mentioned analysis is that by mid 2014-10 Web app usable data was available, in the form of CSV files and [[a smattering of JSON hiding in places|JSON Ebola2014 Data Found on the Web]], yet there is no standard which defines the structure of the data. Representative sources are cataloged in this wiki's page, [[Ebola Outbreak Data on the Web Overview]]. Some examples are worth noting.
+My conclusion of the above mentioned analysis is that by mid October Web app usable data was available, in the form of CSV files and [[a smattering of JSON hiding in places|JSON Ebola2014 Data Found on the Web]], yet there is no standard which defines the structure of the data. Representative sources are cataloged in this wiki's page, [[Ebola Outbreak Data on the Web Overview]]. Some examples are worth noting.
 
 1. On [2014-10-16 Hans Rosling tweeted](https://twitter.com/HansRosling/status/522906648638418944), "The UN data on the Ebola epidemic is now freely available on the Internet" (data which seems to be based on one of the [[datasets cataloged by the Ebola Data Jam|Datasets Listed on eboladata.org#ebola-data-jam]] of 2014-10-18, specifically [[Caitlin Rivers' GitHub|Other Coders#caitlin-rivers]], which is very good work.  
 

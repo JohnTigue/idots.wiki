@@ -1,0 +1,58 @@
+## Quick API overview <a name='quick-examples'></a>
+Since the main envisioned use case for this specification is for the definition of APIs for Web services, here is a cut down example of what a Outbreak Time Series API JSON document would look like:
+```JavaScript
+{
+outbreak_data: 
+  {
+  metadata: {},
+  time_series: [ {}, {}, ... ]
+  }
+}
+```
+`metadata` defines which outbreak an `outbreak_data` applies to, the source of the data, the period and periodicity of the data, and related metadata, as well as a full enumeration of all locations referenced in the dataset and a full enumeration of all (sub)populations which the dataset applies to. 
+```JavaScript
+{
+name = "2014 Ebola Outbreak in West Africa Time Series, sub-national",
+source = "foobar",
+period = "2014-05-01T00:00:00Z/2015-05-07T23:59:59Z",
+periodicity ="P7D",
+locations = [ {id: "", lat_long: { x, y} }, ... ],
+populations = [ "adults", "healthcare works", ... ]
+}
+```
+`period` is an [ISO8601 time interval](http://en.wikipedia.org/wiki/ISO_8601#Time_intervals). `periodicity` is an [ISO8601 period](http://en.wikipedia.org/wiki/ISO_8601#Durations), for example `P7D` means weekly.
+
+`time_series` is an array of `outbreak-interval`s. Each `outbreak-interval` looks like the following:
+```JavaScript
+{
+intervals_index: 48,  
+locations: [ {}, {}, ... ]
+}
+```
+The `intervals_index` is derived from the `period` and `periodicity` information in the `metadata`. Note that some `intervals_index` MAY be missing.
+
+Each location looks like
+```JavaScript
+{
+locations_index: 29,
+populations: [ {}, {}, ...]
+}
+```
+
+Each population looks like:
+```JavaScript
+{
+populations_index: 3,
+attributes: {}
+}
+```
+`attributes` is an object with named attributes, the value of which is a JSON number. This specification enumerates the following pre-defined attributes but others can be added.
+- `cases_all`
+- `cases_probable`
+- `cases_suspected`
+- `cases_confirmed`
+- `deaths_all`
+- `deaths_probable`
+- `deaths_suspected`
+- `deaths_confirmed`
+- `basic_reproductive_number` (which, of course, will usually not be an integer)

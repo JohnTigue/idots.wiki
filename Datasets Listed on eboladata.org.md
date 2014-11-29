@@ -19,7 +19,7 @@ The datasets are listed at http://eboladata.org/dataset. The first dataset seems
 
 [This link](http://eboladata.org/dataset?sort_by=changed&sort_order=DESC) lists the datasets by date-modified, useful for checking for new stuff. 
 
-Following are the datasets listed on http://eboladata.org/dataset, [as sorted by title by eboladata.org](http://eboladata.org/dataset?query=&sort_by=title&sort_order=ASC). The `Useful` column indicates whether the dataset might be useful for developing the [[Outbreak Time Series Specification]] and visualizations that would use Outbreak Dashboard API. This essentially means JSON, well structured XML (not some random xhtml page), or CSV. This is not a judgement of the dataset's usefulness in other contexts.
+Following are the datasets listed on http://eboladata.org/dataset, [as sorted by title by eboladata.org](http://eboladata.org/dataset?query=&sort_by=title&sort_order=ASC). The `Useful` column indicates whether the dataset might be useful for developing the [[Outbreak Time Series Specification]] and visualizations that would use Outbreak Dashboard API. This essentially means JSON, well structured XML (not some random xhtml page), or CSV. Randomly structured HTML pages and PDFs do not qualify (others are already on the screen scraping machinery issue). This is not a judgement of the dataset's usefulness in other contexts.
 
 | Useful | Name |
 |---|----|

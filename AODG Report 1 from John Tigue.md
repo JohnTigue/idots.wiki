@@ -1,4 +1,4 @@
-This is a report prepared by [John Tigue](https://www.linkedin.com/in/johntigue) ahead of [the Africa Open Data Group (AODG) conference call of December 5th, 2014](https://github.com/JohnTigue/EbolaMapper/wiki/Africa-Open-Data-Group#meetup-of-2014-12-05). There is a status report of Tigue's action items from the group's previous meeting. Artifacts of that work are introduced, which include:
+This is a report prepared by [John Tigue](https://www.linkedin.com/in/johntigue) ahead of [the Africa Open Data Group (AODG) conference call of December 5th, 2014](https://github.com/JohnTigue/EbolaMapper/wiki/Africa-Open-Data-Group#meetup-of-2014-12-05). There is a status report of Tigue's action items from the group's previous meeting. Artifacts of work on those action items are introduced, which include:
 - An open data specification for epidemic outbreak time series
 - Open source software which can read data conformant to the spec
 - A survey of all datasets listed on http://eboladata.org

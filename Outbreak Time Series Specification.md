@@ -1,18 +1,10 @@
 This is the Outbreak Time Series Specification, as very simple specification for interchange of outbreak time series information. The core of the specification is a simple abstract model for which specific serializations in JSON, CSV, and XML are defined. The abstract model allows for a one-to-one mapping between the JSON, CSV, and XML serializations.
 
-Various implementations conformant to this specification may make available outbreak time series information in many ways, examples include: as XML attachments to blog posts, as a single CSV file on a USB stick, as a set of HTTP URLs with can be used to fetch the information as JSON. 
-
-For a recommendation for how to do the latter ("a Web service API") case, see [[Outbreak Time Series Web Service API Design Recommendations]]. To actually code against a realization of those recommendations, there is a GitHub repository which maintains an example set of HTTP URLs which provide GETable data on the 2014 Ebola Outbreak in West Africa, see [[2014 Ebola Outbreak in West Africa data available via Outbreak Time Series Web Service API]]. Also maintained is a set of CSV files which is conformant and provides the same information.
- 
-Separately, there is a JavaScript module, `outbreak_time_series_reader`, which reads all three serializations defined in this document. `outbreak_time_series_reader` runs in node.js based servers and in Web browsers, compatible with various popular frameworks (AngularJS, Meteor, etc.). See [[outbreak_time_series_reader module]] for details.
-
 ## Table of Contents
 - [Introduction](#introduction)
 - [Scope](#scope)
-- [Quick Examples](#quick-examples)
 - [Terminology](#terminology)
 - [Relevant standards](#relevant-standards)
-- [Requirements](#requirements)
 - [Abstract data model](#abstract-data-model)
   - [Metadata](#metadata)
   - [OutbreakTimeSeries](#outbreak-time-series)
@@ -54,65 +46,6 @@ This Outbreak Time Series API only cover what was describe above. Mashing this u
 
 If this outbreak data syndication and dashboard-enabling work succeeds then maybe other aspects of crisis response can be addressed. But that is so much more complicated. This is quick pick low hanging fruit without complications of privacy issues.
 
-## Quick API overview <a name='quick-examples'></a>
-Since the main envisioned use case for this specification is for the definition of APIs for Web services, here is a cut down example of what a Outbreak Time Series API JSON document would look like:
-```JavaScript
-{
-outbreak_data: 
-  {
-  metadata: {},
-  time_series: [ {}, {}, ... ]
-  }
-}
-```
-`metadata` defines which outbreak an `outbreak_data` applies to, the source of the data, the period and periodicity of the data, and related metadata, as well as a full enumeration of all locations referenced in the dataset and a full enumeration of all (sub)populations which the dataset applies to. 
-```JavaScript
-{
-name = "2014 Ebola Outbreak in West Africa Time Series, sub-national",
-source = "foobar",
-period = "2014-05-01T00:00:00Z/2015-05-07T23:59:59Z",
-periodicity ="P7D",
-locations = [ {id: "", lat_long: { x, y} }, ... ],
-populations = [ "adults", "healthcare works", ... ]
-}
-```
-`period` is an [ISO8601 time interval](http://en.wikipedia.org/wiki/ISO_8601#Time_intervals). `periodicity` is an [ISO8601 period](http://en.wikipedia.org/wiki/ISO_8601#Durations), for example `P7D` means weekly.
-
-`time_series` is an array of `outbreak-interval`s. Each `outbreak-interval` looks like the following:
-```JavaScript
-{
-intervals_index: 48,  
-locations: [ {}, {}, ... ]
-}
-```
-The `intervals_index` is derived from the `period` and `periodicity` information in the `metadata`. Note that some `intervals_index` MAY be missing.
-
-Each location looks like
-```JavaScript
-{
-locations_index: 29,
-populations: [ {}, {}, ...]
-}
-```
-
-Each population looks like:
-```JavaScript
-{
-populations_index: 3,
-attributes: {}
-}
-```
-`attributes` is an object with named attributes, the value of which is a JSON number. This specification enumerates the following pre-defined attributes but others can be added.
-- `cases_all`
-- `cases_probable`
-- `cases_suspected`
-- `cases_confirmed`
-- `deaths_all`
-- `deaths_probable`
-- `deaths_suspected`
-- `deaths_confirmed`
-- `basic_reproductive_number` (which, of course, will usually not be an integer)
-
 
 ## Related standards<a name='#related-standards'></a>
 - [RFC 2119: Key words for use in RFCs to Indicate Requirement Levels](https://www.ietf.org/rfc/rfc2119.txt)
@@ -124,34 +57,6 @@ attributes: {}
 ### Resource
 This is a fancy was of saying file or Web page. If an app wants data to work with it loads it via a Resource. If the Resource identity starts with `file://` then the Resource will be the contents of a file. If the Resource identity starts with `http://` then the Resource will be the body of an HTTP response. The goal of this document is to define the structure of such a Resource.
 
-## Requirements <a name='requirements'></a>
-### Be able to work via file:// URLs
-This is so that that consumers of Outbreak Time Series API data, e.g.  **EbolaMapper**, can be distributed via, say, USB sticks. In a `file://` context URL query terms do not serve to qualify what data should be loaded from the file. This also means that HTTP POST must not be a dependency.
-
-This requirement does **not** mean that Web services providing Outbreak Time Series API data via HTTP GET with URL query terms or using the HTTP POST method fail to comply. It simply means that working via `file://` URLs is a design goal of this project.
-
-### Enable HTTP caching
-Any standard API which cannot be realized in a cache friendly manner is deeply flawed. This dovetails well with the `file://` URL requirement as that implies that the API's data can be realized as static files, which by their very nature are cache friendly.
-
-This requirement implies that URL query terms are not a great thing as they by definition do not play well with caching. But that does not mean that an implementation that uses URL query terms (`Content-Type: application/x-www-form-urlencoded`) fails to comply with this standard. It simply means that being HTTP cache friendly is a design goal of this project.
-
-### Be able to express all information in a single serialization
-The Outbreak Time Series API must have a mechanism by which all information about an outbreak can be represented in a single file or HTTP Resource. This is useful for serializations via XML or especially CSV. For the CSV case, this enables someone to export from a spreadsheet and use the CSV file to feed, say, **EbolaMapper**.
-
-On the other hand, there are ways of using the Outbreak Time Series API which does not return all data available on an outbreak. For example, time series data on cases and deaths can be a sizable chunk of bits. If that information is not needed, there has to be a way of not calling for all that.
-
-### Enable blogging infrastructure 
-Be cognizant of Atom and AtomPub.
-
-Someone should be able to attach a single file to a blog post:  
-http://codex.wordpress.org/Using_Image_and_File_Attachments
-
-Someone should be able to publish a report by simply writing a blog post without file attachments. This would be someone typing in the context "Ebola in City, State, Country", a doc-type-id-ing hashtag, and then just a list of dates with their cases.
-
-### Do but do not require HATEOAS
-For more complex cases (multiple files/ HTTP Resources) a HATEOAS XML formatted interlink API with associated XSL stylesheet enabling navigating the data via a Web browsers should be possible.
-
- (For V1, there is an explicit design goal that the entire info on an outbreak be fetchable via a single HTTP GET on one resource, so HATEOAS is not an issue, and perhaps we will not even go there; see [Understand Hypermedia application state and why you probably shouldn’t use it](http://mark-kirby.co.uk/2013/creating-a-true-rest-api/).
 
 ## Abstract data model
 This is the abstract model for the data. This abstract model can be represented in files in different formats. See the next section if you just want to see examples in a specific format and go from there.

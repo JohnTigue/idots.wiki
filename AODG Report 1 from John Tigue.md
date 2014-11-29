@@ -19,7 +19,7 @@ The previous meeting of the [[Africa Open Data Group]] was on [November 7th, 201
 - review the datasets collected during the Jam, which are listed on [the eboladata site](http://eboladata.org)
 - code up some visualizations with those datasets
 
-In the process of following through on the above action items, deeper issues became clear as illustrated by the story of open data around the 2014 Ebola Outbreak in West Africa. To address both the above action item and the deeper issues, which are not specific to the current ebola outbreak, the follow two closely related projects have been started since the previous meeting of the group.
+In the process of following through on the above action items, deeper issues became clear as illustrated by the story of open data around the 2014 Ebola Outbreak in West Africa. To address both the above action items and the deeper issues, which are not specific to the current ebola outbreak, the follow two closely related projects have been started since the previous meeting of the group.
 - The [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]] is a simple spec for defining Web service APIs and machine readable documents which represent time series of epidemic outbreaks.
 - [**EbolaMapper**](https://github.com/JohnTigue/EbolaMapper) is a new open source software project for Web components which can read data conformant to the Outbreak Time Series Specification, and optionally visualize such outbreaks. 
 

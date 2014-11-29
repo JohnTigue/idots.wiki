@@ -8,12 +8,13 @@ This document weaves this wiki into a coherent story with many links into the re
 
 ## Table of contents
 - [Survey of the Web's ebola 2014 outbreak data and visualizations](#survey)
+  - [Individuals of note](#individuals-of-note)
 - [Analysis of the situation](#analysis)
 - [Next actions](#next-actions)
 - [Call to action](#call-to-action)
 - [Further information](#further-info)
 
-## Survey of the state of affairs<a name='survey'></a>
+## Survey of the Web's ebola 2014 outbreak data and visualizations<a name='survey'></a>
 The good news is that since our previous meeting, [the Africa Open Data conference call of 2014-11-07](http://www.meetup.com/Africa-Open-Data/events/210071892/), the Web's availability of quality ebola outbreak visualizations has increased significantly. See this wiki's [[Gallery of Ebola Visualizations Found Across the Web]] for multiple examples, some of which are highly interactive.
 
 One of my action items from the previous meeting was to review the datasets on http://eboladata.org. See [[Datasets Listed on eboladata.org]] for a high level overview. That page in turn links into some detailed technical analysis of some of the more interesting datasets. The conclusion is a short list which can be found at [[Recommendations for Data to Use in Web Apps]].
@@ -28,7 +29,7 @@ My conclusion of the above mentioned analysis is that by mid 2014-10 Web app usa
 
 Once data was available the count of high quality ebola outbreak visualizations increased, as evidence by [[this wiki's gallery|Gallery of Ebola Visualizations Found Across the Web]]. Yet, Web app-friendly APIs (read: well defined JSON) would improve the situation greatly.
 
-### Individuals of note
+### Individuals of note<a name='individuals-of-note' ></a>
 Three people deserve special mention for their excellent work in this area, see [[Other Coders]] for more details.
 - Caitlin Rivers has manually collected outbreak time series data and maintained it in a Github repository, which currently gets updated API-grade CSV files roughly daily with 27 people contributing to the repository.
 - Simon Johnson has banged out by far the best visualizations to date.

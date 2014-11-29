@@ -56,3 +56,11 @@ attributes: {}
 - `deaths_suspected`
 - `deaths_confirmed`
 - `basic_reproductive_number` (which, of course, will usually not be an integer)
+
+## CSV
+Notice that the JSON serialization has an efficiency build in by have `populations` and `locations` in the metadata. This allows for the main data payload to simply reference populations and locations by index, `populations_index` and `locations_index` respectively, rather than repeat those strings many times in API responses. 
+
+This CSV serialization does not do the above for two reasons.
+1. Simply because that is not what is seen in practice.
+2. To implement an equivalent to the JSON serialization's `populations_index` and `locations_index` would require more than a single CSV files, which is not desirable given the use case of someone exporting data from a spread sheet to CSV.
+

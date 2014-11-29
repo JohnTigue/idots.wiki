@@ -57,10 +57,10 @@ As [Rob Baker(@rrbaker)](https://twitter.com/rrbaker) at USAID [tweeted](https:/
 
 Once good data can be easily accessed then engagingly interactive visualizations can illustrate an outbreak story. This seems like a perfect situation for open source code reading open data through some simple API. Defining APIs and writing software is what I do in my professional life. So, I have started this open source project with the following goals.
 
-1. Defining a simple epidemiological [[Outbreak Dashboard API]] for use by Web services    
-2. Developing open source Web visualizations that engagingly present data read via the Outbreak Dashboard API
+1. Define a simple epidemiological [[Outbreak Time Series Specification]] for use by Web services    
+2. Develope open source Web visualizations that engagingly present data read via the Outbreak Dashboard API
 
-Hopefully, this software will accelerate the diffusion across the Web of high-quality visualizations of the 2014 Ebola Outbreak and, arguably more valuably, prepare for quickly visualizing future outbreaks. 
+Hopefully, the above mentioned spec and software will accelerate the diffusion across the Web of high-quality visualizations of the 2014 Ebola Outbreak and, arguably more valuably, prepare for quickly visualizing future outbreaks. 
 
 These Web page based tools are being designed to work without live Internet access. 
 

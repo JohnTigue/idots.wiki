@@ -80,6 +80,9 @@ Ignore this entry but **do** check out her repo.
 http://eboladata.org/dataset/crisisnet-ebola-data  
 This does have JSON. Not really clear what's going on or what is available. They do have Twitter feeds of "ebola." See, https://github.com/ushahidi/crisisnet
 
+https://twitter.com/IgorBrigadir/status/538006710347386880:  
+>has anyone come across a nice API that simply wraps other APIs? e.g. access to municipal data stored across multiple departments... @mikedewar @knowtheory I think @CrisisNET has something like what you describe. Pulls Data from many sources, exposing a single API... we cache transformed/augmented data in the format we use and credit the original source. It's a like a data warehouse.
+
 ##### Ebola Treatment Centres, Isolation Wards, Hospitals and Transit Centres
 http://eboladata.org/dataset/ebola-treatment-centres-isolation-wards-hospitals-and-transit-centres  
 Essentially a link to a google doc: http://goo.gl/pVb4GC

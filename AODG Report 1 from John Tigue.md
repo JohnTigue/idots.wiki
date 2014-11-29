@@ -58,7 +58,7 @@ The convoluted story of [how usable open data on the ebola outbreak was built up
 [GoogleCrisisResponse (@GoogleCR)](https://twitter.com/GoogleCR/status/530750584228691968) on twitter:
 >Hongyi Hu: Humanitarian design principles to live by: Usable, Inexpensive, Robust, Portable #iccmnyc
 
-As the 2014 Ebola Outbreak in West Africa has demonstrated, tools need to work in contexts without pervasive Internet connectivity. Considering future outbreaks, West Africa is certainly not the only place where a network connection to global Web server cannot be assumed. 
+As the 2014 Ebola Outbreak in West Africa has demonstrated, tools need to work in contexts without pervasive Internet connectivity. Considering future outbreaks, West Africa is certainly not the only place where one cannot assume a network connection to global Web servers. 
 
 Further an imagined context does not need to be a pandemic outbreak. It could be a much more localize event. How do we enable a future lone [John Snow](http://www.ph.ucla.edu/epi/snow/mapsbroadstreet.html)? For up-country contexts, how does such a person get the job done where the network is nothing more than, say, some [OPLC laptops](http://one.laptop.org/) connected via USB sticks moving over a [sneakernet](http://en.wikipedia.org/wiki/Sneakernet) serving as the long haul network? 
 

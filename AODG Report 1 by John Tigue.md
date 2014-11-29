@@ -1,4 +1,4 @@
-This report was prepared by [John Tigue](https://www.linkedin.com/in/johntigue) ahead of [the Africa Open Data (AODG) conference call of 2014-12-05](https://github.com/JohnTigue/EbolaMapper/wiki/Africa-Open-Data-Group#meetup-of-2014-12-05).
+This report was prepared by [John Tigue](https://www.linkedin.com/in/johntigue) ahead of [the Africa Open Data Group (AODG) conference call of 2014-12-05](https://github.com/JohnTigue/EbolaMapper/wiki/Africa-Open-Data-Group#meetup-of-2014-12-05).
 
 This document surveys the state of Web visualizations of the 2014 Ebola Outbreak in West Africa, and the data behind those visualizations. It also serves as an introduction to the **EbolaMapper** open source software and related [[Outbreak Time Series Specification]] (for defining APIs) I have been working on, the creation of which was motivated by the situation analysis.
 

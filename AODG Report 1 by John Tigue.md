@@ -1,21 +1,35 @@
-This report was prepared by [John Tigue](https://www.linkedin.com/in/johntigue) ahead of [the Africa Open Data Group (AODG) conference call of December 5th, 2014](https://github.com/JohnTigue/EbolaMapper/wiki/Africa-Open-Data-Group#meetup-of-2014-12-05).
-
-This document surveys the state of Web visualizations of the 2014 Ebola Outbreak in West Africa, and the data behind those visualizations. It also serves as an introduction to the **EbolaMapper** open source software and related [[Outbreak Time Series Specification]] (for defining APIs) I have been working on, the creation of which was motivated by the situation analysis.
-
-This document is a page in a github.com hosted wiki. Github is **the** Website where programmers share and collaborate on source code. In this case the project is called **EbolaMapper**. The sidebar to the right of this text, entitle **Pages**, list all the pages in this wiki alphabetical by title. 
-
-This document weaves this wiki into a coherent story with many links into the rest of this wiki. This report is short and high level, yet the links quickly lead down into the technical nitty gritty of an open source project. 
+This is a report prepared by [John Tigue](https://www.linkedin.com/in/johntigue) ahead of [the Africa Open Data Group (AODG) conference call of December 5th, 2014](https://github.com/JohnTigue/EbolaMapper/wiki/Africa-Open-Data-Group#meetup-of-2014-12-05). There is a status report of Tigue's action items from the group's previous meeting. Artifacts of that work are introduced, which include:
+- An open data specification for epidemic outbreak time series
+- Open source software which can read data conformant to the spec
+- A survey of all datasets listed on http://eboladata.org
+- A survey of Ebola outbreak visualizations from across the Web  
 
 ## Table of contents
+- [Introduction](#introduction)
+  - [Context](#context)
 - [Survey of the Web's ebola 2014 outbreak data and visualizations](#survey)
   - [Individuals of note](#individuals-of-note)
 - [Analysis of the situation](#analysis)
 - [Next actions](#next-actions)
-- [Call to action](#call-to-action)
+  - [Call to action](#call-to-action)
 - [Further information](#further-info)
 
+## Introduction
+The previous meeting of the [[Africa Open Data Group]] was on [November 7th, 2014](http://www.meetup.com/Africa-Open-Data/events/210071892/), during which the Ebola Open Data Jam was reviewed. Tigue went away from that meeting with action items to:
+- review the datasets collected during the Jam, which are listed on [the eboladata site](http://eboladata.org)
+- code up some visualizations with those datasets
+
+In the process of following through on the above action items, deeper issues became clear as illustrated by the story of open data around the 2014 Ebola Outbreak in West Africa. To address both the above action item and the deeper issues, which are not specific to the current ebola outbreak, the follow two closely related projects have been started since the previous meeting of the group.
+- [[Outbreak Time Series Specification]] is a simple spec for defining Web service APIs and machine readable documents which represent time series of epidemic outbreaks.
+- **EbolaMapper** is a new open source software project for Web components which can read data conformant to the Outbreak Time Series Specification, and optionally visualize such outbreaks. 
+
+### The context of the report is a wiki <a name='context'></a>
+This document is a page in a github.com hosted wiki. Github is **the** Website where programmers share and collaborate on source code. In this case the project is called **EbolaMapper**. The sidebar to the right of this text, entitle **Pages**, list all the pages in this wiki alphabetical by title. 
+
+This document weaves this wiki into a coherent story with many links into the rest of this wiki. This report is short and high level, yet the links quickly lead down into the technical nitty gritty of an open source project. 
+
 ## Survey of the Web's ebola 2014 outbreak data and visualizations<a name='survey'></a>
-The good news is that since our previous meeting, [the Africa Open Data Group conference call of 2014-11-07](http://www.meetup.com/Africa-Open-Data/events/210071892/), the Web's availability of quality ebola outbreak visualizations has increased significantly. See this wiki's [[Gallery of Ebola Visualizations Found Across the Web]] for multiple examples, some of which are highly interactive.
+The good news is that since our previous meeting, [the Africa Open Data Group Conference Call of November 7th, 2014](http://www.meetup.com/Africa-Open-Data/events/210071892/), the Web's availability of quality ebola outbreak visualizations has increased significantly. See this wiki's [[Gallery of Ebola Visualizations Found Across the Web]] for multiple examples, some of which are highly interactive.
 
 One of my action items from the previous meeting was to review the datasets on http://eboladata.org. See [[Datasets Listed on eboladata.org]] for a high level overview. That page in turn links into some detailed technical analysis of some of the more interesting datasets. The conclusion is a short list which can be found at [[Recommendations for Data to Use in Web Apps]].
 
@@ -69,7 +83,7 @@ It is a goal of this project to very quickly support the deployment of Ebola 201
 
 After validation of this effort is realized by helping the world to visualize the 2014 Ebola Outbreak in West Africa, the tools will be thoroughly documented so that they are at the ready for the next outbreak, global or local.
 
-## Call to action <a name='call-to-action'></a>
+### Call to action <a name='call-to-action'></a>
 So, if this sounds interesting to you please jump in and help with this open source project. All skills, technical or not, can be brought to bear.
 - [The To Do List](https://github.com/JohnTigue/EbolaMapper/wiki/To-Do-List) provides an overview of where things are at.  
 - [The Issue Tracker](https://github.com/JohnTigue/EbolaMapper/issues) is where to find the nitty-gritty.

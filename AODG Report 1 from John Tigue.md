@@ -1,8 +1,11 @@
-This is a report prepared by [John Tigue](https://www.linkedin.com/in/johntigue) ahead of [the Africa Open Data Group (AODG) conference call of December 5th, 2014](https://github.com/JohnTigue/EbolaMapper/wiki/Africa-Open-Data-Group#meetup-of-2014-12-05). There is a status report of Tigue's action items from the group's previous meeting. Artifacts of work on those action items are introduced, which include:
-- An open data specification for epidemic outbreak time series
+This report, prepared by [John Tigue](https://www.linkedin.com/in/johntigue) ahead of [the Africa Open Data Group (AODG) conference call of December 5th, 2014](https://github.com/JohnTigue/EbolaMapper/wiki/Africa-Open-Data-Group#meetup-of-2014-12-05), includes a status report of Tigue's action items from the group's previous meeting. It also introduces various things produced while following through on the action items, including:
+- Outbreak Time Series Specification, an open data spec for epidemic outbreak time series APIs
 - Open source software, **EbolaMapper**, which can read data conformant to the spec
 - A survey of all datasets listed on http://eboladata.org
 - A survey of Ebola outbreak visualizations from across the Web  
+- This wiki
+
+Hopefully, the Outbreak Time Series Specification can break future log jams preventing the early, factual dissemination of outbreak numbers, and the **EbolaMapper** tools will facilitate wide spread quality visualizations of outbreaks.
 
 ## Table of contents
 - [Introduction](#introduction)

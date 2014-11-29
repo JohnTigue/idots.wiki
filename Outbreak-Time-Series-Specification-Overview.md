@@ -1,0 +1,3 @@
+- An informal introduction to the Specification. This is non-normative but very informative. This is the place to quickly wrap your head around the type of thing the Specification is supposed to enable.
+- The Requirements, this is not as formally written as the Specification but it enumerates features of what a solution should encompass.
+- The Specification, a very technical as therefore intentionally terse document. It is not the place to start learning, it is the place where the buck should stop.

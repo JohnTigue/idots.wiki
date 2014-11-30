@@ -5,7 +5,7 @@ This report was prepared by [John Tigue](https://www.linkedin.com/in/johntigue) 
 - [[A survey|Gallery of Ebola Visualizations Found Across the Web]] of Ebola outbreak visualizations from across the Web  
 - [[The EbolaMapper wiki|Home]], of which this report is a member.
 
-The primary take away is that in surveying the situation (Tigue's original action items) it became clear that there are deeper issues which Tigue believes can be addressed with the proposed Outbreak Time Series Specification, which hopefully can break future log jams preventing the early, factual dissemination of outbreak numbers. The **EbolaMapper** visualization tools are the proof of the concept yet the are general purpose enough so that they can be reusing in future outbreaks.
+The primary take away is that in surveying the situation (Tigue's original action items) it became clear that there are deeper issues which Tigue believes can be addressed with the proposed Outbreak Time Series Specification, which hopefully can break future log jams preventing the early, factual dissemination of outbreak numbers. The **EbolaMapper** visualization tools (in development) are the proof of the concept yet they are general purpose enough so that they can be reused in future outbreaks.
 
 ## Table of contents
 - [Introduction](#introduction)

@@ -26,7 +26,7 @@ In the process of following through on the above action items, deeper issues bec
 - The [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]] is a simple spec for defining Web service APIs and machine readable documents which represent time series of epidemic outbreaks.
 - [**EbolaMapper**](https://github.com/JohnTigue/EbolaMapper) is a new open source software project for Web components which can read data conformant to the Outbreak Time Series Specification, and optionally visualize such outbreaks. 
 
-### The context of this report is a wiki <a name='context'></a>
+#### The context of this report is a wiki <a name='context'></a>
 This document is a page in a github.com hosted wiki. Github is **the** Website where programmers share and collaborate on source code. In this case the project is called **EbolaMapper**. The sidebar to the right of this text, entitle **Pages**, list all the pages in this wiki alphabetical by title. 
 
 This document weaves this wiki into a coherent story with many links into the rest of this wiki. This report is short and high level, yet the links quickly lead down into the technical nitty gritty of an open source project.
@@ -46,16 +46,20 @@ My conclusion of the above mentioned analysis is that by mid October Web app usa
 
 Once data was available the count of high quality ebola outbreak visualizations increased, as evidence by [[this wiki's gallery|Gallery of Ebola Visualizations Found Across the Web]]. Yet, Web app-friendly APIs (read: well defined JSON) would improve the situation greatly.
 
-### Individuals of note<a name='individuals-of-note' ></a>
+#### Individuals of note<a name='individuals-of-note' ></a>
 Three people deserve special mention for their excellent work in this area, see [[Other Coders]] for more details.
 - Caitlin Rivers has manually collected outbreak time series data and maintained it in a Github repository, which currently gets updated API-grade CSV files roughly daily with 27 people contributing to the repository.
 - Simon Johnson has banged out by far the best visualizations to date.
 - Luis Capelo has done excellent work at the HDX on the back end repository and their ebola dashboard.
 
 ## Analysis<a name='analysis'></a>
-In researching this topic it became clear that the core issue is that there is a serious problem with getting outbreak data publicly available and visualized early in an emergency. The heart of the data publishing process for the 2014 Ebola Outbreak in West Africa started out with motivated volunteers manually screen scraping data from Web pages and PDFs. The screen scraping became [somewhat automated](https://github.com/luiscape/who-new-figures-alert) later on but still this is 2014!
+In researching this topic it became clear that the core issue is that there is a serious problem with getting outbreak data publicly available and visualized early in an emergency. 
+
+The heart of the data publishing process for the 2014 Ebola Outbreak in West Africa started out with motivated volunteers manually screen scraping data from Web pages and PDFs. The screen scraping became [somewhat automated](https://github.com/luiscape/who-new-figures-alert) later on but still this is 2014!
 
 The convoluted story of [how usable open data on the ebola outbreak was built up](http://docs.hdx.rwlabs.org/a-new-ebola-crisis-page-built-with-open-data/) should never have happened and must be prevented from reoccurring during future outbreaks. Bravo to the folks who worked on the problem but the situation is completely unacceptable in this day and age.
+
+Another issue raised is that software tools must not assume a persistent network connection. The West African context of the current ebola outbreak has made it clear that outbreak monitoring tools need to work in remote context, which is simply not how most Web sites are designed, see [[Internet and InterNOT]].
 
 ## Next Actions <a name='next-actions' ></a>
 As [Rob Baker(@rrbaker)](https://twitter.com/rrbaker) at USAID [tweeted](https://twitter.com/rrbaker/status/530760280448704512):
@@ -74,7 +78,7 @@ It is a goal of this project to very quickly support the deployment of Ebola 201
 
 After validation of this effort is realized by helping the world to visualize the 2014 Ebola Outbreak in West Africa, the tools will be thoroughly documented so that they are at the ready for the next outbreak, global or local.
 
-### Call to action <a name='call-to-action'></a>
+#### Call to action <a name='call-to-action'></a>
 So, if this sounds interesting to you please jump in and help with this open source project. All skills, technical or not, can be brought to bear.
 - [The To Do List](https://github.com/JohnTigue/EbolaMapper/wiki/To-Do-List) provides an overview of where things are at.  
 - [The Issue Tracker](https://github.com/JohnTigue/EbolaMapper/issues) is where to find the nitty-gritty.

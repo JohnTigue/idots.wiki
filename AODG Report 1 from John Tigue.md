@@ -10,7 +10,6 @@ The primary take away is that while surveying the situation (Tigue's original ac
 ## Table of contents
 - [Introduction](#introduction)
 - [Survey of the Web's ebola 2014 outbreak data and visualizations](#survey)
-  - [Individuals of note](#individuals-of-note)
 - [Analysis of the situation](#analysis)
 - [Next actions](#next-actions)
 - [Further information](#further-info)
@@ -44,7 +43,7 @@ My conclusion of the above mentioned analysis is that by mid October Web app usa
 
 Once data was available the count of high quality ebola outbreak visualizations increased, as evidence by [[this wiki's gallery|Gallery of Ebola Visualizations Found Across the Web]]. Yet, Web app-friendly APIs (read: well defined JSON) would improve the situation greatly.
 
-#### Individuals of note<a name='individuals-of-note' ></a>
+#### Kudos<a name='kudos' ></a>
 Three people deserve special mention for their excellent work in this area, see [[Other Coders]] for more details.
 - Caitlin Rivers has manually collected outbreak time series data and maintained it in a GitHub repository, which currently gets updated API-grade CSV files roughly daily with 27 people contributing to the repository.
 - Simon Johnson has banged out by far the best visualizations to date.

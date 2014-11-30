@@ -9,7 +9,6 @@ The primary take away is that the surveys made clear deeper issues which Tigue b
 
 ## Table of contents
 - [Introduction](#introduction)
-  - [Context](#context)
 - [Survey of the Web's ebola 2014 outbreak data and visualizations](#survey)
   - [Individuals of note](#individuals-of-note)
 - [Analysis of the situation](#analysis)
@@ -26,7 +25,7 @@ In the process of following through on the above action items, deeper issues bec
 - The [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]] is a simple spec for defining Web service APIs and machine readable documents which represent time series of epidemic outbreaks.
 - [**EbolaMapper**](https://github.com/JohnTigue/EbolaMapper) is a new open source software project for Web components which can read data conformant to the Outbreak Time Series Specification, and optionally visualize such outbreaks. 
 
-#### The context of this report is a wiki <a name='context'></a>
+#### This report is a page in a wiki <a name='context'></a>
 This document is a page in a github.com hosted wiki. Github is **the** Website where programmers share and collaborate on source code. In this case the project is called **EbolaMapper**. The sidebar to the right of this text, entitle **Pages**, list all the pages in this wiki alphabetical by title. 
 
 This document weaves this wiki into a coherent story with many links into the rest of this wiki. This report is short and high level, yet the links quickly lead down into the technical nitty gritty of an open source project.

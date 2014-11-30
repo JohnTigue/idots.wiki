@@ -13,7 +13,6 @@ The primary take away is that the surveys made clear deeper issues which Tigue b
   - [Individuals of note](#individuals-of-note)
 - [Analysis of the situation](#analysis)
 - [Next actions](#next-actions)
-  - [Call to action](#call-to-action)
 - [Further information](#further-info)
 
 ## Introduction

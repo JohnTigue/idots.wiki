@@ -17,7 +17,7 @@ The primary take away is that while surveying the situation (Tigue's original ac
 
 ## Introduction
 The previous meeting of the [[Africa Open Data Group]] was on [November 7th, 2014](http://www.meetup.com/Africa-Open-Data/events/210071892/), during which the Ebola Open Data Jam was reviewed. Tigue went away from that meeting with action items to:
-- review the datasets collected during the Jam, which are listed on [the eboladata site](http://eboladata.org)
+- review the datasets cataloged during the Jam, at [eboladata.org](http://eboladata.org)
 - code up some visualizations with those datasets
 
 In the process of following through on the above action items, deeper issues became clear as illustrated by the story of open data around the 2014 Ebola Outbreak in West Africa. To address both the above action items and the deeper issues, which are not specific to the current ebola outbreak, the following two closely related projects have been started since the previous meeting of the group.
@@ -25,7 +25,7 @@ In the process of following through on the above action items, deeper issues bec
 - [**EbolaMapper**](https://github.com/JohnTigue/EbolaMapper) is a new open source software project for Web components which can read data conformant to the Outbreak Time Series Specification, and optionally visualize such outbreaks. 
 
 #### This report is a page in a wiki <a name='context'></a>
-This document is a page in a github.com hosted wiki. Github is **the** Website where programmers share and collaborate on source code. In this case the project is called **EbolaMapper**. The sidebar to the right of this text, entitle **Pages**, list all the pages in this wiki alphabetical by title. 
+This document is a page in a github.com hosted wiki. GitHub is **the** Website where programmers share and collaborate on source code. In this case the project is called **EbolaMapper**. The sidebar to the right of this text, entitle **Pages**, list all the pages in this wiki alphabetical by title. 
 
 This document weaves this wiki into a coherent story with many links into the rest of this wiki. This report is short and high level, yet the links quickly lead down into the technical nitty gritty of an open source project.
 
@@ -46,7 +46,7 @@ Once data was available the count of high quality ebola outbreak visualizations 
 
 #### Individuals of note<a name='individuals-of-note' ></a>
 Three people deserve special mention for their excellent work in this area, see [[Other Coders]] for more details.
-- Caitlin Rivers has manually collected outbreak time series data and maintained it in a Github repository, which currently gets updated API-grade CSV files roughly daily with 27 people contributing to the repository.
+- Caitlin Rivers has manually collected outbreak time series data and maintained it in a GitHub repository, which currently gets updated API-grade CSV files roughly daily with 27 people contributing to the repository.
 - Simon Johnson has banged out by far the best visualizations to date.
 - Luis Capelo has done excellent work at the HDX on the back end repository and their ebola dashboard.
 

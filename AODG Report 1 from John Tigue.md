@@ -64,7 +64,7 @@ As [Rob Baker(@rrbaker)](https://twitter.com/rrbaker) at USAID [tweeted](https:/
 
 Once good data can be easily accessed then engagingly interactive visualizations can illustrate an outbreak story. This seems like a perfect situation for open source code reading open data through some simple API. Defining APIs and writing software is what Tigue does professionally. So, this open source project has been started with the following goals.
 
-1. Define a simple epidemiological [[Outbreak Time Series Specification]] for use by Web services    
+1. Define a simple epidemiological [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]] for use by Web services etc.   
 2. Develop open source Web visualizations that engagingly present data read via the Outbreak Dashboard API
 
 Hopefully, the above mentioned spec and software will accelerate the diffusion across the Web of high-quality visualizations of the 2014 Ebola Outbreak and, arguably more valuably, prepare for quickly visualizing future outbreaks. 

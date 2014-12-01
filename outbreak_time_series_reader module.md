@@ -1,16 +1,16 @@
-`outbreak_time_series_reader`'s main purpose is to read data conforming to the [[Outbreak Time Series API]]. It can read all three serializations defined in that spec. 
+`outbreak_time_series_reader`'s main purpose is to read data conforming to the [[Outbreak Time Series Specification]]. It can read all three serializations defined in that spec. 
 
 `outbreak_time_series_reader` is a JavaScript module which works with:
 - Web browsers (stand alone)
 - AngularJS
 - node.js 
 
-The main reason to use `outbreak_time_series_reader` rather than just directly ripping up the data through [the JSON object](https://es5.github.io/x15.12.html) is that you get an easy to use model of the data that you can dot into yet the data might have come from any 3 of the serializations defined in [[Outbreak Time Series API]]: JSON, XML, and CSV 
+The main reason to use `outbreak_time_series_reader` rather than just directly ripping up the data through [the JSON object](https://es5.github.io/x15.12.html) is that you get an easy to use model of the data that you can dot into yet the data might have come from any 3 of the serializations defined in [[Outbreak Time Series Specification]]: JSON, XML, and CSV 
 
 (Do not underestimate CSV in this context; the are significant use cases where info is exported from spreadsheets to CSV. So, if you code up an outbreak visualization in a browser primarily for a data-in-JSON context but you code against `outbreak_time_series_reader`, then folks who know how to export data from a spreadsheet program to CSV will be able to reuse your code without modification.)
 
 ## Object model<a name='javascript-object-model'></a>
-The `outbreak_time_series_reader` JavaScript object model is simply the abstract model of the [[Outbreak Time Series API]] realized in JavaScript. There is a one-to-one correspondence between each part of the abstract model and the various object types described here. There are also conveniences added in, e.g.:
+The `outbreak_time_series_reader` JavaScript object model is simply the abstract model of the [[Outbreak Time Series Specification]] realized in JavaScript. There is a one-to-one correspondence between each part of the abstract model and the various object types described here. There are also conveniences added in, e.g.:
 
 ```
 aPopulation.deaths.confirmed === aPopulation.attributes( "deathsConfirmed" ).value;
@@ -38,7 +38,7 @@ Nonetheless, in order to work with the existing data feeds (and confirm the Outb
 
 Do not expect that to continue to work moving forward (read: this is deprecated and the functionality will be removed some time in 2015). For details of the above listed ebola data feeds, see [[JSON Ebola2014 Data Found on the Web]].
 
-2014-11-20: until HDX have time series data via an API, still need to deal with keeping [[Outbreak Time Series API]] data for **EbolaMapper** fresh. See [#9](https://github.com/JohnTigue/EbolaMapper/issues/9) and [#18](https://github.com/JohnTigue/EbolaMapper/issues/18)
+2014-11-20: until HDX have time series data via an API, still need to deal with keeping [[Outbreak Time Series Specification]] data for **EbolaMapper** fresh. See [#9](https://github.com/JohnTigue/EbolaMapper/issues/9) and [#18](https://github.com/JohnTigue/EbolaMapper/issues/18)
 
 ### CSV
 `outbreak_time_series_reader` can read the CSV at:

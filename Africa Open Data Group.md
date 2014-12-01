@@ -9,4 +9,4 @@ This project (**EbolaMapper**, not AODG) got started because John Tigue was real
 
 ### Meetup of 2014-12-05
 [Meetup page](http://www.meetup.com/Africa-Open-Data/events/211206302/)  
-John Tigue prepared a report, [[AODG Report 1]], for the December conference call.
+John Tigue prepared a report, [[AODG Report 1 from John Tigue]], for the December conference call.

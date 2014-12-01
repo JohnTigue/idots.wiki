@@ -1,5 +1,7 @@
 This is the start page for information about The Outbreak Time Series Specification.
 
+If you just want to jump right to the code then, separately, there is a JavaScript module, `outbreak_time_series_reader`, which reads all three serializations defined in the Outbreak Time Series Specification. `outbreak_time_series_reader` runs in node.js based servers and in Web browsers, compatible with various popular frameworks (AngularJS, Meteor, etc.). See [[outbreak_time_series_reader module]] for details.
+
 Relevant documents included the following.
 - [[Outbreak Time Series Specification Tutorial]]: An informal introduction to the Specification. This is non-normative but very informative. This is the place to quickly wrap your head around the type of thing the Specification is supposed to enable.
 - [[Outbreak Time Series Specification]], the core document; a very technical and therefore intentionally terse document. It is not the place to start learning, it is the place where the buck should stop.
@@ -8,6 +10,3 @@ Relevant documents included the following.
 Various implementations conformant to this specification may make available outbreak time series information in many ways, examples include: as XML attachments to blog posts, as a single CSV file on a USB stick, as a set of HTTP URLs with can be used to fetch the information as JSON. 
 
 For a recommendation for how to do the latter ("a Web service API") case, see [[Outbreak Time Series Web Service API Design Recommendations]]. To actually code against a realization of those recommendations, there is a GitHub repository which maintains an example set of HTTP URLs which provide GETable data on the 2014 Ebola Outbreak in West Africa, see [[2014 Ebola Outbreak in West Africa data available via Outbreak Time Series Web Service API]]. Also maintained is a set of CSV files which is conformant and provides the same information.
- 
-Separately, there is a JavaScript module, `outbreak_time_series_reader`, which reads all three serializations defined in this document. `outbreak_time_series_reader` runs in node.js based servers and in Web browsers, compatible with various popular frameworks (AngularJS, Meteor, etc.). See [[outbreak_time_series_reader module]] for details.
-

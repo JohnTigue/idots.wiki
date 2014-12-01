@@ -62,7 +62,7 @@ Another issue raised is that software tools must not assume a persistent network
 As [Rob Baker(@rrbaker)](https://twitter.com/rrbaker) at USAID [tweeted](https://twitter.com/rrbaker/status/530760280448704512):
 >A main takeaway from #iccmnyc: stop building closed off, complex shit. Help an org turn their Excel files into APIs.
 
-Once good data can be easily accessed then engagingly interactive visualizations can illustrate an outbreak story. This seems like a perfect situation for open source code reading open data through some simple API. Defining APIs and writing software is what I do in my professional life. So, I have started this open source project with the following goals.
+Once good data can be easily accessed then engagingly interactive visualizations can illustrate an outbreak story. This seems like a perfect situation for open source code reading open data through some simple API. Defining APIs and writing software is what Tigue does professionally. So, this open source project has been started with the following goals.
 
 1. Define a simple epidemiological [[Outbreak Time Series Specification]] for use by Web services    
 2. Develop open source Web visualizations that engagingly present data read via the Outbreak Dashboard API
@@ -81,10 +81,10 @@ So, if this sounds interesting to you please jump in and help with this open sou
 - [The Issue Tracker](https://github.com/JohnTigue/EbolaMapper/issues) is where to find the nitty-gritty.
 
 ## Further information <a name='further-info'></a>
-My blog posts on the topic can be found at:  
+Tigue's blog posts on the topic can be found at:  
 http://tigue.com/category/ebola/
 
 Most information is in this project's wiki:  
 https://github.com/JohnTigue/EbolaMapper/wiki
 
-To contact me, [myLinkedIn profile](https://www.linkedin.com/in/johntigue) has the info.
+To contact Tigue, the [LinkedIn profile](https://www.linkedin.com/in/johntigue) has the info.

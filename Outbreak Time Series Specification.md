@@ -169,18 +169,6 @@ JSON is JavaScript Object Notation. JSON is the default, de facto format for Web
 
 Note that there is a design requirement in V1 of this API that all information be fetchable via a single HTTP Request/Response i.e. the number of HTTP Resources required to acquire the full info set is one. This is to ensure simplicity of deployment if someone wants to just produce a single data file and package it up with **EbolaMapper** for deployment for contexts where there is not permanent Internet connectivity. For example, **EbolaMapper** could be distributed via USB sticks for remote locations without any network connectivity. So, yes, this could be used as a RESTful API interface, and in the case of http://outbreakapis.com served data that is exactly what it is.
 
-Aside: consider a JSON document of the form:
-```
-{
-foo:
-  {
-  bar: {},
-  bas: [],
-  baz: 123
-  }
-}
-```
-This is sometimes referred to as a data envelope; `foo` is arguably cruft. This API is intentionally being design to work in non-HTTP contexts which have on HTTP headers, so having an envelope provides a place to put info that would be in HTTP headers.
 
 #### JSON examples
 This will fetch all the information about the Ebola outbreak of 2014 for the whole world (e.g. that includes the USA and Spain cases):  

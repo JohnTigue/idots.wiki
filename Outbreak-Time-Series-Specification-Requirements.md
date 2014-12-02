@@ -4,6 +4,19 @@ This is so that that consumers of Outbreak Time Series API data, e.g.  **EbolaMa
 
 This requirement does **not** mean that Web services providing Outbreak Time Series API data via HTTP GET with URL query terms or using the HTTP POST method fail to comply. It simply means that working via `file://` URLs is a design goal of this project.
 
+#### Aside: consider a JSON document of the form:
+```
+{
+foo:
+  {
+  bar: {},
+  bas: [],
+  baz: 123
+  }
+}
+```
+This is sometimes referred to as a data envelope; `foo` is arguably cruft. This API is intentionally being design to work in non-HTTP contexts which have on HTTP headers, so having an envelope provides a place to put info that would be in HTTP headers.
+
 ### Enable HTTP caching
 Any standard API which cannot be realized in a cache friendly manner is deeply flawed. This dovetails well with the `file://` URL requirement as that implies that the API's data can be realized as static files, which by their very nature are cache friendly.
 
@@ -37,15 +50,3 @@ outbreaks: []
 }
 ```
 
-Aside: consider a JSON document of the form:
-```
-{
-foo:
-  {
-  bar: {},
-  bas: [],
-  baz: 123
-  }
-}
-```
-This is sometimes referred to as a data envelope; `foo` is arguably cruft. This API is intentionally being design to work in non-HTTP contexts which have on HTTP headers, so having an envelope provides a place to put info that would be in HTTP headers.

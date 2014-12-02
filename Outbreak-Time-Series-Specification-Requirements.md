@@ -26,3 +26,26 @@ Someone should be able to publish a report by simply writing a blog post without
 For more complex cases (multiple files/ HTTP Resources) a HATEOAS XML formatted interlink API with associated XSL stylesheet enabling navigating the data via a Web browsers should be possible.
 
  (For V1, there is an explicit design goal that the entire info on an outbreak be fetchable via a single HTTP GET on one resource, so HATEOAS is not an issue, and perhaps we will not even go there; see [Understand Hypermedia application state and why you probably shouldn’t use it](http://mark-kirby.co.uk/2013/creating-a-true-rest-api/).
+
+### Multiple outbreak reporting
+Consider the use case of a treatment center publishing its stats all in one document. The center may be dealing with multiple outbreaks at the same time. Or consider a global summary of outbreaks. That would very likely have multiple outbreaks going on at the same time.
+
+That would be an array of outbreaks. Should that be addressed now?
+```
+{
+outbreaks: [] 
+}
+```
+
+Aside: consider a JSON document of the form:
+```
+{
+foo:
+  {
+  bar: {},
+  bas: [],
+  baz: 123
+  }
+}
+```
+This is sometimes referred to as a data envelope; `foo` is arguably cruft. This API is intentionally being design to work in non-HTTP contexts which have on HTTP headers, so having an envelope provides a place to put info that would be in HTTP headers.

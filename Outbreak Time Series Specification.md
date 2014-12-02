@@ -26,7 +26,7 @@ For further information, see [[Outbreak Time Series Specification Overview]].
 ### In scope
 Outbreak Time Series API is an intentionally simply API for information related to the time series of an outbreak. The core data model is:
 - an `outbreak` has metadata and a `timeSeries` which is a sequence of time intervals
-- Each (`time-interval`) has a list of locations (each an area ID or Lat+Long coords) 
+- Each (`time-interval`) has a list of locations (each an statiod ID, Lat+Long coords, or a treatment facility ID) 
 - Each (`time-interval`, `location`) has a list of (sub-)populations
 - Each (`time-interval`, `location`, `population`) can have arbitrary attributes. These include the following pre-defined attributes:
   - `cases_probable`
@@ -90,7 +90,7 @@ The core of the model is:
 - a time series (sequence of periods of time
   - (periods do not overlap; if different length periods are desired (say you want both eachWeek and eachMonth then that info would need to be supplied by different Resources.)
 - Each (time-period) has a list of locations 
-  - (each an area ID or Lat+Long coords) 
+  - (each an statiod ID, Lat+Long coords, or a treatment facility ID) 
 - Each (time-period, location) has a list of (sub-)populations
 - Each (time-period, location, sub-population) can have arbitrary attributes. These include the following pre-defined attributes:
   - casesProbable
@@ -111,7 +111,8 @@ http://en.wikipedia.org/wiki/Time_series
 #### Locations<a name='locations'></a>
 Note how treatment centers is available as geoJSON; clearly that is how to mark this up in JSON.
 
-It might seem obvious that constantly repeating a string for location name repeatedly should be replace by a reference to an ID in order to make the JSON more compact. This starts to get complicated for folks manually exporting data from a spreadsheet to CSV. A future version of this API may well address this inefficiency.
+Each an statiod ID, Lat+Long coords, or a treatment facility ID
+
 
 Location information can be specified in two ways by name or by (latitude, longitude)
 - By name
@@ -192,6 +193,9 @@ This will fetch just the top line numbers i.e. the Metadata and Summary info but
 Why? The most important reason is to make it easy for users to deploy. Humanitarians seem to be into their spreadsheets. With spreadsheet apps it is easy to export to CSV. With a CSV reading **EbolaMapper** humanitarians could more easily make compelling visualization they could put on the Web to raise the alarm earlier.
 
 Some of the humanitarian folks have already done the work of compiling outbreak data into CSV files. So, this is the easiest way for many folks to feed data to **EbolaMapper**. 
+
+**TODO** this is a CSV only comment:  
+It might seem obvious that constantly repeating a string for location name repeatedly should be replace by a reference to an ID in order to make the JSON more compact. This starts to get complicated for folks manually exporting data from a spreadsheet to CSV. A future version of this API may well address this inefficiency.
 
 The info needed to model an outbreak is rather simple and CSV suffices i.e. a single table. 
 

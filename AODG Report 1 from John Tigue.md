@@ -82,7 +82,7 @@ So, if this sounds interesting to you please jump in and help with this open sou
 
 ## Further information <a name='further-info'></a>
 Tigue's blog posts on the topic can be found at:  
-http://tigue.com/category/ebola/
+http://tigue.com/
 
 Most information is in this project's wiki:  
 https://github.com/JohnTigue/EbolaMapper/wiki

@@ -50,6 +50,7 @@ If this outbreak data syndication and dashboard-enabling work succeeds then mayb
 
 
 ## Related standards<a name='#related-standards'></a>
+- **Name this properly** [[http://www.opengeospatial.org/ogcna][OGC CRS URNs]]
 - [RFC 2119: Key words for use in RFCs to Indicate Requirement Levels](https://www.ietf.org/rfc/rfc2119.txt)
 - [RFC 4180: Common Format and MIME Type for Comma-Separated Values (CSV) Files](http://tools.ietf.org/html/rfc4180)
 - [RFC 4627: The application/json Media Type for JavaScript Object Notation (JSON)](http://www.ietf.org/rfc/rfc4627.txt)

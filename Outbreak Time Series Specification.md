@@ -6,7 +6,7 @@ For further information, see [[Outbreak Time Series Specification Overview]].
 - [Introduction](#introduction)
 - [Scope](#scope)
 - [Terminology](#terminology)
-- [Relevant standards](#relevant-standards)
+- [Referenced standards](#referenced-standards)
 - [Abstract data model](#abstract-data-model)
   - [Metadata](#metadata)
   - [OutbreakTimeSeries](#outbreak-time-series)
@@ -48,9 +48,8 @@ This Outbreak Time Series API only cover what was describe above. Mashing this u
 
 If this outbreak data syndication and dashboard-enabling work succeeds then maybe other aspects of crisis response can be addressed. But that is so much more complicated. This is quick pick low hanging fruit without complications of privacy issues.
 
-
-## Related standards<a name='#related-standards'></a>
-- **Name this properly** [[http://www.opengeospatial.org/ogcna](OGC CRS URNs)
+## Referenced standards<a name='#referenced-standards'></a>
+- **Name this properly** [http://www.opengeospatial.org/ogcna](OGC CRS URNs)
 - [RFC 2119: Key words for use in RFCs to Indicate Requirement Levels](https://www.ietf.org/rfc/rfc2119.txt)
 - [RFC 4180: Common Format and MIME Type for Comma-Separated Values (CSV) Files](http://tools.ietf.org/html/rfc4180)
 - [RFC 4627: The application/json Media Type for JavaScript Object Notation (JSON)](http://www.ietf.org/rfc/rfc4627.txt)

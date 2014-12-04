@@ -109,7 +109,9 @@ http://en.wikipedia.org/wiki/Time_series
 - 
 
 #### Locations<a name='locations'></a>
-Hopefully GeoJSON CRS can be used to point to all 3 types of locations: http://geojson.org/geojson-spec.html#coordinate-reference-system-objects
+Hopefully GeoJSON CRS can be used to point to all 3 types of locations: http://geojson.org/geojson-spec.html#coordinate-reference-system-objects  
+Sure seems like it:
+http://gis.stackexchange.com/questions/15953/whats-up-with-the-geojson-spec-and-crs-as-a-irm
 
 Note how treatment centers is available as geoJSON; clearly that is how to mark this up in JSON.
 

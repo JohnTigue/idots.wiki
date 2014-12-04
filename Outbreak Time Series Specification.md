@@ -49,7 +49,7 @@ This Outbreak Time Series API only cover what was describe above. Mashing this u
 If this outbreak data syndication and dashboard-enabling work succeeds then maybe other aspects of crisis response can be addressed. But that is so much more complicated. This is quick pick low hanging fruit without complications of privacy issues.
 
 ## Referenced standards<a name='#referenced-standards'></a>
-- **Name this properly** [http://www.opengeospatial.org/ogcna](OGC CRS URNs)
+- **Name this properly** [OGC CRS URNs](http://www.opengeospatial.org/ogcna)
 - [RFC 2119: Key words for use in RFCs to Indicate Requirement Levels](https://www.ietf.org/rfc/rfc2119.txt)
 - [RFC 4180: Common Format and MIME Type for Comma-Separated Values (CSV) Files](http://tools.ietf.org/html/rfc4180)
 - [RFC 4627: The application/json Media Type for JavaScript Object Notation (JSON)](http://www.ietf.org/rfc/rfc4627.txt)

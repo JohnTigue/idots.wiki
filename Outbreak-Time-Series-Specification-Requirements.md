@@ -1,4 +1,8 @@
 ## Requirements <a name='requirements'></a>
+### Work with GeoJSON
+GeoJSON has an openend extension mechanism, `properties`. This is a place where Outbreak Time Series data can be attached.  
+http://geojson.org/geojson-spec.html
+
 ### Be able to work via file:// URLs
 This is so that that consumers of Outbreak Time Series API data, e.g.  **EbolaMapper**, can be distributed via, say, USB sticks. In a `file://` context URL query terms do not serve to qualify what data should be loaded from the file. This also means that HTTP POST must not be a dependency.
 

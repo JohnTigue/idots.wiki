@@ -109,6 +109,8 @@ http://en.wikipedia.org/wiki/Time_series
 - 
 
 #### Locations<a name='locations'></a>
+Hopefully GeoJSON CRS can be used to point to all 3 types of locations: http://geojson.org/geojson-spec.html#coordinate-reference-system-objects
+
 Note how treatment centers is available as geoJSON; clearly that is how to mark this up in JSON.
 
 Each an statiod ID, Lat+Long coords, or a treatment facility ID
@@ -181,6 +183,8 @@ This will fetch just the top line numbers i.e. the Metadata and Summary info but
 Why? The most important reason is to make it easy for users to deploy. Humanitarians seem to be into their spreadsheets. With spreadsheet apps it is easy to export to CSV. With a CSV reading **EbolaMapper** humanitarians could more easily make compelling visualization they could put on the Web to raise the alarm earlier.
 
 Some of the humanitarian folks have already done the work of compiling outbreak data into CSV files. So, this is the easiest way for many folks to feed data to **EbolaMapper**. 
+
+**TODO** what? cram GeoJSONs into a column? Maybe just OGC CRS URNs?  
 
 **TODO** this is a CSV only comment:  
 It might seem obvious that constantly repeating a string for location name repeatedly should be replace by a reference to an ID in order to make the JSON more compact. This starts to get complicated for folks manually exporting data from a spreadsheet to CSV. A future version of this API may well address this inefficiency.

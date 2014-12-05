@@ -8,6 +8,9 @@
 ### Overview <a name='overview'></a>
 The HDX is a project of the UN with [the goal of making "humanitarian data easy to find and use for analysis."](https://data.hdx.rwlabs.org/about) The HDX team is not your grandfather's United Nations. Imagine if the Web start-up community has an outpost in the UN: that would be the HDX. They are very much of the open source mentality and they have a lot of code in public GitHub repos. They also do a lot of the group management in public. This is most encouraging.
 
+The project is showing traction:  
+![HDX registered users](https://raw.githubusercontent.com/luiscape/hdx-in-2014/master/plots/number_of_registered_users.png)
+
 The HDX site itself is [a highly customized instance of CKAN](https://github.com/OCHA-DAP/hdx-ckan). In the governmental and humanitarian tech crowds, [CKAN](http://ckan.org/) is a popular "data portal" document repository open source codebase.
 
 There are many datasets on HDX, not all of which are related to the 2014 Ebola Outbreak in West Africa. This page focuses on some of the ebola datasets and code that uses those datasets. This is only a high level overview. For detailed analysis of JSON and API at HDX, see [[JSON Ebola2014 Data Found on the Web|JSON Ebola2014 Data Found on the Web#hdx]].

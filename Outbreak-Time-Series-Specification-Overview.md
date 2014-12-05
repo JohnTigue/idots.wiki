@@ -7,14 +7,15 @@ Relevant documents included the following.
 - [[Outbreak Time Series Specification]], the core document; a very technical and therefore intentionally terse document. It is not the place to start learning, it is the place where the buck should stop.
 - [[Outbreak Time Series Specification Requirements]], this is not as formally written as the Specification but it enumerates features of what a solution to the problem should encompass.
 
-The data model defined by the Specification is very specific and simple, intentionally: small wins first. Yet just the little bit of structure might have a big payoff quickly if the rapid diffusion of this innovation meant more eyeballs engagingly being kept aware of the 2014 Ebola Outbreak in West Africa.
+The data model defined by the Specification is very specific and simple, intentionally: small wins first. Yet just this small bit of structure might have a big payoff quickly if the rapid diffusion of this innovation means more eyeballs engagingly being kept aware of the 2014 Ebola Outbreak in West Africa.
 
 It is not intended to address things like contact listing or contact tracing. That is a whole different level of complexity: technically, socially, and politically. 
-
-This Outbreak Time Series Specification only covers what was describe above. Mashing this up with other APIs can enable all manner of monitoring tools. For example, the geo location information can be used to mashup with maps such as OpenStreetMaps. 
 
 If this outbreak data syndication and dashboard-enabling work succeeds then maybe other aspects of crisis response can be addressed. But that is so much more complicated. This is quick pick low hanging fruit without complications of privacy issues.
 
 Various implementations conformant to this specification may make available outbreak time series information in many ways, examples include: as XML attachments to blog posts, as a single CSV file on a USB stick, as a set of HTTP URLs with can be used to fetch the information as JSON, or how about the XML markup namespaced into an Atom feed (which is how the global outbreak monitoring network should actually be implemented but more on that later). 
 
 For a recommendation for how to do the latter ("a Web service API") case, see [[Outbreak Time Series Web Service API Design Recommendations]]. To actually code against a realization of those recommendations, there is a GitHub repository which maintains an example set of HTTP URLs which provide GETable data on the 2014 Ebola Outbreak in West Africa, see [[2014 Ebola Outbreak in West Africa data available via Outbreak Time Series Web Service API]]. Also maintained is a set of CSV files which is conformant and provides the same information.
+
+This Outbreak Time Series Specification only covers what was describe above. Mashing this up with other APIs can enable all manner of monitoring tools. For example, the geo location information can be used to mashup with map tiles such as from OpenStreetMaps. 
+

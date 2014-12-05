@@ -2,12 +2,18 @@ This is the start page for information about The Outbreak Time Series Specificat
 
 If you just want to jump right to the code then, separately, there is a JavaScript module, `outbreak_time_series_reader`, which reads all three serializations defined in the Outbreak Time Series Specification. `outbreak_time_series_reader` runs in node.js based servers and in Web browsers, compatible with various popular frameworks (AngularJS, Meteor, etc.). See [[outbreak_time_series_reader module]] for details.
 
-The data model defined by the Specification is very specific and simple, intentionally: small wins first. Yet just the little bit of structure might have a big payoff quickly if the rapid diffusion of this innovation meant more eyeballs engagingly being kept aware of the 2014 Ebola Outbreak in West Africa.
-
 Relevant documents included the following.
 - [[Outbreak Time Series Specification Tutorial]]: An informal introduction to the Specification. This is non-normative but very informative. This is the place to quickly wrap your head around the type of thing the Specification is supposed to enable.
 - [[Outbreak Time Series Specification]], the core document; a very technical and therefore intentionally terse document. It is not the place to start learning, it is the place where the buck should stop.
 - [[Outbreak Time Series Specification Requirements]], this is not as formally written as the Specification but it enumerates features of what a solution to the problem should encompass.
+
+The data model defined by the Specification is very specific and simple, intentionally: small wins first. Yet just the little bit of structure might have a big payoff quickly if the rapid diffusion of this innovation meant more eyeballs engagingly being kept aware of the 2014 Ebola Outbreak in West Africa.
+
+It is not intended to address things like contact listing or contact tracing. That is a whole different level of complexity: technically, socially, and politically. 
+
+This Outbreak Time Series Specification only covers what was describe above. Mashing this up with other APIs can enable all manner of monitoring tools. For example, the geo location information can be used to mashup with maps such as OpenStreetMaps. 
+
+If this outbreak data syndication and dashboard-enabling work succeeds then maybe other aspects of crisis response can be addressed. But that is so much more complicated. This is quick pick low hanging fruit without complications of privacy issues.
 
 Various implementations conformant to this specification may make available outbreak time series information in many ways, examples include: as XML attachments to blog posts, as a single CSV file on a USB stick, as a set of HTTP URLs with can be used to fetch the information as JSON, or how about the XML markup namespaced into an Atom feed (which is how the global outbreak monitoring network should actually be implemented but more on that later). 
 

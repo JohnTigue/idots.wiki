@@ -36,7 +36,7 @@ The core data model is:
   - `deaths_suspected`
   - `deaths_confirmed`
   - `deaths_all`
-  - `basis_reproductive_number`
+  - `basic_reproductive_number`
 
 Not all of the above attributes are guaranteed to be in an Outbreak Time Series Specification conformant Resource. Other attributes assignments may also be included. The population attributes part of the model is designed to be extensible in the names of attributes.
 
@@ -132,7 +132,7 @@ There are eight permutations (2 x 4) so there are eight different pre-defined at
 - `cases_confirmed`
 - `cases_all`
 - `deaths_probable`
-- `deaths_suspected
+- `deaths_suspected`
 - `deaths_confirmed`
 - `deaths_all`
 

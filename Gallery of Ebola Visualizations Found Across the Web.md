@@ -34,7 +34,7 @@ Viz based on D3.js are by nature highly interactive. By collecting multiple D3 i
       <a href='http://simonbjohnson.github.io/ebola-fts-dashboard/'><img src='https://pbs.twimg.com/media/B2aaKLMCUAAqluM.png' width='188' /></a>
     </td>
     <td width='193'>The Economist<br/>
-      <a href='http://www.economist.com/blogs/graphicdetail/2014/11/interactive-ebola-map'><img src='http://tigue.com/people/john.tigue/tigue-avatar.476-by-640.jpg' width='188' /></a>
+      <a href='http://www.economist.com/blogs/graphicdetail/2014/11/interactive-ebola-map'><img src='http://ebolalobe.com/wp-content/uploads/2014/12/economist-d3.png' width='188' /></a>
     </td>
     <td width='193'><br/>
       <a href=''><img src='' width='188' /></a>

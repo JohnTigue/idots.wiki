@@ -83,3 +83,9 @@ https://data.hdx.rwlabs.org/dataset/evd-cases-by-district
 >This data is made available from the WHO - Global Health Observatory. Data on new probable and confirmed cases by epi week and district. There is a file for each country Liberia, Sierra Leone, and Guinea.
 All the data from the countries can be found at http://apps.who.int/gho/data/node.ebola-sitrep.ebola-country?lang=en
 There are 2 values for each district. One is from the Ministry of Health SitRep. The other is from the patient database maintained in country. There is latency in getting the patient database is updated therefore the numbers are lower in the latest weeks.
+
+#### Treatment centers
+https://data.hdx.rwlabs.org/dataset/ebola-treatment-centers  
+**Ebola Treatment Centers or Units (ETCs or ETUs)**
+>
+This dataset represents the best-known collection of status and location of the facilities known as Ebola Treatment Centers or Ebola Treatment Units in Guinea, Liberia and Sierra Leone, with relevant attributes and information. Please forward any mistakes or requested changes to unmeer.im@gmail.com. Updated frequently, latest update 26 November.

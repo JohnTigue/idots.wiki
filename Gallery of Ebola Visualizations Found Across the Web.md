@@ -2,7 +2,7 @@ This page is a collection of ebola outbreak visualizations found on the Web. All
 
 The single best example is the first one, which is from The New York Times. It would seem that the NYT's hiring of Mike "Mr. D3" Bostock is paying off handsomely.
 
-Click on any image below to go to the visualization on the Web.
+Click on any image below to go to a visualization on the Web.
 
 <!-- For visualizations based on **EbolaMapper** see [[Gallery of EbolaMapper Visualizations]]. -->
 

@@ -113,7 +113,9 @@ Location information can be specified in two ways by name or by coordinates [lon
   - [X, Y]
 
 ### Populations <a name='populations' ></a>
-Example sub-populations: `male`/`female`, '<10yo'/`10yo+`, 'heath-care-workers', etc. Clearly these names are values and there is a list of know values/tags to use.
+Example sub-populations: `male`/`female`, `<10yo`/`10yo+`, `heath_care_workers`, etc. Clearly these names are values and there is a list of know values/tags to use.
+
+There may only be one sub-population. Usually that would be `all` but that is not required to be the case.
 
 Note that HDX uses `population` as well:  
 https://github.com/OCHA-DAP/hdxviz-ebola-cases-total/blob/gh-pages/js/ebolaviz-app.js  
@@ -121,32 +123,20 @@ $scope.indicators = dataService.getIndicators();
 $scope.selectedIndicator = "population";  
 Not sure if that is the same thing.
 
+#### Populations attributes <a name='attributes'></a>
+The main pre-defined attributes cover cases and deaths, with each have various qualifiers: probable, suspected, confirmed, all.
 
-###### Populations attributes <a name='attributes'></a>
+There are eight permutations (2 x 4) so there are eight different pre-defined attributes for describing this info:
+- `cases_probable`
+- `cases_suspected`
+- `cases_confirmed`
+- `cases_all`
+- `deaths_probable`
+- `deaths_suspected
+- `deaths_confirmed`
+- `deaths_all`
 
-HDX likes having an "all".
-
-These two should probably be separate columns/fields
-- what
-  - death
-  - case
-- qualifier
-  - probable
-  - suspected
-  - confirmed
-  - all
-
-So there are eight permutations i.e. eight different pre-defined attributes for describing this info:
-- casesProbable
-- casesSuspected
-- casesConfirmed
-- casesAll
-- deathsProbable
-- deathsSuspected
-- deathsConfirmed
-- deathsAll
-
-`all` is included in the predefineds because sometime there is not a breakdown into `probable`, `suspected`, `confirmed` with which to apply the equation `all = probable + suspected + confirmed` and that equation may not even be true. 
+`all` is included in the predefineds because sometime there is not a breakdown into `probable`, `suspected`, `confirmed` with which to apply the equation `all = probable + suspected + confirmed` and furthermore that equation may not even hold true with the provided numbers.
 
 ## Serializations
 Format is a less formal word for this; the more technical term is serializations or, in the case of REST, representations.

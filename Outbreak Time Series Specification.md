@@ -1,6 +1,6 @@
-This is the Outbreak Time Series Specification a simple specification for outbreak time series information. The core of the specification is a simple abstract model for which specific serializations in JSON, CSV, and XML are defined. The abstract model allows for a one-to-one mapping between the JSON, CSV, and XML serializations.
+This is the Outbreak Time Series Specification, a simple specification for outbreak time series information. The core of the specification is a simple abstract model for which specific serializations in JSON, CSV, and XML are defined. The abstract model allows for a one-to-one mapping between the JSON, CSV, and XML serializations.
 
-For further information, see [[Outbreak Time Series Specification Overview]].
+For further overview information, see [[Outbreak Time Series Specification Overview]].
 
 ## Table of Contents
 - [Introduction](#introduction)
@@ -8,27 +8,26 @@ For further information, see [[Outbreak Time Series Specification Overview]].
 - [Terminology](#terminology)
 - [Referenced standards](#referenced-standards)
 - [Abstract data model](#abstract-data-model)
-  - [Metadata](#metadata)
-  - [OutbreakTimeSeries](#outbreak-time-series)
-    - [Locations](#locations)
-      - [Populations](#populations)
-        - [Population attributes](#attributes)
+  - [`metadata`](#metadata)
+  - [`outbreak_time_series`](#outbreak-time-series)
+    - [`location`](#locations)
+      - [`population`](#populations)
+        - [population attributes](#attributes)
 - [Serializations](#serializations)
   - [JSON](#json-serialization)
   - [CSV](#csv-serialization)
   - [XML](#xml-serialization)
 
 ## Introduction
+Outbreak Time Series Specification defines an intentionally simple data model for information related to the time series of an outbreak. 
 
-
-## Scope <a name='scope'></a>
-
-### In scope
-Outbreak Time Series API is an intentionally simply API for information related to the time series of an outbreak. The core data model is:
-- an `outbreak` has metadata and a `timeSeries` which is a sequence of time intervals
-- Each (`time-interval`) has a list of locations (each an statiod ID, Lat+Long coords, or a treatment facility ID) 
-- Each (`time-interval`, `location`) has a list of (sub-)populations
-- Each (`time-interval`, `location`, `population`) can have arbitrary attributes. These include the following pre-defined attributes:
+The core data model is:
+- An `outbreak` has:
+  - `metadata` 
+  - an `outbreak_time_series` which is a sequence of time intervals
+- Each (`time_interval`) has a list of `location`s, each a state or stateiod ID, [Longitude, Latitude] coordinates, or a treatment facility ID 
+- Each (`time_interval`, `location`) has a list of (sub-)`population`s
+- Each (`time_interval`, `location`, `population`) can have arbitrary attributes. These include the following pre-defined attributes:
   - `cases_probable`
   - `cases_suspected`
   - `cases_confirmed`
@@ -39,14 +38,22 @@ Outbreak Time Series API is an intentionally simply API for information related 
   - `deaths_all`
   - `basis_reproductive_number`
 
-This information is sufficient for high level outbreak dashboards and similar visualization to be easily created. This model is very specific and simple, intentionally: small wins first yet this one might have a big payoff quickly if the rapid diffusion of this innovation meant more eyeballs engagingly being kept aware of the 2014 Ebola Outbreak in West Africa.
+Not all of the above attributes are guaranteed to be in an Outbreak Time Series Specification conformant Resource. Other attributes assignments may also be included. The population attributes part of the model is designed to be extensible in the names of attributes.
+
+This simple information is sufficient for high level outbreak dashboards and similar visualization to be easily created. It is also easy to publish this information while not getting into individual privacy issues.
+
+## Scope <a name='scope'></a>
+The following sections describe what is in scope and just as importantly what is out of scope.
+ 
+### In scope
+Population level outbreak summary information enumerated over a set of time series intervals.
+
+The information this spec defines is simply the time series of summary information of an outbreak down to the level of sub-populations, the summary information which should be publicly available and easily propagated.
 
 ### Out of scope
-There are, of course, other aspects of epidemic outbreaks that could benefit from Web-native specs and APIs. This Outbreak Time Series Specification is only a simple high-level API. It is not intended to address things like contact listing or contact tracing or any other information which might identify individuals, not even anonymized individual -- population only level information. The highest resolution would be an individual treatment center. That is a whole different level of complexity: technically, socially, and politically. The information this spec defines is simply the time series of summary information of an outbreak down to the level of sub-populations, the summary information which should be publicly available and easily propagated.
-
-This Outbreak Time Series Specification only covers what was describe above. Mashing this up with other APIs can enable all manner of monitoring tools. For example, the geo location information can be used to mashup with maps such as OpenStreetMaps. 
-
-If this outbreak data syndication and dashboard-enabling work succeeds then maybe other aspects of crisis response can be addressed. But that is so much more complicated. This is quick pick low hanging fruit without complications of privacy issues.
+There are, of course, other aspects of epidemic outbreaks that could benefit from Web-native specifications and APIs. This Outbreak Time Series Specification is only a simple high-level API. 
+#### Contact tracing
+Contact tracing is out of scope. This spec does not address contact listing and contact tracing or any other information which might identify individuals, not even anonymized individual -- only population level information is involved. The highest resolution would be an individual treatment center.
 
 ## Referenced standards<a name='#referenced-standards'></a>
 - **Name this properly** [OGC CRS URNs](http://www.opengeospatial.org/ogcna)
@@ -56,7 +63,7 @@ If this outbreak data syndication and dashboard-enabling work succeeds then mayb
 - [#HXL](http://hxlstandard.org/) and its [standard dictionary](http://hxlstandard.org/standard/dictionary/)  
 
 ## Terminology <a name='terminology'></a>
-### Resource
+#### Resource
 This is a fancy was of saying file or Web page. If an app wants data to work with it loads it via a Resource. If the Resource identity starts with `file://` then the Resource will be the contents of a file. If the Resource identity starts with `http://` then the Resource will be the body of an HTTP response. The goal of this document is to define the structure of such a Resource.
 
 
@@ -83,55 +90,35 @@ In some cases this information will be shown to end users, in titles and graph k
 Andrej Verity @andrejverity · Nov 7
 >licencing of CODs much trickier than most imagine - it is often mashed together from multiple sources with own licences #iccmnyc
 
-
-### OutbreakTimeSeries<a name='outbreak-time-series'></a>
-
-The core of the model is:
-- a time series (sequence of periods of time
-  - (periods do not overlap; if different length periods are desired (say you want both eachWeek and eachMonth then that info would need to be supplied by different Resources.)
-- Each (time-period) has a list of locations 
-  - (each an statiod ID, Lat+Long coords, or a treatment facility ID) 
-- Each (time-period, location) has a list of (sub-)populations
-- Each (time-period, location, sub-population) can have arbitrary attributes. These include the following pre-defined attributes:
-  - casesProbable
-  - casesSuspected
-  - casesConfirmed
-  - deathsProbable
-  - deathsSuspected
-  - deathsConfirmed
-  - basisReproductiveNumber
-
-Not all of the above attributes are guaranteed to be in an Outbreak Time Series Resource. Other attributes assignments may also be included. This API is designed to be extensible in the names of attributes.
-
+### outbreak_time_series<a name='outbreak-time-series'></a>
 http://en.wikipedia.org/wiki/Time_series
 - time interval (full start and end time of time series)
 - time series
-- 
 
-#### Locations<a name='locations'></a>
-Hopefully GeoJSON CRS can be used to point to all 3 types of locations: http://geojson.org/geojson-spec.html#coordinate-reference-system-objects  
-Sure seems like it:
+An `outbreak_time_series` is a sequence of of `time_interval`s. Each `time_interval` period is a single unit of the `periodicity` defined in the `metadata` e.g. `day`, `week`, `month`, or `year`.
+
+### Locations<a name='locations'></a>
+Seemingly GeoJSON CRSs can be used to point to all 3 types of locations (state/statiod ID, point, and treatment facility ID):   
+http://geojson.org/geojson-spec.html#coordinate-reference-system-objects  
+This belief is supported by the following conversation:  
 http://gis.stackexchange.com/questions/15953/whats-up-with-the-geojson-spec-and-crs-as-a-irm
 
 Note how treatment centers is available as geoJSON; clearly that is how to mark this up in JSON.
 
-Each an statiod ID, Lat+Long coords, or a treatment facility ID
-
-
-Location information can be specified in two ways by name or by (latitude, longitude)
+Location information can be specified in two ways by name or by coordinates [longitude, latitude]
 - By name
   - [ISO 3166](http://en.wikipedia.org/wiki/ISO_3166) specifically ISO 3166-1 and ISO 3166-2.
   - [GADM database of Global Administrative Areas](http://www.gadm.org/)
 - By geo
-  - (Lat, Long, Alt) altitude is probably overcomplicated
+  - [X, Y]
 
-##### Populations <a name='populations' ></a>
-- [ ] Need to get sub-populations going `male`, '<10yo', 'heath-care-worker', etc. Clearly these names are values and there is a list of know values/tags to use.
+### Populations <a name='populations' ></a>
+Example sub-populations: `male`/`female`, '<10yo'/`10yo+`, 'heath-care-workers', etc. Clearly these names are values and there is a list of know values/tags to use.
 
-Note that HDX uses `population` as well:
-https://github.com/OCHA-DAP/hdxviz-ebola-cases-total/blob/gh-pages/js/ebolaviz-app.js
+Note that HDX uses `population` as well:  
+https://github.com/OCHA-DAP/hdxviz-ebola-cases-total/blob/gh-pages/js/ebolaviz-app.js  
 $scope.indicators = dataService.getIndicators();  
-$scope.selectedIndicator = "population";
+$scope.selectedIndicator = "population";  
 Not sure if that is the same thing.
 
 

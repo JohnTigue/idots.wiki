@@ -31,7 +31,7 @@ This document weaves this wiki into a coherent story with many links into the re
 ## Survey of the Web's ebola 2014 outbreak data and visualizations<a name='survey'></a>
 The good news is that since our previous meeting, [the Africa Open Data Group Conference Call of November 7th, 2014](http://www.meetup.com/Africa-Open-Data/events/210071892/), the Web's availability of quality ebola outbreak visualizations has increased significantly. See this wiki's [[Gallery of Ebola Visualizations Found Across the Web]] for multiple examples, some of which are highly interactive.
 
-One of Tigue's action items from the previous meeting was to review the datasets on http://eboladata.org. See [[Datasets Listed on eboladata.org]] for a high level overview. That page in turn links into some detailed technical analysis of some of the more interesting datasets. The conclusion is a short list which can be found at [[Recommendations for Data to Use in Web Apps]].
+One of Tigue's action items from the previous meeting was to review the datasets on http://eboladata.org. See [[Datasets Listed on eboladata.org]] for brief comments on each of the 32 dataset. That page in turn links into detailed technical analysis of some of the more interesting datasets. In summary is a short list which can be found at [[Recommendations for Data to Use in Web Apps]].
 
 The conclusion of the above mentioned analysis is that by mid October Web app usable data was available, in the form of CSV files and [[a smattering of JSON hiding in places|JSON Ebola2014 Data Found on the Web]]. Representative sources are cataloged in this wiki's page, [[Ebola Outbreak Data on the Web Overview]]. Some examples worth noting:
 

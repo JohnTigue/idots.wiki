@@ -62,7 +62,7 @@ Another issue raised is that software tools must not assume a persistent network
 As [Rob Baker(@rrbaker)](https://twitter.com/rrbaker) at USAID [tweeted](https://twitter.com/rrbaker/status/530760280448704512):
 >A main takeaway from #iccmnyc: stop building closed off, complex shit. Help an org turn their Excel files into APIs.
 
-Once good data can be easily accessed then engagingly interactive visualizations can illustrate an outbreak story. This seems like a perfect situation for open source code reading open data through some simple API. Defining APIs and writing software is what Tigue does professionally. So, this open source project has been started with the following goals.
+Once good data can be easily accessed then engagingly interactive visualizations can illustrate an outbreak story. This seems like a perfect situation for open source code reading open data through some simple API. Defining APIs and writing software is what Tigue does professionally. So, this open source project, **EbolaMapper**, has been started with the following goals.
 
 1. Define a simple epidemiological [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]] for use by Web services etc.   
 2. Develop open source Web visualizations that engagingly present data read via the Outbreak Dashboard API
@@ -76,7 +76,7 @@ It is a goal of this project to very quickly support the deployment of Ebola 201
 After validation of this effort is realized by helping the world to visualize the 2014 Ebola Outbreak in West Africa, the tools will be thoroughly documented so that they are at the ready for the next outbreak, global or local.
 
 #### Call to action <a name='call-to-action'></a>
-So, if this sounds interesting to you please jump in and help with this open source project. All skills, technical or not, can be brought to bear.
+If all this sounds interesting to you then please jump in and help with this open source project. All skills, technical or not, can be brought to bear.
 - [The To Do List](https://github.com/JohnTigue/EbolaMapper/wiki/To-Do-List) provides an overview of where things are at.  
 - [The Issue Tracker](https://github.com/JohnTigue/EbolaMapper/issues) is where to find the nitty-gritty.
 

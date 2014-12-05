@@ -1,14 +1,16 @@
-[The Humanitarian Data Exchange](https://data.hdx.rwlabs.org/) (HDX) is **the** place to pay attention to for ebola outbreak data in terms of actual hosted data. See [the HDX ebola dashboard](https://data.hdx.rwlabs.org/ebola) for quick proof.
+[The Humanitarian Data Exchange](https://data.hdx.rwlabs.org/) (HDX) is **the** place to pay attention to for ebola outbreak data in terms of actual hosted data as well as modern visualizations thereof. See [the HDX ebola dashboard](https://data.hdx.rwlabs.org/ebola) for evidence of this statement.
 
-The HDX is project of the UN with [the goal of making "humanitarian data easy to find and use for analysis."](https://data.hdx.rwlabs.org/about) The HDX team is not your grandfather's UN. They are very much of the open source mentality and they have a lot of code in public GitHub repos. They also do a lot of the group management in public. This is most encouraging.
+## Table of Content
+ - [Overview](#overview)
+ - [Code](#code)
+ - [Data](#data)
 
-The HDX site itself is [a highly customized instance of CKAN](https://github.com/OCHA-DAP/hdx-ckan). [CKAN](http://ckan.org/) is a "data portal" document repository open source codebase popular with the government and humanitarian tech crowds.
+### Overview <a name='overview'></a>
+The HDX is a project of the UN with [the goal of making "humanitarian data easy to find and use for analysis."](https://data.hdx.rwlabs.org/about) The HDX team is not your grandfather's United Nations. Imagine if the Web start-up community has an outpost in the UN: that would be the HDX. They are very much of the open source mentality and they have a lot of code in public GitHub repos. They also do a lot of the group management in public. This is most encouraging.
 
-There are many datasets on HDX, not all of which are related to the ebola outbreak. This page focuses on some of the ebola datasets. This is only a high level overview. For detailed analysis of JSON and API at HDX, see [[JSON Ebola2014 Data Found on the Web|JSON Ebola2014 Data Found on the Web#hdx]]
+The HDX site itself is [a highly customized instance of CKAN](https://github.com/OCHA-DAP/hdx-ckan). In the governmental and humanitarian tech crowds, [CKAN](http://ckan.org/) is a popular "data portal" document repository open source codebase.
 
-Table of Contents
-- [Code, behind HDX and visualizations](#code)
-- [Ebola data stored at HDX](#data)
+There are many datasets on HDX, not all of which are related to the 2014 Ebola Outbreak in West Africa. This page focuses on some of the ebola datasets and code that uses those datasets. This is only a high level overview. For detailed analysis of JSON and API at HDX, see [[JSON Ebola2014 Data Found on the Web|JSON Ebola2014 Data Found on the Web#hdx]].
 
 ### Code<a name='code'></a>
 This section reports on code from the HDX folks that was found on GitHub. First I mention their API experiment which clearly indicates that they have the big picture in mind (read: Web service API data feeds in JSON).
@@ -33,7 +35,7 @@ GitHub: https://github.com/OCHA-DAP/hdxviz-ebola-cases-total
 This is very important, see [[JSON Ebola2014 Data Found on the Web|JSON Ebola2014 Data Found on the Web#the-hdx-ebola-dashboard]] for detailed analysis.
 
 #### The ebola narrative
-[In 2014-08 Capelo was contributing](https://github.com/luiscape/Ebola-Narrative/network) to [an ebola narrative](http://simonbjohnson.github.io/Ebola-Narrative/). It's D3.js-based and can run (tested by JFT) via file:// URLs so it should be easily offlined, which is one of the things I am interested in.
+[In 2014-08 Capelo was contributing](https://github.com/luiscape/Ebola-Narrative/network) to [an ebola narrative](http://simonbjohnson.github.io/Ebola-Narrative/). It's D3.js-based and can run (tested by JFT) via `file://` URLs so it should be easily offlined, which is one of the things I am interested in.
 
 #### A HDX data gatherer and storer
 https://github.com/luiscape/hdx-datastorer-ebola-cases  
@@ -54,8 +56,8 @@ Which is a direct download of a CSV file of which contains the exact information
 
 ### Data <a name='data'></a>
 #### Sub-national time series data on Ebola cases and deaths
-This one that needs to be paid attention to is:  
-https://data.hdx.rwlabs.org/dataset/rowca-ebola-cases  
+This dataset is the most important one that needs to be paid attention:  
+URL: https://data.hdx.rwlabs.org/dataset/rowca-ebola-cases  
 License: public domain  
 > Sub-national time series data on Ebola cases and deaths in Guinea, Liberia, Sierra Leone, Nigeria, Senegal and Mali since March 2014
 ><br/>

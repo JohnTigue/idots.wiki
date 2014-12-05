@@ -104,7 +104,7 @@ Items in this section cluster towards the highly interactive end of the spectrum
 </table>
 
 ## Low interactivity visualizations
-These viz are essentially static. Static viz can be very good and they have their place. But there are tons of those available so there really is not a problem that needs to be addressed with new tools. EbolaMapper is about open sourcing highly interactive outbreak visualizations. These viz are collected here because they each have at least one interesting technique that worth considering for inclusion in the EbolaMapper visualizations. 
+These viz are essentially static. Static viz can be very good and they have their place. But there are tons of those available so there really is not a problem that needs to be addressed with new tools. **EbolaMapper** is all about open sourcing highly interactive outbreak visualizations. These viz are collected here because they each have at least one interesting technique that worth considering for inclusion in the EbolaMapper visualizations. 
 <table>
   <tr height='193' valign='top'>
     <td width='193'>The Economist<br/>

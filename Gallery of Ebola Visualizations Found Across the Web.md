@@ -129,10 +129,10 @@ These viz are essentially static. Static viz can be very good and they have thei
 
   <tr height='193' valign='top'>
     <td width='193'>National Geographic<br/>
-      <a href='http://news.nationalgeographic.com/news/2014/10/141025-ebola-epidemic-perspective-history-pandemic/'><img src='http://tigue.com/people/john.tigue/tigue-avatar.476-by-640.jpg' width='188' /></a>
+      <a href='http://news.nationalgeographic.com/news/2014/10/141025-ebola-epidemic-perspective-history-pandemic/'><img src='http://ebolalobe.com/wp-content/uploads/2014/12/natgeo-in-perspective.png' width='188' /></a>
     </td>
     <td width='193'>MapAction<br/>
-      <a href='http://www.mapaction.org/map-catalogue/maps.html?deployment_filter=232'><img src='http://tigue.com/people/john.tigue/tigue-avatar.476-by-640.jpg' width='188' /></a>
+      <a href='http://www.mapaction.org/map-catalogue/maps.html?deployment_filter=232'><img src='http://ebolalobe.com/wp-content/uploads/2014/12/mapaction.png' width='188' /></a>
     </td>
     <td width='193'><br/>
       <a href=''><img src='' width='188' /></a>

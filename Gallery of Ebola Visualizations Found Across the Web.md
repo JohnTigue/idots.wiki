@@ -4,7 +4,7 @@ This page is a collection of ebola outbreak visualizations found on the Web. All
 
 <!-- For visualizations based on **EbolaMapper** see [[Gallery of EbolaMapper Visualizations]]. -->
 
-# Organization
+## Organization
 This gallery is broken down to three sections according to interactivity.
 
 1. High interactivity D3 based visualizations  

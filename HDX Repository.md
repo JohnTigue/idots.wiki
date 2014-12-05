@@ -18,11 +18,11 @@ Since at least 2013-10, these folks have completely understood what needs to be 
 
 In 2014-07, experiments on this front can be seen: https://github.com/luiscape/hdx_api
 
-As of 2014-11-12 they have started [experimenting with an API for ebola data](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/). Initially the information is extremely simple, just top line summaries, not the nitty-gritty that is in the [[Outbreak Dashboard API]]. As CJ Hendrix wrote in the announcement:
+As of 2014-11-12 they have started [experimenting with an API for ebola data](http://docs.hdx.rwlabs.org/an-api-for-ebola-data/). Initially the information is extremely simple, just top line summaries, not the nitty-gritty that is in the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]]. As CJ Hendrix wrote in the announcement:
 >It’s an experiment!  
 We have just started to experiment with the CKAN Datastore and with this dataset in particular. Most of our datasets are not datastore-enabled right now. We may shortly be adding sparklines and other visualizations that require a time series of these data, so the structure of this dataset may change
 
-This is great news because time series is part of exactly what this project's [[Outbreak Dashboard API]] addresses. So, John Tigue is interacting with them.
+This is great news because time series is part of exactly what this project's [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]] addresses. So, John Tigue is interacting with them.
 
 For detailed analysis of ebola related JSON from HDX see [[JSON Ebola2014 Data Found on the Web|JSON Ebola2014 Data Found on the Web#hdx]].
 

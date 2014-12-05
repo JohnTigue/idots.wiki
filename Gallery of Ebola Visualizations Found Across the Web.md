@@ -59,7 +59,7 @@ Viz based on D3.js are by nature highly interactive. By collecting multiple D3 i
 
 
 ## Medium interactivity, non-D3 visualizations
-Items in this section cluster towards the highly interactive end of the spectrum yet they are **not** based on D3. Rather slightly older JavaScript libraries, such as jQuery, are used.
+Items in this section cluster towards the highly interactive end of the spectrum yet they are **not** based on D3. Rather slightly older JavaScript libraries, such as jQuery, are used with or without SVG.
 <table>
   <tr height='193' valign='top'>
     <td width='193'>WHO<br/>
@@ -74,7 +74,7 @@ Items in this section cluster towards the highly interactive end of the spectrum
   </tr>
   <tr height='193' valign='top'>
     <td width='193'>DataMarket<br/>
-      <a href='https://datamarket.com/en/data/set/4spl/#!ds=4spl!88d0=1x.r.20.9.1o.g.f.1s.h.13.1z.1j.a.1n.1w.c.y.1y.e.14.15.16.p.17:88d1=1&display=line&title=Ebola+cases(cumulative)+by+Guinea+Subdivisions+since+April+4'><img src='http://tigue.com/people/john.tigue/tigue-avatar.476-by-640.jpg' width='188' /></a>
+      <a href='https://datamarket.com/en/data/set/4spl/#!ds=4spl!88d0=1x.r.20.9.1o.g.f.1s.h.13.1z.1j.a.1n.1w.c.y.1y.e.14.15.16.p.17:88d1=1&display=line&title=Ebola+cases(cumulative)+by+Guinea+Subdivisions+since+April+4'><img src='http://ebolalobe.com/wp-content/uploads/2014/12/datamart.png' width='188' /></a>
     </td>
     <td width='193'>Simon Johnson<br/>
       <a href='http://brcmapsteam.github.io/Ebola-Web-Map/'><img src='https://simonbjohnson.github.io/thumbnails/thumbnail9.png' width='188' /></a>

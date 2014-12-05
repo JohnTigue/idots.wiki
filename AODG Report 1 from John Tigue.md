@@ -56,7 +56,7 @@ The heart of the data publishing process for the 2014 Ebola Outbreak in West Afr
 
 The convoluted story of [how usable open data on the ebola outbreak was built up](http://docs.hdx.rwlabs.org/a-new-ebola-crisis-page-built-with-open-data/) should never have happened and must be prevented from reoccurring during future outbreaks. Bravo to the folks who worked on the problem but the situation is completely unacceptable in this day and age.
 
-Another issue raised is that software tools must not assume a persistent network connection. The West African context of the current ebola outbreak has made it clear that outbreak monitoring tools need to work in remote context without access to the Internet, which is simply not how most Web sites are designed, see [[Internet and InterNOT]].
+Another issue raised is that software tools must not assume a persistent network connection. The West African context of the current ebola outbreak has made it clear that outbreak monitoring tools need to work in remote contexts without access to the Internet, which is simply not how most Web sites are designed, see [[Internet and InterNOT]] for more details.
 
 ## Next Actions <a name='next-actions' ></a>
 As [Rob Baker(@rrbaker)](https://twitter.com/rrbaker) at USAID [tweeted](https://twitter.com/rrbaker/status/530760280448704512):

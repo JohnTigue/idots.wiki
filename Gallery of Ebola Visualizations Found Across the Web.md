@@ -59,7 +59,7 @@ Viz based on D3.js are by nature highly interactive. By collecting multiple D3 i
 
 
 ## Medium interactivity, non-D3 visualizations
-Items in this section fall towards the highly interactive end of the spectrum but they are **not** based on D3.
+Items in this section cluster towards the highly interactive end of the spectrum yet they are **not** based on D3. Rather slightly older JavaScript libraries, such as jQuery, are used.
 <table>
   <tr height='193' valign='top'>
     <td width='193'>WHO<br/>
@@ -100,8 +100,6 @@ Items in this section fall towards the highly interactive end of the spectrum bu
 </table>
 
 ## Low interactivity visualizations
-
-3. Low interactivity visualizations  
 These viz are essentially static. Static viz can be very good and they have their place. But there are tons of those available so there really is not a problem that needs to be addressed with new tools. EbolaMapper is about open sourcing highly interactive outbreak visualizations. These viz are collected here because they each have at least one interesting technique that worth considering for inclusion in the EbolaMapper visualizations. 
 <table>
   <tr height='193' valign='top'>

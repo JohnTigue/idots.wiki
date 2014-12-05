@@ -2,7 +2,7 @@ This is the start page for information about The Outbreak Time Series Specificat
 
 If you just want to jump right to the code then, separately, there is a JavaScript module, `outbreak_time_series_reader`, which reads all three serializations defined in the Outbreak Time Series Specification. `outbreak_time_series_reader` runs in node.js based servers and in Web browsers, compatible with various popular frameworks (AngularJS, Meteor, etc.). See [[outbreak_time_series_reader module]] for details.
 
-This data model defined by the Specification is very specific and simple, intentionally: small wins first. Yet just the little bit of structure might have a big payoff quickly if the rapid diffusion of this innovation meant more eyeballs engagingly being kept aware of the 2014 Ebola Outbreak in West Africa.
+The data model defined by the Specification is very specific and simple, intentionally: small wins first. Yet just the little bit of structure might have a big payoff quickly if the rapid diffusion of this innovation meant more eyeballs engagingly being kept aware of the 2014 Ebola Outbreak in West Africa.
 
 Relevant documents included the following.
 - [[Outbreak Time Series Specification Tutorial]]: An informal introduction to the Specification. This is non-normative but very informative. This is the place to quickly wrap your head around the type of thing the Specification is supposed to enable.

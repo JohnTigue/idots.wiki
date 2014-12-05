@@ -7,7 +7,7 @@ Click on any image below to go to the visualization on the Web.
 <!-- For visualizations based on **EbolaMapper** see [[Gallery of EbolaMapper Visualizations]]. -->
 
 ## High interactivity D3 based visualizations
-Viz based on D3.js are by nature highly interactive. By collecting multiple D3 implementations together the audience can quickly get a feel for how D3-base viz compare to other interactive visualizations. 
+Viz based on [D3.js](http://d3js.org/) are by nature highly interactive. By collecting multiple D3 implementations together the audience can quickly get a feel for how D3-base viz compare to other interactive visualizations. 
 
 (Note: D3 is permissively licensed open source based on open Web standards technology: HTML, CSS, JavaScript, and SVG. Proprietary Flash is not involved.)
 <table>

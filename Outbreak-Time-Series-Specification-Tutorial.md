@@ -1,17 +1,21 @@
 This is an informal introduction to [[Outbreak Time Series Specification]] which will also be referred to in this document as "The Spec". This is the page to read to wrap your head around The Spec.
 
-The Spec is a formal document meant to precisely define an outbreak time series data interchange format. Formal language should be as terse as possibly thereby reducing the possibility of errors. That is a good thing but it certainly does not make for good introductory reading. That is the job of this document.
-
 # Table of contents
+- [Introduction](#introduction)
 - [Mental model](#mental_model)
 - [Bulls-eye plots](#bulls_eye_plots)
+- [## Quick API overview](#quick_api_overview)
 - [](#)
-- [](#)
+
+## Introduction <a name='introduction'></a>
+The Spec is a formal document meant to precisely define an outbreak time series data interchange format. Formal language should be as terse as possibly thereby reducing the possibility of errors. That is a good thing but it certainly does not make for good introductory reading. That is the job of this document.
+
+Since the main envisioned use case for The Spec is the definition of APIs for Web services, this section describes how a programmer would use an imaginary API which was designed based on The Spec. Making a distinction between The Spec and an API might seem unnecessary but The Spec has other uses besides only Web service RESTful APIs. For example, the XML schema can be used to namespace the abstract model into an Atom feed. Nonetheless, for this document the distinction between The Spec and an API is not necessary and the two will be used interchangeably.
 
 ## Mental model <a name='mental_model'></a>
 The [[Outbreak Time Series Specification]] describes an abstract model for epidemiological outbreak data. The model is mapped to 3 serializations: JSON, CSV, and XML.
  
-Looking at the model from a JSON perspective, an Outbreak Time Series Specification conformant document can be thought of as a GeoJSON movie, where each frame (read: a GeoJSON object) enumerates the new cases, deaths, etcetera of a single interval of time. With this conceptual model, [the New York Times ebola visualization](http://www.nytimes.com/interactive/2014/07/31/world/africa/ebola-virus-outbreak-qa.html) can be seen as a mechanism to step through the movie frame by frame, although their internal JSON data is not explicitly structured this way.
+Looking at the model from a JSON perspective, an Outbreak Time Series Specification conformant document can be thought of as a GeoJSON movie, where each frame (read: a GeoJSON object) enumerates the new cases, deaths, etcetera of a single interval of time. Using this conceptual model, [the New York Times ebola visualization](http://www.nytimes.com/interactive/2014/07/31/world/africa/ebola-virus-outbreak-qa.html) can be seen as a mechanism to step through the movie frame by frame, although their internal JSON data is not explicitly structured this way.
 
 Although there is no CSV or XML equivalent to GeoJSON, the CSV and XML serializations map one-to-one to the JSON model.
 
@@ -33,8 +37,8 @@ That's about it. It is that simple. The whole Outbreak Time Series Specification
 ## Bulls-eye plots <a name='bulls_eye_plots'></a>
 Using that basic model, things like the commonly seen bulls-eye plots can be derived. Usually a bulls-eye plot consists of a map with locations having bulls-eyes plotted on them, where the bulls-eye is two concentric circles. These are commonly used in reports based on weekly time intervals. A bulls-eye will show the total cases for a `location` as a circle with radius proportionate to the total number of cases (or deaths) as well as an inner concentric circle for cases (or deaths) new within the last 21 days (i.e. the total for the 3 most recent time_intervals which are weeks; 3 x 7 = 21). This is a useful visualization to indicate whether or not things are heading in the right direction.
 
-## Quick API overview <a name='quick-examples'></a>
-Since the main envisioned use case for this specification is for the definition of APIs for Web services, here is a cut down example of what a Outbreak Time Series API JSON document would look like:
+## Quick API overview <a name='quick_api_overview'></a>
+Here is a cut down example of what a Outbreak Time Series API JSON document would look like:
 ```JavaScript
 {
 outbreak_data: 

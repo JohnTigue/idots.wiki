@@ -1,7 +1,9 @@
 ## Mental model
 The [[Outbreak Time Series Specification]] describes an abstract model for epidemiological outbreak data. It also defines three specific serialization of the model: in JSON, CSV, and XML
  
-Coming from a JSON perspective, an Outbreak Time Series Specification conformant document can be thought of as a GeoJSON movie, where each frame (read: a GeoJSON object) enumerates the new cases, deaths, etcetera of a single interval of time. Although there is no CSV or XML equivalent to GeoJSON, the CSV and XML serializations map one-to-one to the JSON model.
+Coming from a JSON perspective, an Outbreak Time Series Specification conformant document can be thought of as a GeoJSON movie, where each frame (read: a GeoJSON object) enumerates the new cases, deaths, etcetera of a single interval of time. With this conceptual model, [the New York Times ebola visualization](http://www.nytimes.com/interactive/2014/07/31/world/africa/ebola-virus-outbreak-qa.html) can be seen as a mechanism to step through the movie frame by frame.
+
+Although there is no CSV or XML equivalent to GeoJSON, the CSV and XML serializations map one-to-one to the JSON model.
 
 Ignoring metadata, for sake of discussion, the core top level of the Outbreak Time Series Specification model is a time series: a sequence (read: a JSON array) of time_intervals. Each time_interval is basically a GoeJSON object (I am simplifying here yet nonetheless the GeoJSON spec is completely respected, not modified nor "embraced and extended"). The GeoJSON spec does have an extensibility mechanism build in, the `properties` member -- the contents of which can be any JSON object, including hierarchical information. 
 
@@ -86,4 +88,3 @@ This CSV serialization does not do the above for two reasons.
 
 1. Simply because that is not what is seen in practice.
 2. To implement an equivalent to the JSON serialization's `populations_index` and `locations_index` would require more than a single CSV files, which is not desirable given the use case of someone exporting data from a spread sheet to CSV.
-

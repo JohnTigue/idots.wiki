@@ -1,5 +1,5 @@
 ## Mental model
-The Outbreak Time Series Specification describes an abstract model for epidemiological outbreak data. It also defines three specific serialization of the model: in JSON, CSV, and XML
+The [[Outbreak Time Series Specification]] describes an abstract model for epidemiological outbreak data. It also defines three specific serialization of the model: in JSON, CSV, and XML
  
 Coming from a JSON perspective, an Outbreak Time Series Specification conformant document can be thought of as a GeoJSON movie, where each frame (read: a GeoJSON object) enumerates the new cases, deaths, etcetera of a single interval of time. Although there is no CSV or XML equivalent to GeoJSON, the CSV and XML serializations map one-to-one to the JSON model.
 

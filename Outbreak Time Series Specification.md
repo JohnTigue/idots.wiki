@@ -38,9 +38,9 @@ The core data model is:
   - `deaths_all`
   - `basic_reproductive_number`
 
-Not all of the above attributes are guaranteed to be in an Outbreak Time Series Specification conformant Resource. Other attributes assignments may also be included. The population attributes part of the model is designed to be extensible in the names of attributes.
+Not all of the above attributes are guaranteed to be in an Outbreak Time Series Specification conformant Resource. Other attribute assignments may also be included as the population attributes part of the model is designed to be extensible in the names of attributes.
 
-This simple information is sufficient for high level outbreak dashboards and similar visualization to be easily created. It is also easy to publish this information while not getting into individual privacy issues.
+This simple information is sufficient for high level outbreak dashboards and similar visualization to be created. The model is intentionally designed to not include identifying information about individuals, only populations are described.
 
 ## Scope <a name='scope'></a>
 The following sections describe what is in scope and just as importantly what is out of scope.

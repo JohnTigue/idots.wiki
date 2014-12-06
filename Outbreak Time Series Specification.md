@@ -98,6 +98,9 @@ http://en.wikipedia.org/wiki/Time_series
 An `time_series` is a sequence of of `time_interval`s. Each `time_interval` period is a single unit of the `periodicity` defined in the `metadata` e.g. `day`, `week`, `month`, or `year`.
 
 ### Locations<a name='locations'></a>
+
+**How does GeoJSON say: one data point, the world. i.e global report #s?**
+
 Seemingly GeoJSON CRSs can be used to point to all 3 types of locations (state/statiod ID, point, and treatment facility ID):   
 http://geojson.org/geojson-spec.html#coordinate-reference-system-objects  
 This belief is supported by the following conversation:  

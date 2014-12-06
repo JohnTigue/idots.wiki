@@ -4,13 +4,15 @@ This is an informal introduction to [[Outbreak Time Series Specification]] which
 - [Introduction](#introduction)
 - [Mental model](#mental_model)
 - [Bulls-eye plots](#bulls_eye_plots)
-- [## Quick API overview](#quick_api_overview)
-- [](#)
+- [Quick API overview](#quick_api_overview)
+- [CSV](#csv)
 
 ## Introduction <a name='introduction'></a>
-The Spec is a formal document meant to precisely define an outbreak time series data interchange format. Formal language should be as terse as possibly thereby reducing the possibility of errors. That is a good thing but it certainly does not make for good introductory reading. That is the job of this document.
+The Spec is a formal document meant to precisely define an outbreak time series data interchange format. Formal language should be as terse as possibly thereby reducing the possibility of errors. That is a good thing but it certainly does not make for good introductory reading. Doing so is the job of this document.
 
-Since the main envisioned use case for The Spec is the definition of APIs for Web services, this section describes how a programmer would use an imaginary API which was designed based on The Spec. Making a distinction between The Spec and an API might seem unnecessary but The Spec has other uses besides only Web service RESTful APIs. For example, the XML schema can be used to namespace the abstract model into an Atom feed. Nonetheless, for this document the distinction between The Spec and an API is not necessary and the two will be used interchangeably.
+Since the main envisioned use case for The Spec is the definition of APIs for Web services, this document describes how a programmer can interact with the GOMNO API which was designed based on The Spec. Other APIs can be realized from the Spec; the GOMNO API is used for illustration purposes simply because it is a concrete example with which to illustrate the concepts. 
+
+Making a distinction between The Spec and an API might seem unnecessary but The Spec has other uses besides only Web service RESTful APIs. For example, the XML schema can be used to namespace the abstract model into an Atom feed. Nonetheless, for this document the distinction between The Spec and an API is not necessary and the two will be used interchangeably.
 
 ## Mental model <a name='mental_model'></a>
 The [[Outbreak Time Series Specification]] describes an abstract model for epidemiological outbreak data. The model is mapped to 3 serializations: JSON, CSV, and XML.

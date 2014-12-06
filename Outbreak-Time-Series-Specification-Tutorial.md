@@ -1,5 +1,5 @@
 ## Mental model
-A Outbreak Time Series Specification conformant document can be thought of as a GeoJSON movie, where each frame (read: a GeoJSON object) enumerates the new cases, deaths, etcetera of a single interval of time. 
+An Outbreak Time Series Specification conformant document can be thought of as a GeoJSON movie, where each frame (read: a GeoJSON object) enumerates the new cases, deaths, etcetera of a single interval of time. 
 
 The top level of the Outbreak Time Series Specification model (besides the metadata) is a time series: a sequence of time_intervals. Each time_interval is GoeJSON object (I am simplifying here but the GeoJSON spec is completely respected, not modified). The GeoJSON spec has an extensibility mechanism build in, the `properties` member -- the contents of which can be any JSON object, including hierarchical information. 
 

@@ -98,7 +98,7 @@ attributes: {}
 - `deaths_confirmed`
 - `basic_reproductive_number` (which, of course, will usually not be an integer)
 
-## CSV
+## CSV <a name='csv'></a>
 Notice that the JSON serialization has an efficiency build in by have `populations` and `locations` in the metadata. This allows for the main data payload to simply reference populations and locations by index, `populations_index` and `locations_index` respectively, rather than repeat those strings many times in API responses. 
 
 This CSV serialization does not do the above for two reasons.

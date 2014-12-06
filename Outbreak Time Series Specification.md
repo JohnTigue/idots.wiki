@@ -19,12 +19,12 @@ For further overview information, see [[Outbreak Time Series Specification Overv
   - [XML](#xml-serialization)
 
 ## Introduction
-Outbreak Time Series Specification defines an intentionally simple data model for information related to the time series of an outbreak. 
+Outbreak Time Series Specification defines an intentionally simple data model for information related to the time series of an outbreak and the affected populations. 
 
 The core data model is:
 - An `outbreak` has:
   - `metadata` 
-  - an `time_series` which is a sequence of time intervals
+  - an `time_series` which is a sequence of `time_interval`s
 - Each (`time_interval`) has a list of `location`s, each a state or stateiod ID, [Longitude, Latitude] coordinates, or a treatment facility ID 
 - Each (`time_interval`, `location`) has a list of (sub-)`population`s
 - Each (`time_interval`, `location`, `population`) can have arbitrary attributes. These include the following pre-defined attributes:

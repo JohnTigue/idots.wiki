@@ -151,6 +151,9 @@ This is the data format for outbreak info that **EbolaMapper** can read. These a
 - Times, dates, and periods are formatted according to the W3C's ISO8601 profile, [NOTE-datetime](http://www.w3.org/TR/NOTE-datetime). Here's an [overview](http://www.cl.cam.ac.uk/~mgk25/iso-time.html).
 
 ### JSON<a name='json-serialization'></a>
+**TODO: define the JSON schema**  
+http://en.wikipedia.org/wiki/JSON#Schema_and_Metadata
+
 JSON is JavaScript Object Notation. JSON is the default, de facto format for Web services.
 
 Note that there is a design requirement in V1 of this API that all information be fetchable via a single HTTP Request/Response i.e. the number of HTTP Resources required to acquire the full info set is one. This is to ensure simplicity of deployment if someone wants to just produce a single data file and package it up with **EbolaMapper** for deployment for contexts where there is not permanent Internet connectivity. For example, **EbolaMapper** could be distributed via USB sticks for remote locations without any network connectivity. So, yes, this could be used as a RESTful API interface, and in the case of http://outbreakapis.com served data that is exactly what it is.

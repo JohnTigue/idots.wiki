@@ -9,7 +9,7 @@ For further overview information, see [[Outbreak Time Series Specification Overv
 - [Referenced standards](#referenced-standards)
 - [Abstract data model](#abstract-data-model)
   - [`metadata`](#metadata)
-  - [`outbreak_time_series`](#outbreak-time-series)
+  - [`time_series`](#time-series)
     - [`location`](#locations)
       - [`population`](#populations)
         - [population attributes](#attributes)
@@ -24,7 +24,7 @@ Outbreak Time Series Specification defines an intentionally simple data model fo
 The core data model is:
 - An `outbreak` has:
   - `metadata` 
-  - an `outbreak_time_series` which is a sequence of time intervals
+  - an `time_series` which is a sequence of time intervals
 - Each (`time_interval`) has a list of `location`s, each a state or stateiod ID, [Longitude, Latitude] coordinates, or a treatment facility ID 
 - Each (`time_interval`, `location`) has a list of (sub-)`population`s
 - Each (`time_interval`, `location`, `population`) can have arbitrary attributes. These include the following pre-defined attributes:
@@ -72,8 +72,8 @@ This is the abstract model for the data. This abstract model can be represented 
 
 **TBD** [Issue #8: Define abstract data model, map it to JSON, CSV, etc.](https://github.com/JohnTigue/EbolaMapper/issues/8)
  
-### Metadata
-This should also be summary info. The info in this section may be all the client wants. No need to bring down the relatively larger full time series. HDX calls this topline numbers.
+### Metadata <a name='metadata' ></a>
+**_This should also be summary info. The info in this section may be all the client wants. No need to bring down the relatively larger full time series. HDX calls this topline numbers. Maybe call this `properties` ala GeoJSON or would that just be confusing?_**
 
 In some cases this information will be shown to end users, in titles and graph keys.
 - Title
@@ -95,7 +95,7 @@ http://en.wikipedia.org/wiki/Time_series
 - time interval (full start and end time of time series)
 - time series
 
-An `outbreak_time_series` is a sequence of of `time_interval`s. Each `time_interval` period is a single unit of the `periodicity` defined in the `metadata` e.g. `day`, `week`, `month`, or `year`.
+An `time_series` is a sequence of of `time_interval`s. Each `time_interval` period is a single unit of the `periodicity` defined in the `metadata` e.g. `day`, `week`, `month`, or `year`.
 
 ### Locations<a name='locations'></a>
 Seemingly GeoJSON CRSs can be used to point to all 3 types of locations (state/statiod ID, point, and treatment facility ID):   

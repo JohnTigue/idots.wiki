@@ -1,4 +1,4 @@
-`outbreak_time_series_reader`'s main purpose is to read data conforming to the [[Outbreak Time Series Specification]]. It can read all three serializations defined in that spec. 
+The `outbreak_time_series_reader` module is JavaScript which can read data conforming to the [[Outbreak Time Series Specification]]. It can read all three serializations defined in that spec. Related utility functions are provided.
 
 This document describe how to code with `outbreak_time_series_reader` and its API. If you are interested in issues related to the raw JSON, check out [[Outbreak Time Series Specification Tutorial]].
 

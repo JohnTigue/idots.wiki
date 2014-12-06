@@ -1,5 +1,18 @@
 ## Mental model
-A Outbreak Time Series Specification conformant document can be thought of as a GeoJSON movie. 
+A Outbreak Time Series Specification conformant document can be thought of as a GeoJSON movie, where each frame (read: a GeoJSON object) enumerates the new cases, deaths, etcetera of a single interval of time. 
+
+The top level of the Outbreak Time Series Specification model (besides the metadata) is a time series: a sequence of time_intervals. Each time_interval is GoeJSON object. The GeoJSON spec has an extensibility mechanism build in, the `properties` member -- the contents of which can be any JSON object, including hierarchical information. Outbreak Time Series Specification builds on the GeoJSON spec by defining a model for data within the `properties`. Specifically, an array of (sub)-`population`s is the value of `properties`. Each `population` has attributes such as: 
+- `cases_all`
+- `cases_probable`
+- `cases_suspected`
+- `cases_confirmed`
+- `deaths_all`
+- `deaths_probable`
+- `deaths_suspected`
+- `deaths_confirmed`
+- `basic_reproductive_number` 
+
+That's about it. The whole thing is designed to be extremely simple by building maximally on existing standards and specification.
 
 ## Quick API overview <a name='quick-examples'></a>
 Since the main envisioned use case for this specification is for the definition of APIs for Web services, here is a cut down example of what a Outbreak Time Series API JSON document would look like:

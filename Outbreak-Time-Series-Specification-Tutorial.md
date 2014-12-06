@@ -14,6 +14,8 @@ The top level of the Outbreak Time Series Specification model (besides the metad
 
 That's about it. The whole thing is designed to be extremely simple by building maximally on existing standards and specification.
 
+Using that basic model, things like the common bullseye can be derived. Usually the bullseye (two concentric circles) is for weekly reports and it shows the total cases for a `location` as a circle and there is an inner circle for cases in the last 21 days (the 3 most recent time_intervals). This is a nice way of showing whether or not things are heading in the right direction.
+
 ## Quick API overview <a name='quick-examples'></a>
 Since the main envisioned use case for this specification is for the definition of APIs for Web services, here is a cut down example of what a Outbreak Time Series API JSON document would look like:
 ```JavaScript

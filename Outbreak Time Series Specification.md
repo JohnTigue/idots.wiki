@@ -9,7 +9,7 @@ For further overview information, see [[Outbreak Time Series Specification Overv
 - [Referenced standards](#referenced-standards)
 - [Abstract data model](#abstract-data-model)
   - [`metadata`](#metadata)
-  - [`time_series`](#time-series)
+  - [`time_series`](#time_series)
     - [`location`](#locations)
       - [`population`](#populations)
         - [population attributes](#attributes)

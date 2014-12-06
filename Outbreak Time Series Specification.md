@@ -59,6 +59,7 @@ Contact tracing is out of scope. This spec does not address contact listing and 
 - **Name this properly** [OGC CRS URNs](http://www.opengeospatial.org/ogcna)
 - [RFC 2119: Key words for use in RFCs to Indicate Requirement Levels](https://www.ietf.org/rfc/rfc2119.txt)
 - [RFC 4180: Common Format and MIME Type for Comma-Separated Values (CSV) Files](http://tools.ietf.org/html/rfc4180)
+- [RFC 7158: The JavaScript Object Notation (JSON) Data Interchange Format](http://tools.ietf.org/html/rfc7158)
 - [RFC 4627: The application/json Media Type for JavaScript Object Notation (JSON)](http://www.ietf.org/rfc/rfc4627.txt)
 - [The GeoJSON Format Specification](http://geojson.org/geojson-spec.html)
 - [#HXL](http://hxlstandard.org/) and its [standard dictionary](http://hxlstandard.org/standard/dictionary/)  

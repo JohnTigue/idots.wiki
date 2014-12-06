@@ -91,7 +91,7 @@ In some cases this information will be shown to end users, in titles and graph k
 Andrej Verity @andrejverity · Nov 7
 >licencing of CODs much trickier than most imagine - it is often mashed together from multiple sources with own licences #iccmnyc
 
-### outbreak_time_series<a name='outbreak-time-series'></a>
+### `time_series` <a name='time_series'></a>
 http://en.wikipedia.org/wiki/Time_series
 - time interval (full start and end time of time series)
 - time series

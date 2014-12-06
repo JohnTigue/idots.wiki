@@ -1,9 +1,6 @@
 `outbreak_time_series_reader`'s main purpose is to read data conforming to the [[Outbreak Time Series Specification]]. It can read all three serializations defined in that spec. 
 
-`outbreak_time_series_reader` is a JavaScript module which works with:
-- Web browsers (stand alone)
-- AngularJS
-- node.js 
+This document describe how to code with `outbreak_time_series_reader` and its API. If you are interested in issues related to the raw JSON, check out [[Outbreak Time Series Specification Tutorial]].
 
 ## Table of Contents
 - [Introduction](#introduction)
@@ -14,6 +11,11 @@
 - [Examples](#examples)
 
 ## Introduction <a name='introduction'></a>
+`outbreak_time_series_reader` is a JavaScript module which works with:
+- Web browsers (stand alone)
+- AngularJS
+- node.js 
+
 The main reason to use `outbreak_time_series_reader` rather than just directly ripping up the data through [the JSON object](https://es5.github.io/x15.12.html) is that you get an easy to use model of the data that you can dot into yet the data might have come from any 3 of the serializations defined in [[Outbreak Time Series Specification]]: JSON, XML, and CSV 
 
 Do not underestimate CSV in the browser context; the are significant use cases where info is exported from spreadsheets to CSV. So, if you code up an outbreak visualization in a browser primarily for a data-in-JSON context but you code against `outbreak_time_series_reader`, then folks who know how to export data from a spreadsheet program to CSV will be able to reuse your code without modification.

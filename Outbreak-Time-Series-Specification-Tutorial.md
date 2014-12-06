@@ -1,4 +1,4 @@
-This is an informal introduction to [[Outbreak Time Series Specification]] which will also be referred to in this document as "The Spec". This is the page to read to wrap your head around The Spec.
+This is an informal introduction to [[Outbreak Time Series Specification]] which will also be referred to in this document as "The Spec". This is the page to read in order to wrap your head around The Spec.
 
 # Table of contents
 - [Introduction](#introduction)

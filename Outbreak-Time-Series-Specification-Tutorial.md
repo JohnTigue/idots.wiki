@@ -1,9 +1,11 @@
 ## Mental model
-An Outbreak Time Series Specification conformant document can be thought of as a GeoJSON movie, where each frame (read: a GeoJSON object) enumerates the new cases, deaths, etcetera of a single interval of time. 
+The Outbreak Time Series Specification describes an abstract model for epidemiological outbreak data. It also defines three specific serialization of the model: in JSON, CSV, and XML
+ 
+Coming from a JSON perspective, an Outbreak Time Series Specification conformant document can be thought of as a GeoJSON movie, where each frame (read: a GeoJSON object) enumerates the new cases, deaths, etcetera of a single interval of time. Although there is no CSV or XML equivalent to GeoJSON, the CSV and XML serializations map one-to-one to the JSON model.
 
-The top level of the Outbreak Time Series Specification model (besides the metadata) is a time series: a sequence of time_intervals. Each time_interval is GoeJSON object (I am simplifying here but the GeoJSON spec is completely respected, not modified). The GeoJSON spec has an extensibility mechanism build in, the `properties` member -- the contents of which can be any JSON object, including hierarchical information. 
+Ignoring metadata, for sake of discussion, the core top level of the Outbreak Time Series Specification model is a time series: a sequence (read: a JSON array) of time_intervals. Each time_interval is basically a GoeJSON object (I am simplifying here yet nonetheless the GeoJSON spec is completely respected, not modified nor "embraced and extended"). The GeoJSON spec does have an extensibility mechanism build in, the `properties` member -- the contents of which can be any JSON object, including hierarchical information. 
 
-Outbreak Time Series Specification builds on the GeoJSON spec by defining a model for data within the `properties`. Specifically, an array of (sub)-`population`s is the value of `properties`. Each `population` has attributes such as: 
+Outbreak Time Series Specification builds within the GeoJSON spec by defining a model for data within the `properties`. Specifically, an array of (sub)-`population`s is the value of `properties`. Each `population` has attributes such as: 
 - `cases_all`
 - `cases_probable`
 - `cases_suspected`
@@ -14,9 +16,9 @@ Outbreak Time Series Specification builds on the GeoJSON spec by defining a mode
 - `deaths_confirmed`
 - `basic_reproductive_number` 
 
-That's about it. The whole thing is designed to be extremely simple by building maximally on existing standards and specification.
+That's about it. It is that simple. The whole Outbreak Time Series Specification is designed to be extremely simple by building maximally on existing standards and specifications to describe an interchange format for serialized information describing the high level numbers of an epidemiological outbreak.
 
-Using that basic model, things like the common bullseye can be derived. Usually the bullseye (two concentric circles) is for weekly reports and it shows the total cases for a `location` as a circle and there is an inner circle for cases in the last 21 days (the 3 most recent time_intervals). This is a nice way of showing whether or not things are heading in the right direction.
+Using that basic model, things like the commonly seen bulls-eye plots can be derived. Usually a bulls-eye plot consists of a map with locations having bulls-eyes plotted on them, where the bulls-eye is two concentric circles. These are commonly used in reports based on weekly time intervals. A bulls-eye will show the total cases for a `location` as a circle with radius proportionate to the total number of cases (or deaths) as well as an inner concentric circle for cases (or deaths) new within the last 21 days (i.e. the total for the 3 most recent time_intervals which are weeks; 3 x 7 = 21). This is a useful visualization to indicate whether or not things are heading in the right direction.
 
 ## Quick API overview <a name='quick-examples'></a>
 Since the main envisioned use case for this specification is for the definition of APIs for Web services, here is a cut down example of what a Outbreak Time Series API JSON document would look like:

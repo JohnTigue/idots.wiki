@@ -1,4 +1,4 @@
-Outbreak Time Series Specification describes a model for epidemiological outbreak data. The core of the specification is a simple abstract model for which specific serializations in JSON, CSV, and XML are defined. The abstract model allows for a one-to-one mapping between the JSON, CSV, and XML serializations.
+This Outbreak Time Series Specification describes a model for epidemiological outbreak data. The core of the specification is a simple abstract model and in turn specific serializations of the abstract model in JSON, CSV, and XML. The abstract model allows for a one-to-one mapping between the JSON, CSV, and XML serializations.
 
 For further overview information, see [[Outbreak Time Series Specification Overview]].
 

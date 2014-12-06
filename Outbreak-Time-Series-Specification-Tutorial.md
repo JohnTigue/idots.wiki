@@ -1,3 +1,6 @@
+## Mental model
+A Outbreak Time Series Specification conformant document can be thought of as a GeoJSON movie. 
+
 ## Quick API overview <a name='quick-examples'></a>
 Since the main envisioned use case for this specification is for the definition of APIs for Web services, here is a cut down example of what a Outbreak Time Series API JSON document would look like:
 ```JavaScript

@@ -1,4 +1,14 @@
-## Mental model
+This is an informal introduction to [[Outbreak Time Series Specification]] which will also be referred to in this document as "The Spec". This is the page to read to wrap your head around The Spec.
+
+The Spec is a formal document meant to precisely define an outbreak time series data interchange format. Formal language should be as terse as possibly thereby reducing the possibility of errors. That is a good thing but it certainly does not make for good introductory reading. That is the job of this document.
+
+# Table of contents
+- [Mental model](#mental_model)
+- [Bulls-eye plots](#bulls_eye_plots)
+- [](#)
+- [](#)
+
+## Mental model <a name='mental_model'></a>
 The [[Outbreak Time Series Specification]] describes an abstract model for epidemiological outbreak data. The model is mapped to 3 serializations: JSON, CSV, and XML.
  
 Looking at the model from a JSON perspective, an Outbreak Time Series Specification conformant document can be thought of as a GeoJSON movie, where each frame (read: a GeoJSON object) enumerates the new cases, deaths, etcetera of a single interval of time. With this conceptual model, [the New York Times ebola visualization](http://www.nytimes.com/interactive/2014/07/31/world/africa/ebola-virus-outbreak-qa.html) can be seen as a mechanism to step through the movie frame by frame, although their internal JSON data is not explicitly structured this way.
@@ -20,6 +30,7 @@ Outbreak Time Series Specification builds within the GeoJSON spec by defining a 
 
 That's about it. It is that simple. The whole Outbreak Time Series Specification is designed to be extremely simple by building maximally on existing standards and specifications to describe an interchange format for serialized information describing the high level numbers of an epidemiological outbreak.
 
+## Bulls-eye plots <a name='bulls_eye_plots'></a>
 Using that basic model, things like the commonly seen bulls-eye plots can be derived. Usually a bulls-eye plot consists of a map with locations having bulls-eyes plotted on them, where the bulls-eye is two concentric circles. These are commonly used in reports based on weekly time intervals. A bulls-eye will show the total cases for a `location` as a circle with radius proportionate to the total number of cases (or deaths) as well as an inner concentric circle for cases (or deaths) new within the last 21 days (i.e. the total for the 3 most recent time_intervals which are weeks; 3 x 7 = 21). This is a useful visualization to indicate whether or not things are heading in the right direction.
 
 ## Quick API overview <a name='quick-examples'></a>

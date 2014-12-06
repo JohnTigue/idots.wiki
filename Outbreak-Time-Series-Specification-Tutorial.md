@@ -57,8 +57,8 @@ name = "2014 Ebola Outbreak in West Africa Time Series, sub-national",
 source = "foobar",
 period = "2014-05-01T00:00:00Z/2015-05-07T23:59:59Z",
 periodicity ="P7D",
-locations = [ {id: "", lat_long: { x, y} }, ... ],
-populations = [ "adults", "healthcare works", ... ]
+locations = [{id: "baz", lat_long: [20.1, 59.5] }, { id: "qux", lat_long: [20.5, 59.9] }, ... ],
+populations = ["all", "healthcare works"]
 }
 ```
 `period` is an [ISO8601 time interval](http://en.wikipedia.org/wiki/ISO_8601#Time_intervals). `periodicity` is an [ISO8601 period](http://en.wikipedia.org/wiki/ISO_8601#Durations), for example `P7D` means weekly.

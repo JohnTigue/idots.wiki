@@ -105,12 +105,14 @@ An `time_series` is a sequence of of `time_interval`s. Each `time_interval` peri
 
 **How does GeoJSON say: one data point, the world. i.e global report #s?**
 
-Seemingly GeoJSON CRSs can be used to point to all 3 types of locations (state/statiod ID, point, and treatment facility ID):   
+Seemingly GeoJSON CRSs can be used to point to both types of locations (country and maybe subdivision code, point):   
 http://geojson.org/geojson-spec.html#coordinate-reference-system-objects  
 This belief is supported by the following conversation:  
 http://gis.stackexchange.com/questions/15953/whats-up-with-the-geojson-spec-and-crs-as-a-irm
 
 Note how treatment centers is available as geoJSON; clearly that is how to mark this up in JSON.
+
+Points can represent cities and treatment centers. They can have UI label in the properties.
 
 Location information can be specified in two ways by name or by coordinates [longitude, latitude]
 - By name

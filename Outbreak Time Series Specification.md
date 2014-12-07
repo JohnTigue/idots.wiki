@@ -57,6 +57,7 @@ Contact tracing is out of scope. This spec does not address contact listing and 
 
 ## Referenced standards<a name='#referenced-standards'></a>
 - **Name this properly** [OGC CRS URNs](http://www.opengeospatial.org/ogcna)
+- [ISO 3166: Country Codes](http://www.iso.org/iso/country_codes.htm) "ISO 3166 is the International Standard for country codes and codes for their subdivisions."
 - [RFC 2119: Key words for use in RFCs to Indicate Requirement Levels](https://www.ietf.org/rfc/rfc2119.txt)
 - [RFC 4180: Common Format and MIME Type for Comma-Separated Values (CSV) Files](http://tools.ietf.org/html/rfc4180)
 - [RFC 7158: The JavaScript Object Notation (JSON) Data Interchange Format](http://tools.ietf.org/html/rfc7158)
@@ -113,9 +114,10 @@ Note how treatment centers is available as geoJSON; clearly that is how to mark 
 Location information can be specified in two ways by name or by coordinates [longitude, latitude]
 - By name
   - [ISO 3166](http://en.wikipedia.org/wiki/ISO_3166) specifically ISO 3166-1 and ISO 3166-2.
+    - ISO 3166 country codes 
+    - ISO 3166 "codes for subdivisions are represented as the alpha-2 code for the country, followed by up to three characters."
   - [GADM database of Global Administrative Areas](http://www.gadm.org/)
-- By geo
-  - [X, Y]
+- By geospatial coordinates [ long, lat ]
 
 ### Populations <a name='populations' ></a>
 Example sub-populations: `male`/`female`, `<10yo`/`10yo+`, `heath_care_workers`, etc. Clearly these names are values and there is a list of know values/tags to use.

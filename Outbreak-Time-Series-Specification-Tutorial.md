@@ -15,11 +15,14 @@ Since the main envisioned use case for The Spec is the definition of APIs for We
 Making a distinction between The Spec and an API might seem unnecessary but The Spec has other uses besides only Web service RESTful APIs. For example, the XML schema can be used to namespace the abstract model into an Atom feed. Nonetheless, for this document the distinction between The Spec and an API is not necessary and the two will be used interchangeably.
 
 ## Mental model <a name='mental_model'></a>
-The [[Outbreak Time Series Specification]] describes an abstract model for epidemiological outbreak data. The model is mapped to 3 serializations: JSON, CSV, and XML.
+The [[Outbreak Time Series Specification]] describes an abstract model for epidemiological outbreak data. The model is mapped to 3 serializations: JSON, CSV, and XML. In order to simplify the discussion let us just focus on the JSON for now.
  
-Looking at the model from a JSON perspective, an Outbreak Time Series Specification conformant document can be thought of as a GeoJSON movie, where each frame (read: a GeoJSON object) enumerates the new cases, deaths, etcetera of a single interval of time. 
+Looking at the model from a JSON perspective, **an Outbreak Time Series Specification conformant document can be thought of as a GeoJSON movie**, where each frame (read: a GeoJSON object) enumerates the new cases, deaths, etcetera of a single interval of time. 
 
-Here is an example of one of those "frames." It is simply a GeoJSON doc on GitHub. Hover over a marker and you will see for that location the cases and deaths data for one particular week (outbreak data is usually tabulated weekly). By itself it is not as interesting as a time series (being just one interval of a series) but is something and it a standard GeoJSON object. An Outbreak Time Series Spec comformant doc essentially just has an array of such interval frames, plus some metadata describing what the frames represent. Taken together the frames provide the information for an outbreak time series.
+Here is an example of one of those "frames." It is simply a GeoJSON doc on GitHub. Hover over a marker and you will see for that location the cases and deaths data for one particular week (outbreak data is usually tabulated weekly). By itself it is not as interesting as a time series (being just one interval of a series) but is something and it a standard GeoJSON object. An Outbreak Time Series Spec comformant doc essentially just has an array of such interval frames, plus some metadata describing what the frames represent. Taken together the frames provide the information for an outbreak time series. 
+
+**Note**: this example is simply to illustrate the core model -- things are _slightly_ more complicated; for example, in a real Outbreak Time Series Spec comformant document the cases-and-deaths data is broken out into sub-populations for a location, but that wouldn't show up in the GitHub viewer.
+
 
 Using this conceptual model, [the New York Times ebola visualization](http://www.nytimes.com/interactive/2014/07/31/world/africa/ebola-virus-outbreak-qa.html) can be seen as a mechanism to step through the movie frame by frame, although that viz's internal JSON data is not explicitly structured in this "GeoJSON movie" fashion.
 

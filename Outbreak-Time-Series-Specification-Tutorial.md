@@ -17,7 +17,7 @@ Making a distinction between The Spec and an API might seem unnecessary but The 
 ## Mental model <a name='mental_model'></a>
 The [[Outbreak Time Series Specification]] describes an abstract model for epidemiological outbreak data. The model is mapped to 3 serializations: JSON, CSV, and XML. In order to simplify the discussion let us just focus on the JSON for now.
  
-Looking at the model from a JSON perspective, **an Outbreak Time Series Specification conformant document can be thought of as a GeoJSON movie**, where each frame (read: a GeoJSON object) enumerates the new cases, deaths, etcetera of a single interval of time. 
+Looking at the model from a JSON perspective, **an Outbreak Time Series Specification conformant document can be thought of as a GeoJSON movie**, where each frame (read: a GeoJSON object) enumerates the new cases, deaths, etcetera of a single interval of time for multiple locations and sub-populations.
 
 Here is an example of one of those "frames." It is simply a GeoJSON doc on GitHub. Hover over a marker and you will see for that location the cases and deaths data for one particular week (outbreak data is usually tabulated weekly). By itself it is not as interesting as a time series (being just one interval of a series) but is something and it a standard GeoJSON object. An Outbreak Time Series Spec comformant doc essentially just has an array of such interval frames, plus some metadata describing what the frames represent. Taken together the frames provide the information for an outbreak time series. 
 

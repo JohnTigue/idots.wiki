@@ -64,6 +64,7 @@ Contact tracing is out of scope. This spec does not address contact listing and 
 - [RFC 4627: The application/json Media Type for JavaScript Object Notation (JSON)](http://www.ietf.org/rfc/rfc4627.txt)
 - [The GeoJSON Format Specification](http://geojson.org/geojson-spec.html)
 - [#HXL](http://hxlstandard.org/) and its [standard dictionary](http://hxlstandard.org/standard/dictionary/)  
+- [RFC 5141: A Uniform Resource Name (URN) Namespace for the International Organization for Standardization (ISO)](https://tools.ietf.org/html/rfc5141)
 
 ## Terminology <a name='terminology'></a>
 #### Resource

@@ -19,9 +19,9 @@ The [[Outbreak Time Series Specification]] describes an abstract model for epide
  
 Looking at the model from a JSON perspective, an Outbreak Time Series Specification conformant document can be thought of as a GeoJSON movie, where each frame (read: a GeoJSON object) enumerates the new cases, deaths, etcetera of a single interval of time. 
 
-Here is an example of one of those "frames." It is simply a GeoJSON doc on GitHub. Hover over a point and you can see the cases and deaths data for the week of 0987-98-98. An OTSS doc simply has an array of such frames, plus some metadata describing what the frames represent.
+Here is an example of one of those "frames." It is simply a GeoJSON doc on GitHub. Hover over a point and you can see the cases and deaths data for the week of 0987-98-98. By itself it is not as interesting as a time series (being just one interval of a series) but is something and it a standard GeoJSON object. An Outbreak Time Series Spec comformant doc essentially just has an array of such interval frames, plus some metadata describing what the frames represent. Taken together the frames provide the information for an outbreak time series.
 
-Using this conceptual model, [the New York Times ebola visualization](http://www.nytimes.com/interactive/2014/07/31/world/africa/ebola-virus-outbreak-qa.html) can be seen as a mechanism to step through the movie frame by frame, although their internal JSON data is not explicitly structured this way.
+Using this conceptual model, [the New York Times ebola visualization](http://www.nytimes.com/interactive/2014/07/31/world/africa/ebola-virus-outbreak-qa.html) can be seen as a mechanism to step through the movie frame by frame, although that viz's internal JSON data is not explicitly structured in this "GeoJSON movie" fashion.
 
 Although there is no CSV or XML equivalent to GeoJSON, the CSV and XML serializations map one-to-one to the JSON model.
 

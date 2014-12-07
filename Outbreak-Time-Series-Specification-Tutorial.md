@@ -43,6 +43,7 @@ Outbreak Time Series Specification builds within the GeoJSON spec by defining a 
 
 That's about it. It is that simple. The whole Outbreak Time Series Specification is designed to be extremely simple by building maximally on existing standards and specifications to describe an interchange format for serialized information describing the high level numbers of an epidemiological outbreak.
 
+## Benefits of this model
 The benefits of this design include:
 - Existing code can ignore the root and dot into a specific GeoJSON frame and render it.
 - Same for testing.

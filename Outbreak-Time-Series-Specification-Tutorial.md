@@ -41,10 +41,10 @@ Outbreak Time Series Specification builds within the GeoJSON spec by defining a 
 That's about it. It is that simple. The whole Outbreak Time Series Specification is designed to be extremely simple by building maximally on existing standards and specifications to describe an interchange format for serialized information describing the high level numbers of an epidemiological outbreak.
 
 The benefits of this design include:
-- Code can dot into a specific GeoJSON frame and render it.
+- Existing code can ignore the root and dot into a specific GeoJSON frame and render it.
 - Same for testing.
-- Less work writing spec with novel, unknown structure.
-- Better diffusion of innovation as folks quickly grasp what is going on.
+- Less work writing spec with novel, unknown structures.
+- Better diffusion of innovation as folks can quickly grasp what is going on.
  
 ## Bulls-eye plots <a name='bulls_eye_plots'></a>
 Using that basic model, things like the commonly seen bulls-eye plots can be derived. Usually a bulls-eye plot consists of a map with locations having bulls-eyes plotted on them, where the bulls-eye is two concentric circles. These are commonly used in reports based on weekly time intervals. A bulls-eye will show the total cases for a `location` as a circle with radius proportionate to the total number of cases (or deaths) as well as an inner concentric circle for cases (or deaths) new within the last 21 days (i.e. the total for the 3 most recent time_intervals which are weeks; 3 x 7 = 21). This is a useful visualization to indicate whether or not things are heading in the right direction.

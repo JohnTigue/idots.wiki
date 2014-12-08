@@ -19,14 +19,14 @@ This project is in the public domain
 ## Motivation
 For motivational illustrations for what this project is all about check out [[Motivation]].
 
+These tools were initially developed for the 2014 Ebola Outbreak in West Africa. As such they are specifically designed to work in situations where connectivity to the Internet is limited or intermittent. This is actually one of the features that sharply differentiates this project from other excellent visualizations tools, which all require a connection to dynamic Web servers. Another distinguishing feature is the intended scope of this project which is nothing less than modernizing the global infrastructure for monitoring epidemiological outbreaks, Internet style without the need for a centralized authority.
+
 ## Users
 Potential users of **EbolaMapper** include:
 - News organizations large and small
 - Governments large and small
 - NGOs who need highly engaging tools with which to promote their causes
 - Local individuals: (this is the one near and dear to my heart) those special individuals on the ground in the heat of things who get things started all by their lonesome. In this context, that would be someone realizing there is trouble afoot and they want to get the word out.
-
-Note: these tools were initially developed for the West Africa Ebola Outbreak of 2014. As such they are specifically designed to work in situations where connectivity to the Internet is limited, which is actually one of the features that sharply differentiates this project from other excellent visualizations tools which all require a connection to dynamic Web servers.
 
 ## Goals
 **EbolaMapper** is the proof-of-concept, front-end, Web browser-based, white label widget for [single page apps](http://en.wikipedia.org/wiki/Single-page_application) (optionally iframe embeddable) that can read and visualize outbreak data found on the Web. 

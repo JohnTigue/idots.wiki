@@ -19,7 +19,7 @@ This project is in the public domain
 ## Motivation
 For motivational illustrations for what this project is all about check out [[Motivation]].
 
-These tools were initially developed for the 2014 Ebola Outbreak in West Africa. As such they are specifically designed to work in situations where connectivity to the Internet is limited or intermittent. This is actually one of the features that sharply differentiates this project from other excellent visualizations tools, which all require a connection to dynamic Web servers. Another distinguishing feature is the intended scope of this project which is nothing less than modernizing the global infrastructure for monitoring epidemiological outbreaks, Internet style without the need for a centralized authority.
+These tools were initially developed during the 2014 Ebola Outbreak in West Africa. As such they are specifically designed to work in situations where connectivity to the Internet is limited or intermittent. This is actually one of the features that sharply differentiates this project from other excellent visualizations tools, which all require a connection to dynamic Web servers. Another distinguishing feature is the intended scope of this project which is nothing less than modernizing the global infrastructure for monitoring epidemiological outbreaks, Internet style without the need for a centralized authority.
 
 ## Users
 Potential users of **EbolaMapper** include:

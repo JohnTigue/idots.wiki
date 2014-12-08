@@ -9,7 +9,12 @@ The most distinguishing core feature though is the intended scope of this projec
 
 The project has been mindfully designed with an eye for multiple use, that is there is nothing Ebola 2014 specific under the hood. As such the software will be at the ready for the next outbreak which will happen within three or four year (according to folks who know about such things). Hopefully this will help accelerate the crisis response next time.
 
+## Orientation 
 A good non-technical summary of how this project started and its status in December 2014 is the [[AODG Report 1 from John Tigue]].
+
+To learn more about the Outbreak Time Series Specification, start with the [[Outbreak Time Series Specification Overview]].
+
+If you want to get right to coding against some outbreak data, there is JavaScript code to help in the [[outbreak_time_series_reader module]].
 
 <!--
 # Uses

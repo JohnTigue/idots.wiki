@@ -1,11 +1,13 @@
 This is the start page of the wiki for the **EbolaMapper** project. 
 
 ## Introduction
-**EbolaMapper** is a collection of open source Web page widgets, mobile apps, and related tools for visualizing epidemiological outbreaks, including the 2014 Ebola Outbreak in West Africa. 
+The first mental impression **EbolaMapper** makes is that it is a collection of open source Web page widgets, mobile Cordova (aka PhoneGap) apps, and related tools for visualizing epidemiological outbreaks, including the 2014 Ebola Outbreak in West Africa. 
 
 Arguably more important than pretty visualizations, this project also defines the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]], a simple spec for expressing outbreak timelines through APIs over the Web, as well as over other network protocols such as email or file systems.
 
-The project has been mindfully designed with an eye for multiple use, that is there is nothing ebola specific under the hood. As such the software will be at the ready for the next outbreak which will happen within three or four year (according to folks who know about such things). Hopefully this will help accelerate the crisis response next time.
+The most distinguishing core feature though is the intended scope of this project which is nothing less than modernizing the global infrastructure for monitoring epidemiological outbreaks, Internet style without the need for a centralized authority.
+
+The project has been mindfully designed with an eye for multiple use, that is there is nothing Ebola 2014 specific under the hood. As such the software will be at the ready for the next outbreak which will happen within three or four year (according to folks who know about such things). Hopefully this will help accelerate the crisis response next time.
 
 A good non-technical summary of how this project started and its status in December 2014 is the [[AODG Report 1 from John Tigue]].
 
@@ -24,7 +26,7 @@ This project is in the public domain
 ## Motivation
 For motivational illustrations for what this project is all about check out [[Motivation]].
 
-These tools were initially developed during the 2014 Ebola Outbreak in West Africa. As such they are specifically designed to work in situations where connectivity to the Internet is limited or intermittent. This is actually one of the features that sharply differentiates this project from other excellent visualizations tools, which all require a connection to dynamic Web servers. Another distinguishing feature is the intended scope of this project which is nothing less than modernizing the global infrastructure for monitoring epidemiological outbreaks, Internet style without the need for a centralized authority.
+These tools were initially developed during the 2014 Ebola Outbreak in West Africa. As such they are specifically designed to work in situations where connectivity to the Internet is limited or intermittent. This is actually one of the features that sharply differentiates this project from other excellent visualizations tools, which all require a connection to dynamic Web servers. 
 
 ## Users
 Potential users of **EbolaMapper** include:

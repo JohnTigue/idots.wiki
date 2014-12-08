@@ -1,6 +1,6 @@
 This is the wiki for the **EbolaMapper** project. **EbolaMapper** is a collection of open source Web page widgets, mobile apps, and related tools for visualizing epidemiological outbreaks, including the 2014 Ebola Outbreak in West Africa. 
 
-This project also defines the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]], simple spec for expressing outbreak timelines through APIs over the Web, as well as over other network protocols such as email or file systems.
+This project also defines the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]], a simple spec for expressing outbreak timelines through APIs over the Web, as well as over other network protocols such as email or file systems.
 
 The project has been mindfully designed with an eye for multiple use, that is there is nothing ebola specific under the hood. As such the software will be at the ready for the next outbreak which will happen within three or four year (according to folks who know about such things). Hopefully this will help accelerate the crisis response next time.
 

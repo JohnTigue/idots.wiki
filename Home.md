@@ -16,6 +16,8 @@ To learn more about the Outbreak Time Series Specification, start with the [[Out
 
 If you want to get right to coding against some outbreak data, there is JavaScript code to help in the [[outbreak_time_series_reader module]].
 
+If JavaScript is not your thing and you really just want raw data over HTTP, then [GOMNO](http://gomno.org) has data feeds of current and archival outbreaks.
+ 
 <!--
 # Uses
 - Deploy to your Web site   

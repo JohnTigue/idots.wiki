@@ -12,6 +12,8 @@ The project has been mindfully designed with an eye for multiple use, that is th
 ## Orientation 
 A good non-technical summary of how this project started and its status in December 2014 is the [[AODG Report 1 from John Tigue]].
 
+A highly visual [[Gallery of Ebola Visualizations Found Across the Web]] is maintained in this wiki.
+
 To learn more about the Outbreak Time Series Specification, start with the [[Outbreak Time Series Specification Overview]].
 
 If you want to get right to coding against some outbreak data, there is JavaScript code to help in the [[outbreak_time_series_reader module]].

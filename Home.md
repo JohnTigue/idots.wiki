@@ -2,7 +2,7 @@ This is the start page of the wiki for the **EbolaMapper** project.
 
 ## Table of Contents
 - [Introduction](#)
-- [Status and short term road map](#status)
+- [Status, schedule, and road map](#status)
 - [Orientation](#orientation)
 - [Motivation](#motivation)
 - [Users](#users)
@@ -20,7 +20,7 @@ Note that the scope of the project is intentionally limited to **population leve
 
 The project has been mindfully designed with an eye for multiple use, that is there is nothing Ebola 2014 specific under the hood. As such the software will be at the ready for the next outbreak which will happen within three or four year (according to folks who know about such things). Hopefully this will help accelerate the crisis response next time.
 
-## Status and short term road map <a name='status'></a>
+## Status, schedule, and road map <a name='status'></a>
 A lot of work has gone into this project but at this time (mid December 2014) actual software development has only recently started. For example, things like mobile apps are only in the planning stage (yet they are simply the packaging up of the "Web Components" via Cordova, so they are almost free corollaries of the main development effort).
 
 Currently (mid December 2014), the main development is on the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]], the low level code to read documents conformant to The Spec, trivial HTML visualizations of the data (barebones UI), and a site with Web services to supply the data (Milestone 1). Basic HTML5 offline-able (a poor man's mobile app) D3.js-based visualizations are next (Milestone 2). 

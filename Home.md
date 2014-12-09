@@ -5,7 +5,9 @@ The first mental impression **EbolaMapper** makes is that it is a collection of 
 
 Arguably more important than pretty visualizations, this project also defines the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]], a simple spec for expressing outbreak timelines through APIs over the Web, as well as over other network protocols such as email or file systems.
 
-The most distinguishing core feature though is the intended scope of this project which is nothing less than modernizing the global infrastructure for monitoring epidemiological outbreaks, Internet style without the need for a centralized authority.
+The most distinguishing core feature though is the intended scope of this project which is nothing less than modernizing the global infrastructure for monitoring epidemiological outbreaks, Internet style without the need for a centralized authority. 
+
+**Note** the scope of the project is intentionally limited to populations level information only; out of scope are issues like contact tracing or anything that involves the identity of individuals, even if anonymized.
 
 The project has been mindfully designed with an eye for multiple use, that is there is nothing Ebola 2014 specific under the hood. As such the software will be at the ready for the next outbreak which will happen within three or four year (according to folks who know about such things). Hopefully this will help accelerate the crisis response next time.
 

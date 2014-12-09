@@ -20,12 +20,17 @@ The [[Outbreak Time Series Specification]] describes an abstract model for epide
  
 Looking at the model from a JSON perspective, **an Outbreak Time Series Specification conformant document can be thought of as a GeoJSON movie**, where each frame (read: a GeoJSON object) enumerates the new cases, deaths, etcetera of a single interval of time for multiple locations and sub-populations.
 
-Here is an example of one of those "frames." It is simply a GeoJSON doc on GitHub. Hover over a marker and you will see for that location the cases and deaths data for one particular week (outbreak data is usually tabulated weekly). By itself it is not as interesting as a time series (being just one interval of a series) but is something and it a standard GeoJSON object. An Outbreak Time Series Spec comformant doc essentially just has an array of such interval frames, plus some metadata describing what the frames represent. Taken together the frames provide the information for an outbreak time series. 
+Here is an example of one of those "frames." It is simply a GeoJSON doc on GitHub. 
+
+https://github.com/benbalter/dc-maps/blob/master/embassies.geojson
+
+Hover over a marker and you will see for that location the cases and deaths data for one particular week (outbreak data is usually tabulated weekly). By itself it is not as interesting as a time series (being just one interval of a series) but is something and it a standard GeoJSON object. An Outbreak Time Series Spec comformant doc essentially just has an array of such interval frames, plus some metadata describing what the frames represent. Taken together the frames provide the information for an outbreak time series. 
+
+**Note**: this example is simply to illustrate the core model -- things are _slightly_ more complicated; for example, in a real Outbreak Time Series Spec comformant document the cases-and-deaths data is broken out into sub-populations for a location, but that wouldn't show up in the GitHub viewer. For example, here a real Spec conformant GeoJSON document (notice the properties view is not very helpful):
+
+https://github.com/benbalter/dc-maps/blob/master/embassies.geojson
 
 The Spec allows for the `time_interval` frames to either be references via URLs or to be directly embedded within the main document. GeoJSON only defines the structure of a GeoJSON object; it does not constrain the object's context therefore embedding a GeoJSON object(s) in another JSON blobject does not break conformance to that spec. In the case of `time_interval` frames being referenced via URL, those URLs can be directly fed to GeoJSON libraries for rendering. In the case of `time_interval` frames being directly embedded with a doc conformant to **The Spec** very significant efficiencies can be achieved, for example the `geometry`s can expressed once and then referenced by ID rather than being expressed in entirety every `time_interval` frame. In the later case the frames are still GeoJSON objects but no existing GeoJSON library will know what to do with the main doc nor with the `null` `geometry`s when referenced by ID.
-
-**Note**: this example is simply to illustrate the core model -- things are _slightly_ more complicated; for example, in a real Outbreak Time Series Spec comformant document the cases-and-deaths data is broken out into sub-populations for a location, but that wouldn't show up in the GitHub viewer.
-
 
 Using this conceptual model, [the New York Times ebola visualization](http://www.nytimes.com/interactive/2014/07/31/world/africa/ebola-virus-outbreak-qa.html) can be seen as a mechanism to step through the movie frame by frame, although that viz's internal JSON data is not explicitly structured in this "GeoJSON movie" fashion.
 

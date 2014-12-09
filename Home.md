@@ -7,9 +7,21 @@ Arguably more important than pretty visualizations, this project also defines th
 
 The most distinguishing core feature though is the intended scope of this project which is nothing less than modernizing the global infrastructure for monitoring epidemiological outbreaks, Internet style without the need for a centralized authority. 
 
-**Note** the scope of the project is intentionally limited to populations level information only; out of scope are issues like contact tracing or anything that involves the identity of individuals, even if anonymized.
+Note that the scope of the project is intentionally limited to **population level information only**; out of scope are issues like contact tracing, the use of private phone data, or anything that involves the identity of individuals, even if such information is anonymized.
 
 The project has been mindfully designed with an eye for multiple use, that is there is nothing Ebola 2014 specific under the hood. As such the software will be at the ready for the next outbreak which will happen within three or four year (according to folks who know about such things). Hopefully this will help accelerate the crisis response next time.
+
+## Status
+A lot of work has gone into this project but at this time (mid December 2014) actual software development has only recently started. For example, things like mobile apps are only in the planning stage (yet they are simply the packaging up of the "Web Components" via Cordova, so they are almost free corollaries of the main development effort).
+
+Currently (mid December 2014), the main development is on the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]], the low level code to read documents conformant to The Spec, trivial HTML visualizations of the data (barebones UI), and a site with Web services to supply the data (Milestone 1). Basic HTML5 offline-able (a poor man's mobile app) D3.js-based visualizations are next (Milestone 2). 
+
+**The goal is to have Milestone 2 completed by January 9th, 2015.** Specifically, that means a world class ebola dashboard running on gomno.org, which will also be the site serving [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]] data feeds of the 2014 Ebola Outbreak in West Africa. Proof of the architecture would include having the **EbolaMapper** dashboard white labeled at other sites. 
+
+Once the fundamentals outbreak monitoring are working in Web browsers, sufficient to be comparable to other existing ebola dashboards), the Cordova packaging of the "Web Components" into mobile apps is next (Milestone 3). At that point in time the the system's infrastructure will be minimally functional across multiple servers and multiple clients, and the dev build process will wired up such that development can be scaled and wide spread engagement with deploy targets can begin.
+
+For details on the status of work, the kanban is on HuBoard:
+https://huboard.com/JohnTigue/EbolaMapper/
 
 ## Orientation 
 A good non-technical summary of how this project started and its status in December 2014 is the [[AODG Report 1 from John Tigue]].

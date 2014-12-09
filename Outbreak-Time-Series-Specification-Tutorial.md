@@ -5,6 +5,7 @@ This is an informal introduction to [[Outbreak Time Series Specification]] which
 - [Mental model](#mental_model)
 - [Bulls-eye plots](#bulls_eye_plots)
 - [Quick API overview](#quick_api_overview)
+  - [Populations](#populations)
 - [CSV](#csv)
 
 ## Introduction <a name='introduction'></a>
@@ -97,6 +98,19 @@ locations_index: 29,
 populations: [ {}, {}, ...]
 }
 ```
+
+### Populations <a name='populations' ></a>
+A `population` is the highest resolution object in The Spec. **The Spec is intentionally designed to have nothing to do with individuals.**
+
+The usual case for a `population` is a sub-population i.e. a subset of the overall population. Example populations could be:
+- all
+- health care workers
+- males, females, children
+- etc.
+
+If there are no subsets of a population then the array of `populations` will have only one element, which can be labeled anything but nonetheless represents "all of the population." 
+
+Note that `population`s may not even be humans. For example, in the case of ebola there could be [a `population` of gorillas](http://www.pgafamilyfoundation.org/News/News-Articles/2014/12/Tracking-Ebola-in-Apes-Project-(1)).
 
 Each population looks like:
 ```JavaScript

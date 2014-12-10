@@ -154,7 +154,7 @@ So, essentially it returns a flat list in the form of:
 }
 ...
 ```
-That is, for each (country,day) two objects, one for deaths and one for cases.
+That is, for each (country,day) there are two objects, one for deaths and one for cases. There is only one date per week, so this is a weekly report.
 
 The server code that generates this data fetches is from scraperwiki.com:    
 https://github.com/OCHA-DAP/hdxviz-ebola-cases-total/blob/gh-pages/js/ebolaviz-services.js

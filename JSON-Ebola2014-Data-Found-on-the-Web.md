@@ -107,7 +107,37 @@ The data is fetched via HTTP POST. Here's the curl command for that:
 curl 'https://data.hdx.rwlabs.org/api/3/action/datastore_search_sql' --data $'%7B%22sql%22%3A%22SELECT%20%5C%22Indicator%5C%22%2C%20%5C%22Date%5C%22%2C%20%5C%22Country%5C%22%2C%20value%20FROM%20%5C%22f48a3cf9-110e-4892-bedf-d4c1d725a7d1%5C%22%20WHERE%20%5C%22Indicator%5C%22%3D\'Cumulative%20number%20of%20confirmed%2C%20probable%20and%20suspected%20Ebola%20deaths\'%20OR%20%5C%22Indicator%5C%22%3D\'Cumulative%20number%20of%20confirmed%2C%20probable%20and%20suspected%20Ebola%20cases\'%20ORDER%20BY%20%5C%22Date%5C%22%22%7D' 
 ```
 
-Which essentially returns a flat list in the form of:
+That can be run through Apache Spark to detect the schema:
+```
+>spark-shell       
+scala> :paste
+val aSqlContext = new org.apache.spark.sql.SQLContext( sc )
+val hdxData = aSqlContext.jsonFile( "hdx_ebola_dashboard_data.json" )
+hdxData.printSchema
+[Ctrl][D]
+root
+ |-- help: string (nullable = true)
+ |-- result: struct (nullable = true)
+ |    |-- fields: array (nullable = true)
+ |    |    |-- element: struct (containsNull = false)
+ |    |    |    |-- id: string (nullable = true)
+ |    |    |    |-- type: string (nullable = true)
+ |    |-- records: array (nullable = true)
+ |    |    |-- element: struct (containsNull = false)
+ |    |    |    |-- Country: string (nullable = true)
+ |    |    |    |-- Date: string (nullable = true)
+ |    |    |    |-- Indicator: string (nullable = true)
+ |    |    |    |-- value: double (nullable = true)
+ |    |-- sql: string (nullable = true)
+ |-- success: boolean (nullable = true)
+
+```
+Where Indicator will be either:
+- `"Cumulative number of confirmed, probable and suspected Ebola cases"`
+- `"Cumulative number of confirmed, probable and suspected Ebola deaths"`
+
+
+So, essentially it returns a flat list in the form of:
 ```
 
 {

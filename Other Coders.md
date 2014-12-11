@@ -3,9 +3,9 @@ There are other software developers working in this space. This page lists, alph
 ## Table of Contents
 - [Luis Capelo](#luis-capelo)
 - [Simon Johnson](#simon-johnson)
-- [Caitlin Rivers](#caitlin-river)
+- [Caitlin Rivers](#caitlin-rivers)
 
-## Luis Capelo
+## Luis Capelo <a name='luis-capela'></a>
 Github: [luiscape](https://github.com/luiscape)  
 Homepage: http://www.luiscapelo.info/  
 Organization: [UN Office for the Coordination of Humanitarian Affairs (OCHA)](http://www.unocha.org/)  
@@ -15,7 +15,7 @@ Seems like he has been working on ebola mapping starting in 2014-08, and many of
 
 See [[HDX Repository]] for more on his work.
 
-## Simon Johnson
+## Simon Johnson <a name='simon-johnson'></a>
 Github: [SimonbJohnson](https://github.com/SimonbJohnson)  
 Home page: https://simonbjohnson.github.io/  
 Twitter: https://twitter.com/Simon_B_Johnson  
@@ -31,7 +31,7 @@ He cranked out high level dashboard which he maintains with fresh data:
 - its github: https://github.com/SimonbJohnson/Ebola_Dashboard/tree/gh-pages
 
 
-## Caitlin Rivers
+## Caitlin Rivers <a name='caitlin-rivers'></a>
 Github: [cmrivers](https://github.com/cmrivers/)  
 Home page: http://www.caitlinrivers.com/  
 Twitter: [@cmyeaton](https://twitter.com/cmyeaton)  

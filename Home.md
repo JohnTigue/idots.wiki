@@ -10,13 +10,15 @@ This is the start page of the wiki for the **EbolaMapper** project.
 - [How you can help](how-you-can-help)
 
 ## Introduction
-The first mental impression **EbolaMapper** makes is that it is a collection of open source Web page widgets (a.k.a. "Web Components"), mobile apps (via Cordova, a.k.a. PhoneGap), and related tools for visualizing epidemiological outbreaks, including the 2014 Ebola Outbreak in West Africa. 
+The first mental impression **EbolaMapper** may make is that it is a collection of open source Web page widgets (a.k.a. "Web Components"), mobile apps (the "Web Components" packaged via Cordova, a.k.a. PhoneGap), and related tools for visualizing epidemiological outbreaks, including the 2014 Ebola Outbreak in West Africa. 
 
 Arguably more important than pretty visualizations, this project also defines the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]], a simple spec for expressing outbreak timelines through APIs over the Web, as well as over other network protocols such as email or file systems.
 
-The most distinguishing core feature though is the intended scope of this project which is nothing less than modernizing the global infrastructure for monitoring epidemiological outbreaks, Internet style without the need for a centralized authority. 
+Together the visualization tools and the data spec can be deployed over non-exotic Web and Internet infrastructure technologies to create a global outbreak monitoring network for monitoring epidemiological outbreaks, Internet style without the architectural weakness of a centralized authority such that the network can continue to work in times of extreme crisis.
 
-Note that the scope of the project is intentionally limited to **population level information only**; out of scope are issues like contact tracing, the use of private phone data, or anything that involves the identity of individuals, even if such information is anonymized. Nor is this project about fulfilling roles like what [Oxford's SEEG](http://seeg.zoo.ox.ac.uk/who-cc-in-geospatial-disease-modelling) is becoming. SEEG closely collaborates with the WHO and has private agreements with multiple governments to centralize potentially sensitive information. Think of those a backend services; **EbolaMapper** is very much an edge-of-network front end, Internet focused effort designed to work even when the is no connection to the global network.
+Note that the scope of the project is intentionally limited to **population level information only**; out of scope are issues like contact tracing, the use of private phone data, or anything that involves "personally identifiable information" (PII), even if such information is anonymized. 
+
+Nor is this project about fulfilling roles such as what [Oxford's SEEG](http://seeg.zoo.ox.ac.uk/who-cc-in-geospatial-disease-modelling) is becoming. SEEG closely collaborates with the WHO and has private agreements with multiple governments to centralize potentially sensitive information. Think of those a backend services; **EbolaMapper** is very much an edge-of-network front end, Internet focused effort designed to work even when the is no connection to the global network.
 
 The project has been mindfully designed with an eye for multiple use, that is there is nothing Ebola 2014 specific under the hood. As such the software will be at the ready for the next outbreak which will happen within three or four year (according to folks who know about such things). Hopefully this will help accelerate the crisis response next time.
 

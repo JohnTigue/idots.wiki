@@ -25,7 +25,7 @@ The core data model is:
 - An `outbreak` has:
   - `metadata` 
   - an `time_series` which is a sequence of `time_interval`s
-- Each (`time_interval`) has a list of `location`s, each a state or stateiod ID, [Longitude, Latitude] coordinates, or a treatment facility ID 
+- Each (`time_interval`) has a list of `location`s, each `location` a numeric country code (with optional subdivision), or [Longitude, Latitude] coordinates. 
 - Each (`time_interval`, `location`) has a list of (sub-)`population`s
 - Each (`time_interval`, `location`, `population`) can have arbitrary attributes. These include the following pre-defined attributes:
   - `cases_probable`
@@ -102,25 +102,15 @@ http://en.wikipedia.org/wiki/Time_series
 An `time_series` is a sequence of of `time_interval`s. Each `time_interval` period is a single unit of the `periodicity` defined in the `metadata` e.g. `day`, `week`, `month`, or `year`.
 
 ### Locations<a name='locations'></a>
-
-**How does GeoJSON say: one data point, the world. i.e global report #s?**
-
-Seemingly GeoJSON CRSs can be used to point to both types of locations (country and maybe subdivision code, point):   
-http://geojson.org/geojson-spec.html#coordinate-reference-system-objects  
-This belief is supported by the following conversation:  
-http://gis.stackexchange.com/questions/15953/whats-up-with-the-geojson-spec-and-crs-as-a-irm
-
-Note how treatment centers is available as geoJSON; clearly that is how to mark this up in JSON.
-
-Points can represent cities and treatment centers. They can have UI label in the properties.
-
-Location information can be specified in two ways by name or by coordinates [longitude, latitude]
+Location information can be specified in two ways: by name or by coordinates.
+- By geospatial coordinates [longitude, latitude] e.g. `[-122.3239,47.5987]`  
 - By name
-  - [ISO 3166](http://en.wikipedia.org/wiki/ISO_3166) specifically ISO 3166-1 and ISO 3166-2.
-    - ISO 3166 country codes 
-    - ISO 3166 "codes for subdivisions are represented as the alpha-2 code for the country, followed by up to three characters."
-  - [GADM database of Global Administrative Areas](http://www.gadm.org/)
-- By geospatial coordinates [ long, lat ]
+  - [ISO 3166](http://en.wikipedia.org/wiki/ISO_3166) specifically ISO 3166-1 numeric-3 and ISO 3166-2.
+  - [ISO 3166]((http://en.wikipedia.org/wiki/ISO_3166-2)) country subdivision codes
+
+For reasons of localization, [ISO 3166-1 numeric](http://en.wikipedia.org/wiki/ISO_3166-1_numeric) (a.k.a. numeric-3) country codes are used for location identification, rather than the alpha-2 or alpha-3 codes.
+
+[ISO 3166-2] country subdivision codes "are represented as the alpha-2 code for the country, followed by up to three characters." So if a `location` value starts with a numeral it is an 3166-1 value; if it starts with a alpha then it is a 3166-2 value.
 
 ### Populations <a name='populations' ></a>
 Example sub-populations: `male`/`female`, `<10yo`/`10yo+`, `heath_care_workers`, etc. Clearly these names are values and there is a list of know values/tags to use.

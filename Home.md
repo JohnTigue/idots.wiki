@@ -14,7 +14,7 @@ Arguably more important than pretty visualizations, this project also defines th
 The "why" of **EbolaMapper** is discussed on [[the Goals page|Goals]].
 
 ## Scope
-Together the visualization tools and the data spec can be deployed over non-exotic Web and Internet infrastructure technologies to create a global outbreak monitoring network for monitoring epidemiological outbreaks, Internet style without the architectural weakness of a centralized authority such that the network can continue to work in times of extreme crisis.
+Together the visualization tools and the data spec can be deployed over non-exotic Web and Internet infrastructure technologies to create a global epidemiological outbreak monitoring network, Internet style without the architectural weakness of a centralized authority so that the network can continue to work in times of extreme crisis.
 
 Note that the scope of the project is intentionally limited to **population level information only**; out of scope are issues like contact tracing, the use of private phone data, or anything that involves "personally identifiable information" (PII), even if such information is anonymized. 
 

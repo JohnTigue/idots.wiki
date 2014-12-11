@@ -27,9 +27,11 @@ A lot of work has gone into this project but at this time (mid December 2014) ac
 
 Currently (mid December 2014), the main development is on the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]], the low level code to read documents conformant to The Spec, trivial HTML visualizations of the data (barebones UI), and a site with Web services to supply the data (Milestone 1). Basic HTML5 offline-able (a poor man's mobile app) D3.js-based visualizations are next (Milestone 2). 
 
-**The goal is to have Milestone 2 completed by January 9th, 2015.** Specifically, that means a world class ebola dashboard running on gomno.org, which will also be the site serving [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]] data feeds of the 2014 Ebola Outbreak in West Africa. Proof of the architecture would include having the **EbolaMapper** dashboard white labeled at other sites. 
+**The goal is to have Milestone 2 completed by January 9th, 2015.** Specifically, that means a world class ebola dashboard running on gomno.org, which will also be the site serving [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]] data feeds of the 2014 Ebola Outbreak in West Africa. Additional proof of the architecture will involve having the **EbolaMapper** dashboard white labeled at other sites. 
 
 Once fundamental outbreak monitoring is working in Web browsers, sufficient to be comparable to other existing ebola dashboards, the Cordova packaging of the dashboard "Web Components" into mobile apps is next (Milestone 3). At that point in time the the outbreak monitoring network infrastructure will be minimally functional across multiple servers and multiple clients, and the dev build system will wired up such that development can be scaled and wide spread engagement with deploy targets can begin.
+
+Next step would be adding outbreak detection algorithms for monitoring as well as notification machinery, including Atom feeds and email. Twitter integration would follow after that.
 
 For details on the status of work, the kanban is on HuBoard:
 https://huboard.com/JohnTigue/EbolaMapper/

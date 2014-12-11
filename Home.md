@@ -4,7 +4,6 @@ This is the start page of the wiki for the **EbolaMapper** project.
 - [Introduction](#)
 - [Status, schedule, and road map](#status)
 - [Orientation](#orientation)
-- [Motivation](#motivation)
 - [Users](#users)
 - [Goals](#goal)
 - [How you can help](how-you-can-help)
@@ -39,6 +38,8 @@ https://huboard.com/JohnTigue/EbolaMapper/
 ## Orientation 
 A good non-technical summary of how this project started and its status in December 2014 is the [[AODG Report 1 from John Tigue]].
 
+For illustrations of what motivated this project, check out [[Motivation]].
+
 A highly visual [[Gallery of Ebola Visualizations Found Across the Web]] is maintained in this wiki.
 
 To learn more about the Outbreak Time Series Specification, start with the [[Outbreak Time Series Specification Overview]].
@@ -47,6 +48,7 @@ If you want to get right to coding against some outbreak data, there is JavaScri
 
 If JavaScript is not your thing and you really just want raw data over HTTP, then [GOMNO](http://gomno.org) has data feeds of current and archival outbreaks.
  
+
 <!--
 # Uses
 - Deploy to your Web site   
@@ -59,17 +61,14 @@ Load it up in full screen, dial in the UI on what you want to discuss, and [[rec
 This project is in the public domain
 -->
 
-## Motivation
-For motivational illustrations for what this project is all about check out [[Motivation]].
-
-These tools were initially developed during the 2014 Ebola Outbreak in West Africa. As such they are specifically designed to work in situations where connectivity to the Internet is limited or intermittent. This is actually one of the features that sharply differentiates this project from other excellent visualizations tools, which all require a connection to dynamic Web servers. 
-
 ## Users
 Potential users of **EbolaMapper** include:
 - News organizations large and small
 - Governments large and small
 - NGOs who need highly engaging tools with which to promote their causes
 - Local individuals: (this is the one near and dear to my heart) those special individuals on the ground in the heat of things who get things started all by their lonesome. In this context, that would be someone realizing there is trouble afoot and they want to get the word out.
+
+These tools were initially developed during the 2014 Ebola Outbreak in West Africa. As such they are specifically designed to work in situations where connectivity to the Internet is limited or intermittent. This is actually one of the features that sharply differentiates this project from other excellent visualizations tools, which all require a connection to dynamic Web servers. 
 
 ## Goals
 **EbolaMapper** is the proof-of-concept, front-end, Web browser-based, white label widgetry for [single page apps](http://en.wikipedia.org/wiki/Single-page_application) (optionally iframe embeddable) that can read and visualize outbreak data found on the Web.

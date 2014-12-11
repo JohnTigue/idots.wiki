@@ -57,7 +57,7 @@ To learn more about the Outbreak Time Series Specification, start with the [[Out
 
 If you want to get right to coding against some outbreak data, there is JavaScript code to help in the [[outbreak_time_series_reader module]].
 
-If JavaScript is not your thing and you really just want raw data over HTTP, then [GOMNO](http://gomno.org) has data feeds of current and archival outbreaks.
+If JavaScript is not your thing and you really just want raw JSON data over HTTP, then [GOMNO](https://github.com/johntigue/gomno-server) has data feeds of current and archival outbreaks.
  
 ### How you can help
 Does this sound interesting? Well, get some caffeine and check out the [[To Do List]] for an overview where things are, and aren't. Of course, [the issue tracker](https://github.com/JohnTigue/EbolaMapper/issues) is where the nitty gritty details get hashed out.

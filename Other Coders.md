@@ -21,9 +21,15 @@ Home page: https://simonbjohnson.github.io/
 Twitter: https://twitter.com/Simon_B_Johnson  
 Organization: British Red Cross
 
+Judging by [his twitter feed](https://twitter.com/Simon_B_Johnson) he's be paying attention to the data problem since mid 2014-08. He [tweeted his first ebola visualization](https://twitter.com/Simon_B_Johnson/status/506422860018380800) on 2014-09-01.
+
 He has worked on [multiple visualizations and dashboards of the 2014 Ebola Outbreak](https://simonbjohnson.github.io/). He seems to have worked with Luis Capelo on [The Ebola Narrative](http://simonbjohnson.github.io/Ebola-Narrative/) and is currently maintaining it.
 
-Judging by [his twitter feed](https://twitter.com/Simon_B_Johnson) he's be paying attention to the data problem since mid 2014-08. He [tweeted his first ebola visualization](https://twitter.com/Simon_B_Johnson/status/506422860018380800) on 2014-09-01.
+Simon Johnson's ebola visualization work is very good. Note that his gallery is more about getting the code working. Then he let's others run with it and pretty it up for public consumption, as happened in the case of [his Ebola Narrative](http://simonbjohnson.github.io/Ebola-Narrative/) which [Le Temps deployed successfully](http://www.letemps.ch/tout_le_temps/le_temps/infographie/2014/ebola/).
+
+One can consider his work as evidence that the project's goal (a single amateur being able to easily and freely produced an outbreak dashboard) is achievable. Simon, who is very much not an amateur, nonetheless is essentially cranking out his visualizations solo. 
+
+Note that these type of tools can work without a network connection (for example, [The Ebola Narrative](http://simonbjohnson.github.io/Ebola-Narrative/) has been tested and proven to work when loaded via `file://` URLs of a local hard drive).
 
 ### Ebola Dashboard
 He cranked out high level dashboard which he maintains with fresh data: 

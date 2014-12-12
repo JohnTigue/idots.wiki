@@ -4,7 +4,7 @@ The Economist does a great job of this. Those "live charts," as they call them (
 
 To illustrate what tools like **EbolaMapper** enable please consider [Hans Rosling's famous 2006 TED talk](http://www.ted.com/talks/hans_rosling_shows_the_best_stats_you_ve_ever_seen). Now check out a [D3 visualization of the same data by Mike Bostock](http://bost.ocks.org/mike/nations/).
 
-Shoot, here's [the New York Times on Twitter doing a videographic of someone clicking on their excellent Ebola viz](https://twitter.com/nytgraphics/status/543147429273829376).
+Shoot, here's [the New York Times on Twitter doing a videographic of someone clicking on their excellent D3-based Ebola viz](https://twitter.com/nytgraphics/status/543147429273829376).
 
 For discussing the ebola outbreak, [[EbolaMapper.html]] be useful. It has minimal trim. Fullscreen it and start recording your presentation. Of course, without jumping into the code the only control you have of what happens is through the UI. Not that controlling sequences with code is particularly hard with D3.
 

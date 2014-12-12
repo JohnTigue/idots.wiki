@@ -124,7 +124,7 @@ The usual case for a `population` is a sub-population i.e. a subset of the overa
 
 If there are no subsets of a population then the array of `populations` will have only one element, which can be labeled anything but nonetheless represents "all of the population." 
 
-Note that `population`s may not even be humans. For example, in the case of ebola there could be [a `population` of gorillas](http://www.pgafamilyfoundation.org/News/News-Articles/2014/12/Tracking-Ebola-in-Apes-Project-(1)).
+Note that `population`s may not even be humans. For example, in the case of ebola there could be [a `population` of gorillas](http://www.pgafamilyfoundation.org/News/News-Articles/2014/12/Tracking-Ebola-in-Apes-Project-(1)) or [bats](http://www.ncbi.nlm.nih.gov/pubmed/25201877).
 
 Each population looks like:
 ```JavaScript

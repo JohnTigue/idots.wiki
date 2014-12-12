@@ -6,6 +6,13 @@ EbolaMapper is a [White label product](http://en.wikipedia.org/wiki/White-label_
 
 How to Style via CSS
 --------------------
+Here's Mapbox studios doing fancy styling
+- https://www.mapbox.com/blog/terrain-mapbox-studio/
+- [Even have CartoCSS language](https://www.mapbox.com/tilemill/docs/manual/carto/)
+  - https://www.mapbox.com/tilemill/docs/crashcourse/styling/
+
+Certainly things like CartoCSS are out of scope, but things like [customizing fonts](https://www.mapbox.com/blog/mapbox-studio-custom-fonts/) should be easily supported.
+
 - in [the D3.js paper](http://vis.stanford.edu/files/2011-D3-InfoVis.pdf):  
 "Toolkit-specific scenegraph abstractions diminish compatibility and expressiveness: elements cannot be styled using external stylesheets, and graphical effects such as dashed strokes and composite filters may be unusable even if supported natively."
 

@@ -1,4 +1,6 @@
 ## Requirements <a name='requirements'></a>
+This document enumerates requirements for the Outbreak Time Series Specification. The hub document for the spec is [[Outbreak Time Series Specification Overview]].
+
 ### Work with GeoJSON and TopoJSON
 GeoJSON has an openend extension mechanism, `properties`. This is a place where Outbreak Time Series data can be attached.  
 http://geojson.org/geojson-spec.html

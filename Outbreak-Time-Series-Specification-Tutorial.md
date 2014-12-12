@@ -3,7 +3,9 @@ This is an informal introduction to [[Outbreak Time Series Specification]] which
 # Table of contents
 - [Introduction](#introduction)
 - [Mental model](#mental_model)
-- [Bulls-eye plots](#bulls_eye_plots)
+- [Enabled tool examples](#enabled-tools)
+  - [Predictive modeling](#predictive-modeling)
+  - [Bulls-eye plots](#bulls_eye_plots)
 - [Quick API overview](#quick_api_overview)
   - [Populations](#populations)
 - [CSV](#csv)
@@ -57,9 +59,15 @@ The benefits of this design include:
 - Same for testing.
 - Less work writing spec with novel, unknown structures.
 - Better diffusion of innovation as folks can quickly grasp what is going on.
-- Hopefully deployers publishing data, say a health care NGO, will be able to easily build upon existing GIS machinery in order to implement The Spec's data model.
+- Hopefully deployers publishing data, say a health care NGO, will be able to easily build upon existing GIS machinery in order to implement The Spec's data model i.e. create data input and publishing tools.
 - Hopefully deployers visualizing data conformant to **The Spec** will be able to actually use existing GeoJSON code to actually create GeoJSON (stop motion) movie visualizations.
  
+## Enabled tool examples <a name='enabled-tools'></a>
+This section presents some use cases enabled by OutbreakTSS.
+
+### Predictive modeling <a name='predictive-modeling'></a>
+[HealthMap has an ebola case count projector](http://healthmap.org/ebola/#projection) which uses R0 (a.k.a. `basic_reproductive_number`) as the input to a predictive algorithm, [An IDEA for Short Term Outbreak Projection: Nearcasting Using the Basic Reproduction Number](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0083622). OutbreakTSS could be used to generate this via some client-side JavaScript, thereby freeing this valuable information from servers which may not be reachable from the front lines.
+
 ## Bulls-eye plots <a name='bulls_eye_plots'></a>
 Using that basic model, things like the commonly seen bulls-eye plots can be derived. Usually a bulls-eye plot consists of a map with locations having bulls-eyes plotted on them, where the bulls-eye is two concentric circles. These are commonly used in reports based on weekly time intervals. A bulls-eye will show the total cases for a `location` as a circle with radius proportionate to the total number of cases (or deaths) as well as an inner concentric circle for cases (or deaths) new within the last 21 days (i.e. the total for the 3 most recent time_intervals which are weeks; 3 x 7 = 21). This is a useful visualization to indicate whether or not things are heading in the right direction. When all the bulls-eyes on the map turn into simple circles the outbreak is over. 
 

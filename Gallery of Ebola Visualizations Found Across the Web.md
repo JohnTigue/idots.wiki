@@ -11,7 +11,7 @@ Viz based on [D3.js](http://d3js.org/) are by nature highly interactive. By coll
 
 (Note: D3 is permissively licensed open source based on open Web standards technology: HTML, CSS, JavaScript, and SVG. Proprietary Flash is not involved.)
 <table>
-  <tr height='193' valign='top'>
+  <tr valign='top'>
     <td width='193'>NYTimes<br/>
       <a href='http://www.nytimes.com/interactive/2014/07/31/world/africa/ebola-virus-outbreak-qa.html'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/nytimes.png' width='188' /></a>
     </td>
@@ -23,7 +23,7 @@ Viz based on [D3.js](http://d3js.org/) are by nature highly interactive. By coll
     </td>
   </tr>
 
-  <tr height='193' valign='top'>
+  <tr valign='top'>
     <td width='193'>Simon Johnson<br/>
       <a href='http://simonbjohnson.github.io/Ebola-Narrative/'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/johnson-narrative.png' width='188' /></a>
     </td>
@@ -35,7 +35,7 @@ Viz based on [D3.js](http://d3js.org/) are by nature highly interactive. By coll
     </td>
   </tr>
 
-  <tr height='193' valign='top'>
+  <tr valign='top'>
     <td width='193'>Simon Johnson<br/>
       <a href='http://simonbjohnson.github.io/ebola-fts-dashboard/'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/johnson-fts.png' width='188' /></a>
     </td>
@@ -67,7 +67,7 @@ Viz based on [D3.js](http://d3js.org/) are by nature highly interactive. By coll
 ## Medium interactivity, non-D3 visualizations
 Items in this section cluster towards the highly interactive end of the spectrum yet they are **not** based on D3. Rather slightly older JavaScript libraries, such as jQuery, are used with or without SVG.
 <table>
-  <tr height='193' valign='top'>
+  <tr valign='top'>
     <td width='193'>WHO<br/>
       <a href='https://who-ocr.github.io/ebola-data/'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/who-ebola-data.png' width='188' /></a>
     </td>
@@ -78,7 +78,7 @@ Items in this section cluster towards the highly interactive end of the spectrum
       <a href='http://www.pbs.org/wgbh/pages/frontline/health-science-technology/ebola-outbreak/map-how-the-ebola-outbreak-spread-through-africa/'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/pbs-frontline.png' width='188' /></a>
     </td>
   </tr>
-  <tr height='193' valign='top'>
+  <tr valign='top'>
     <td width='193'>DataMarket<br/>
       <a href='https://datamarket.com/en/data/set/4spl/#!ds=4spl!88d0=1x.r.20.9.1o.g.f.1s.h.13.1z.1j.a.1n.1w.c.y.1y.e.14.15.16.p.17:88d1=1&display=line&title=Ebola+cases(cumulative)+by+Guinea+Subdivisions+since+April+4'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/datamarket.png' width='188' /></a>
     </td>
@@ -108,7 +108,7 @@ Items in this section cluster towards the highly interactive end of the spectrum
 ## Low interactivity visualizations
 These viz are essentially static. Static viz can be very good and they have their place. But there are tons of those available so there really is not a problem that needs to be addressed with new tools. **EbolaMapper** is all about open sourcing highly interactive outbreak visualizations. These viz are collected here because they each have at least one interesting technique that is worth considering for inclusion in the various **EbolaMapper**-based visualizations. 
 <table>
-  <tr height='193' valign='top'>
+  <tr valign='top'>
     <td width='193'>The Economist<br/>
       <a href='http://www.economist.com/blogs/graphicdetail/2014/11/ebola-graphics'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/economists-ebola-graphic.png' width='188' /></a>
     </td>
@@ -119,7 +119,7 @@ These viz are essentially static. Static viz can be very good and they have thei
       <a href='http://www.cdc.gov/vhf/ebola/outbreaks/2014-west-africa/distribution-map.html'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/cdc.png' width='188' /></a>
     </td>
   </tr>
-  <tr height='193' valign='top'>
+  <tr valign='top'>
     <td width='193'>Views of the World<br/>
       <a href='http://www.viewsoftheworld.net/?p=4160'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/views-of-the-world.png' width='188' /></a>
     </td>
@@ -131,7 +131,7 @@ These viz are essentially static. Static viz can be very good and they have thei
     </td>
   </tr>
 
-  <tr height='193' valign='top'>
+  <tr valign='top'>
     <td width='193'>National Geographic<br/>
       <a href='http://news.nationalgeographic.com/news/2014/10/141025-ebola-epidemic-perspective-history-pandemic/'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/nat-geo-historical-epidemics.png' width='188' /></a>
     </td>
@@ -143,7 +143,7 @@ These viz are essentially static. Static viz can be very good and they have thei
     </td>
   </tr>
 <!--
-  <tr height='193' valign='top'>
+  <tr valign='top'>
     <td width='193'>Website<br/>
       <a href=''><img src='' width='188' /></a>
     </td>

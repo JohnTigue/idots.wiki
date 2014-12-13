@@ -13,32 +13,34 @@ Viz based on [D3.js](http://d3js.org/) are by nature highly interactive. By coll
 <table>
   <tr height='193' valign='top'>
     <td width='193'>NYTimes<br/>
-      <a href='http://www.nytimes.com/interactive/2014/07/31/world/africa/ebola-virus-outbreak-qa.html'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/nyt.png' width='188' /></a>
+      <a href='http://www.nytimes.com/interactive/2014/07/31/world/africa/ebola-virus-outbreak-qa.html'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/nytimes.png' width='188' /></a>
     </td>
     <td width='193'>HDX<br/>
-      <a href='https://data.hdx.rwlabs.org/ebola'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/hdx-dashboard.png' width='188' /></a>
+      <a href='https://data.hdx.rwlabs.org/ebola'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/hdx-dashboard.png' width='188' /></a>
     </td>
     <td width='193'>Healthmap<br/>
-      <a href='http://healthmap.org/ebola/#timeline'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/healthmap-org-289x300.png' width='188' /></a>
+      <a href='http://healthmap.org/ebola/#timeline'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/healthmap-map.png' width='188' /></a>
     </td>
   </tr>
+
   <tr height='193' valign='top'>
     <td width='193'>Simon Johnson<br/>
-      <a href='http://simonbjohnson.github.io/Ebola-Narrative/'><img src='https://simonbjohnson.github.io/thumbnails/thumbnail5.png' width='188' /></a>
+      <a href='http://simonbjohnson.github.io/Ebola-Narrative/'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/johnson-narrative.png' width='188' /></a>
     </td>
     <td width='193'>Simon Johnson<br/>
-      <a href='http://simonbjohnson.github.io/Ebola-3W-Dashboard/'><img src='https://simonbjohnson.github.io/thumbnails/thumbnail4.png' width='188' /></a>
+      <a href='http://simonbjohnson.github.io/Ebola-3W-Dashboard/'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/johnson-3w.png' width='188' /></a>
     </td>
     <td width='193'>Simon Johnson<br/>
-      <a href='http://simonbjohnson.github.io/Ebola-Timeline-Map/'><img src='https://simonbjohnson.github.io/thumbnails/thumbnail1.png' width='188' /></a>
+      <a href='http://simonbjohnson.github.io/Ebola-Timeline-Map/'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/johnson-timeline-map.png' width='188' /></a>
     </td>
   </tr>
+
   <tr height='193' valign='top'>
     <td width='193'>Simon Johnson<br/>
-      <a href='http://simonbjohnson.github.io/ebola-fts-dashboard/'><img src='https://pbs.twimg.com/media/B2aaKLMCUAAqluM.png' width='188' /></a>
+      <a href='http://simonbjohnson.github.io/ebola-fts-dashboard/'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/johnson-fts.png' width='188' /></a>
     </td>
     <td width='193'>The Economist<br/>
-      <a href='http://www.economist.com/blogs/graphicdetail/2014/11/interactive-ebola-map'><img src='http://ebolalobe.com/wp-content/uploads/2014/12/economist-d3.png' width='188' /></a>
+      <a href='http://www.economist.com/blogs/graphicdetail/2014/11/interactive-ebola-map'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/economist-d3.png' width='188' /></a>
     </td>
     <td width='193'><br/>
       <a href=''><img src='' width='188' /></a>
@@ -67,21 +69,21 @@ Items in this section cluster towards the highly interactive end of the spectrum
 <table>
   <tr height='193' valign='top'>
     <td width='193'>WHO<br/>
-      <a href='https://who-ocr.github.io/ebola-data/'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/whos-ebola-data-241x300.png' width='188' /></a>
+      <a href='https://who-ocr.github.io/ebola-data/'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/who-ebola-data.png' width='188' /></a>
     </td>
     <td width='193'>Google Public Data<br/>
-      <a href='http://www.google.com/publicdata/explore?ds=eq10po6kah9si_&ctype=m&strail=false&bcs=d&nselm=s&met_s=cases_cum&scale_s=lin&ind_s=false&ifdim=district&tunit=D&pit=1412892000000&hl=en&dl=en&ind=false&xMax=-5.891764156250019&xMin=-18.94352196875002&yMax=4.0345925292218&yMin=11.99141057995339&mapType=t&icfg=eq10po6kah9si_%253A2%253Adistrict%26%264:-71:-40:%7Ceq10po6kah9si_%253A2%253Adistrict%26%2611:24:-45:&iconSize=0.47'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/google-pd-viewer.png' width='188' /></a>
+      <a href='http://www.google.com/publicdata/explore?ds=eq10po6kah9si_&ctype=m&strail=false&bcs=d&nselm=s&met_s=cases_cum&scale_s=lin&ind_s=false&ifdim=district&tunit=D&pit=1412892000000&hl=en&dl=en&ind=false&xMax=-5.891764156250019&xMin=-18.94352196875002&yMax=4.0345925292218&yMin=11.99141057995339&mapType=t&icfg=eq10po6kah9si_%253A2%253Adistrict%26%264:-71:-40:%7Ceq10po6kah9si_%253A2%253Adistrict%26%2611:24:-45:&iconSize=0.47'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/google-pub-data.png' width='188' /></a>
     </td>
     <td width='193'>PBS Frontline<br/>
-      <a href='http://www.pbs.org/wgbh/pages/frontline/health-science-technology/ebola-outbreak/map-how-the-ebola-outbreak-spread-through-africa/'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/frontline-1-300x241.png' width='188' /></a>
+      <a href='http://www.pbs.org/wgbh/pages/frontline/health-science-technology/ebola-outbreak/map-how-the-ebola-outbreak-spread-through-africa/'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/pbs-frontline.png' width='188' /></a>
     </td>
   </tr>
   <tr height='193' valign='top'>
     <td width='193'>DataMarket<br/>
-      <a href='https://datamarket.com/en/data/set/4spl/#!ds=4spl!88d0=1x.r.20.9.1o.g.f.1s.h.13.1z.1j.a.1n.1w.c.y.1y.e.14.15.16.p.17:88d1=1&display=line&title=Ebola+cases(cumulative)+by+Guinea+Subdivisions+since+April+4'><img src='http://ebolalobe.com/wp-content/uploads/2014/12/datamart.png' width='188' /></a>
+      <a href='https://datamarket.com/en/data/set/4spl/#!ds=4spl!88d0=1x.r.20.9.1o.g.f.1s.h.13.1z.1j.a.1n.1w.c.y.1y.e.14.15.16.p.17:88d1=1&display=line&title=Ebola+cases(cumulative)+by+Guinea+Subdivisions+since+April+4'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/datamarket.png' width='188' /></a>
     </td>
     <td width='193'>Simon Johnson<br/>
-      <a href='http://brcmapsteam.github.io/Ebola-Web-Map/'><img src='https://simonbjohnson.github.io/thumbnails/thumbnail9.png' width='188' /></a>
+      <a href='http://brcmapsteam.github.io/Ebola-Web-Map/'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/johnson-ebola-web-map.png' width='188' /></a>
     </td>
     <td width='193'><br/>
       <a href=''><img src='' width='188' /></a>
@@ -108,33 +110,33 @@ These viz are essentially static. Static viz can be very good and they have thei
 <table>
   <tr height='193' valign='top'>
     <td width='193'>The Economist<br/>
-      <a href='http://www.economist.com/blogs/graphicdetail/2014/11/ebola-graphics'><img src='http://cdn.static-economist.com/sites/default/files/imagecache/original-size/images/2014/11/blogs/graphic-detail/20141108_wom475_0.png' width='188' /></a>
+      <a href='http://www.economist.com/blogs/graphicdetail/2014/11/ebola-graphics'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/economists-ebola-graphic.png' width='188' /></a>
     </td>
     <td width='193'>National Geographic<br/>
-      <a href='http://news.nationalgeographic.com/news/2014/09/140925-mapping-the-spread-of-ebola/'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/nat-geo.png' width='188' /></a>
+      <a href='http://news.nationalgeographic.com/news/2014/09/140925-mapping-the-spread-of-ebola/'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/nat-geo-calendar.png' width='188' /></a>
     </td>
     <td width='193'>CDC<br/>
-      <a href='http://www.cdc.gov/vhf/ebola/outbreaks/2014-west-africa/distribution-map.html'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/cdc.png' width='188' /></a>
+      <a href='http://www.cdc.gov/vhf/ebola/outbreaks/2014-west-africa/distribution-map.html'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/cdc.png' width='188' /></a>
     </td>
   </tr>
   <tr height='193' valign='top'>
     <td width='193'>Views of the World<br/>
-      <a href='http://www.viewsoftheworld.net/?p=4160'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/views-of-the-world-dot-net.png' width='188' /></a>
+      <a href='http://www.viewsoftheworld.net/?p=4160'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/views-of-the-world.png' width='188' /></a>
     </td>
     <td width='193'>The Economist<br/>
-      <a href='http://www.economist.com/news/international/21632520-rich-countries-are-deluged-data-developing-ones-are-suffering-drought'><img src='http://ebolalobe.com/wp-content/uploads/2014/11/osm-of-monrovia.png' width='188' /></a>
+      <a href='http://www.economist.com/news/international/21632520-rich-countries-are-deluged-data-developing-ones-are-suffering-drought'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/economist-on-missingmaps.png' width='188' /></a>
     </td>
     <td width='193'>MSF<br/>
-      <a href='http://www.msf.org/article/ebola-online-briefing-now-available-public'><img src='http://www.msf.org/sites/msf.org/files/2014-11-12_14_19_18-ebola_-_chapter_1_history_and_status.png' width='188' /></a>
+      <a href='http://www.msf.org/article/ebola-online-briefing-now-available-public'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/msf.png' width='188' /></a>
     </td>
   </tr>
 
   <tr height='193' valign='top'>
     <td width='193'>National Geographic<br/>
-      <a href='http://news.nationalgeographic.com/news/2014/10/141025-ebola-epidemic-perspective-history-pandemic/'><img src='http://ebolalobe.com/wp-content/uploads/2014/12/natgeo-in-perspective.png' width='188' /></a>
+      <a href='http://news.nationalgeographic.com/news/2014/10/141025-ebola-epidemic-perspective-history-pandemic/'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/nat-geo-historical-epidemics.png' width='188' /></a>
     </td>
     <td width='193'>MapAction<br/>
-      <a href='http://www.mapaction.org/map-catalogue/maps.html?deployment_filter=232'><img src='http://ebolalobe.com/wp-content/uploads/2014/12/mapaction.png' width='188' /></a>
+      <a href='http://www.mapaction.org/map-catalogue/maps.html?deployment_filter=232'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/mapaction.png' width='188' /></a>
     </td>
     <td width='193'><br/>
       <a href=''><img src='' width='188' /></a>

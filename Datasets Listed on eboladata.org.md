@@ -16,7 +16,7 @@ The datasets are listed at http://eboladata.org/dataset. The first dataset seems
 | 2014-11-22 | 27 |
 | 2014-11-23 | 30 |
 | 2014-11-24 | 32 |
-| 2014-12-13 | 35 |
+| 2014-12-13 | 35 (latest 3 not inspected yet)|
 
 [This link](http://eboladata.org/dataset?sort_by=changed&sort_order=DESC) lists the datasets by date-modified, useful for checking for new stuff. 
 

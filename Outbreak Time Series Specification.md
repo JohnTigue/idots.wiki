@@ -1,5 +1,7 @@
 Outbreak Time Series Specification describes a model for epidemiological outbreak data. The core of the specification is a simple abstract model describing the What, Where, When, and Who of an outbreak. The abstract model is mapped to specific serializations in JSON, CSV, and XML. The abstract model enables a one-to-one mapping between the JSON, CSV, and XML serializations.
 
+The model is intentionally designed to not include identifying information about individuals, only populations are described.
+
 For further overview information, see [[Outbreak Time Series Specification Overview]].
 
 ## Table of Contents
@@ -24,8 +26,8 @@ Outbreak Time Series Specification defines an intentionally simple data model fo
 The core data model is:
 - An `outbreak` has:
   - `metadata` 
-  - an `time_series` which is a sequence of `time_interval`s
-- Each (`time_interval`) has a list of `location`s, each `location` a numeric country code (with optional subdivision), or [Longitude, Latitude] coordinates. 
+  - a `time_series` which is a sequence of `time_interval`s
+- Each (`time_interval`) has a list of `location`s; each `location` is an ISO country code (with optional subdivision), or [Longitude, Latitude] coordinates. 
 - Each (`time_interval`, `location`) has a list of (sub-)`population`s
 - Each (`time_interval`, `location`, `population`) can have arbitrary attributes. These include the following pre-defined attributes:
   - `cases_probable`
@@ -40,7 +42,7 @@ The core data model is:
 
 Not all of the above attributes are guaranteed to be in an Outbreak Time Series Specification conformant Resource. Other attribute assignments may also be included as the population attributes part of the model is designed to be extensible in the names of attributes.
 
-This simple information is sufficient for high level outbreak dashboards and similar visualization to be created. The model is intentionally designed to not include identifying information about individuals, only populations are described.
+This simple information is sufficient for high level outbreak dashboards and similar visualization to be created. 
 
 ## Scope <a name='scope'></a>
 The following sections describe what is in scope and just as importantly what is out of scope.

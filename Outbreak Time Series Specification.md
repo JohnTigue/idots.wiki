@@ -29,16 +29,18 @@ The core data model is:
   - a `time_series` which is a sequence of `time_interval`s
 - Each (`time_interval`) has a list of `location`s where each `location` is an ISO country code (with optional subdivision) or [Longitude, Latitude] geographical coordinates. 
 - Each (`time_interval`, `location`) has a list of (sub-)`population`s
-- Each (`time_interval`, `location`, `population`) can have arbitrary attributes. These include the following pre-defined attributes:
-  - `cases_probable`
-  - `cases_suspected`
-  - `cases_confirmed`
-  - `cases_all`
-  - `deaths_probable`
-  - `deaths_suspected`
-  - `deaths_confirmed`
-  - `deaths_all`
-  - `basic_reproductive_number`
+- Each (`time_interval`, `location`, `population`) can have arbitrary attributes. 
+
+The following `population` attributes are pre-defined in this specification:
+- `cases_probable`
+- `cases_suspected`
+- `cases_confirmed`
+- `cases_all`
+- `deaths_probable`
+- `deaths_suspected`
+- `deaths_confirmed`
+- `deaths_all`
+- `basic_reproductive_number`
 
 Not all of the above attributes are guaranteed to be in an Outbreak Time Series Specification conformant Resource. Additional attribute assignments may also be enumerated as the population attribute naming mechanism is extensible.
 

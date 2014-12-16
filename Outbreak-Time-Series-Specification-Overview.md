@@ -3,9 +3,9 @@ This is the start page for information about The Outbreak Time Series Specificat
 If you just want to jump right to the code then, separately, there is a JavaScript module, `outbreak_time_series_reader`, which reads all three serializations defined in the Outbreak Time Series Specification. `outbreak_time_series_reader` runs in node.js based servers and in Web browsers, compatible with various popular frameworks (AngularJS, Meteor, etc.). See [[outbreak_time_series_reader module]] for details.
 
 Relevant documents included the following.
-- [[Outbreak Time Series Specification Tutorial]]: An informal introduction to the Specification. This is non-normative but very informative. This is the place to quickly wrap your head around the type of thing the Specification is supposed to enable.
-- [[Outbreak Time Series Specification]], the core document; a very technical and therefore intentionally terse document. It is not the place to start learning, it is the place where the buck should stop.
-- [[Outbreak Time Series Specification Requirements]], this is not as formally written as the Specification but it enumerates features of what a solution to the problem should encompass.
+- [[Outbreak Time Series Specification Tutorial]]: an informal introduction to the Specification. The tutorial is non-normative but it is very informative. This is the place to go to quickly wrap your head around The Spec and the type of thing The Spec enables.
+- [[Outbreak Time Series Specification]]: the core document. The Spec is a tightly worded technical document and therefore is intentionally terse. It is not the place to start learning, it is the place where the buck stops.
+- [[Outbreak Time Series Specification Requirements]]: the reqs are not as formally written as the Specification but they enumerate features of what a solution to the problem at hand should encompass.
 
 The data model defined by the Specification is very specific and simple, intentionally: small wins first. Yet just this small bit of structure might have a big payoff quickly if the rapid diffusion of this innovation means more eyeballs engagingly being kept aware of the 2014 Ebola Outbreak in West Africa.
 

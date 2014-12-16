@@ -21,13 +21,13 @@ For further overview information, see [[Outbreak Time Series Specification Overv
   - [XML](#xml-serialization)
 
 ## Introduction
-Outbreak Time Series Specification defines an intentionally simple data model for information related to the time series of an outbreak and the affected populations. 
+Outbreak Time Series Specification defines an intentionally simple data model for epidemiological outbreak time series. A sequence of intervals enumerates geographical locations and case summaries of affected populations at each location.
 
 The core data model is:
 - An `outbreak` has:
   - `metadata` 
   - a `time_series` which is a sequence of `time_interval`s
-- Each (`time_interval`) has a list of `location`s; each `location` is an ISO country code (with optional subdivision), or [Longitude, Latitude] coordinates. 
+- Each (`time_interval`) has a list of `location`s where each `location` is an ISO country code (with optional subdivision), or [Longitude, Latitude] coordinates. 
 - Each (`time_interval`, `location`) has a list of (sub-)`population`s
 - Each (`time_interval`, `location`, `population`) can have arbitrary attributes. These include the following pre-defined attributes:
   - `cases_probable`
@@ -40,13 +40,12 @@ The core data model is:
   - `deaths_all`
   - `basic_reproductive_number`
 
-Not all of the above attributes are guaranteed to be in an Outbreak Time Series Specification conformant Resource. Other attribute assignments may also be included as the population attributes part of the model is designed to be extensible in the names of attributes.
+Not all of the above attributes are guaranteed to be in an Outbreak Time Series Specification conformant Resource. Additional attribute assignments may also be enumerated as the population attribute naming mechanism is extensible.
 
 This simple information is sufficient for high level outbreak dashboards and similar visualization to be created. 
 
 ## Scope <a name='scope'></a>
-The following sections describe what is in scope and just as importantly what is out of scope.
- 
+The following sections describe what is in scope and what is out of scope of this specification. 
 ### In scope
 Population level outbreak summary information enumerated over a set of time series intervals.
 

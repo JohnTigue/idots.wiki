@@ -1,3 +1,5 @@
+<p align='center'><a href='http://index.okfn.org/?utm_content=buffer1e3c2' ><img src='http://johntigue.github.io/ebola-viz-twumbshots/twumbshot/africa-openness-by-okfn-org.png' /></a></p>
+
 The [Africa Open Data Group](http://www.meetup.com/Africa-Open-Data/) (AODG) is:
 >Open Data is a transformational trend in Open Governance that is generating empowerment and economic growth. Around the world, cities, states, and nations are publishing Open Data and creating new data supply chains and ecosystems that are managing scarce water resources, improving land use and agricultural security, enhancing transportation and traffic flows, and generating new high-tech jobs and tax revenues. Governments themselves are benefiting because published Open Data is free of organizational barriers that hold back departments from sharing information and collaborating.
 

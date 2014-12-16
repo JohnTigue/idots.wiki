@@ -52,20 +52,21 @@ Population level outbreak summary information enumerated over a set of time seri
 The information this spec defines is simply the time series of summary information of an outbreak down to the level of sub-populations, the summary information which should be publicly available and easily propagated.
 
 ### Out of scope
-There are, of course, other aspects of epidemic outbreaks that could benefit from Web-native specifications and APIs. This Outbreak Time Series Specification is only a simple high-level API. 
+Although other aspects of epidemic outbreaks could be modeled with Web-native specifications and APIs, this Outbreak Time Series Specification intentionally does not address issues which require information identifying individuals (PII). 
 #### Contact tracing
 Contact tracing is out of scope. This spec does not address contact listing and contact tracing or any other information which might identify individuals, not even anonymized individual -- only population level information is involved. The highest resolution would be an individual treatment center.
 
 ## Referenced standards<a name='#referenced-standards'></a>
-- **Name this properly** [OGC CRS URNs](http://www.opengeospatial.org/ogcna)
-- [ISO 3166: Country Codes](http://www.iso.org/iso/country_codes.htm) "ISO 3166 is the International Standard for country codes and codes for their subdivisions."
+The following standards are used in this specification.
 - [RFC 2119: Key words for use in RFCs to Indicate Requirement Levels](https://www.ietf.org/rfc/rfc2119.txt)
 - [RFC 4180: Common Format and MIME Type for Comma-Separated Values (CSV) Files](http://tools.ietf.org/html/rfc4180)
 - [RFC 7158: The JavaScript Object Notation (JSON) Data Interchange Format](http://tools.ietf.org/html/rfc7158)
 - [RFC 4627: The application/json Media Type for JavaScript Object Notation (JSON)](http://www.ietf.org/rfc/rfc4627.txt)
 - [The GeoJSON Format Specification](http://geojson.org/geojson-spec.html)
-- [#HXL](http://hxlstandard.org/) and its [standard dictionary](http://hxlstandard.org/standard/dictionary/)  
+- [Humanitarian Exchange Language](http://hxlstandard.org/) and its [standard dictionary](http://hxlstandard.org/standard/dictionary/)  
+- [ISO 3166: Country Codes](http://www.iso.org/iso/country_codes.htm) 
 - [RFC 5141: A Uniform Resource Name (URN) Namespace for the International Organization for Standardization (ISO)](https://tools.ietf.org/html/rfc5141)
+- **Name this properly** [OGC CRS URNs](http://www.opengeospatial.org/ogcna)
 
 ## Terminology <a name='terminology'></a>
 #### Resource

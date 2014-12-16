@@ -27,7 +27,7 @@ The core data model is:
 - An `outbreak` has:
   - `metadata` 
   - a `time_series` which is a sequence of `time_interval`s
-- Each (`time_interval`) has a list of `location`s where each `location` is an ISO country code (with optional subdivision), or [Longitude, Latitude] coordinates. 
+- Each (`time_interval`) has a list of `location`s where each `location` is an ISO country code (with optional subdivision) or [Longitude, Latitude] geographical coordinates. 
 - Each (`time_interval`, `location`) has a list of (sub-)`population`s
 - Each (`time_interval`, `location`, `population`) can have arbitrary attributes. These include the following pre-defined attributes:
   - `cases_probable`

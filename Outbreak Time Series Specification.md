@@ -21,7 +21,7 @@ For further overview information, see [[Outbreak Time Series Specification Overv
   - [XML](#xml-serialization)
 
 ## Introduction
-Outbreak Time Series Specification defines an intentionally simple data model for epidemiological outbreak time series. A sequence of intervals enumerates geographical locations and case summaries of affected populations at each location.
+Outbreak Time Series Specification defines an intentionally simple data model for epidemiological outbreak time series. The model essentially consists of a sequence of time intervals each of which enumerates geographical locations that have associated (sub)populations for which case summary data is summarized.
 
 The core data model is:
 - An `outbreak` has:

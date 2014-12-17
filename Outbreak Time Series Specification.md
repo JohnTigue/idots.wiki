@@ -23,13 +23,18 @@ For further overview information, see [[Outbreak Time Series Specification Overv
 ## Introduction
 Outbreak Time Series Specification defines an intentionally simple data model for epidemiological outbreak time series. The model essentially consists of a sequence of time intervals each of which enumerates geographical locations that have associated (sub)populations for which case summary data is summarized.
 
-The core data model is:
-- An `outbreak` has:
-  - `metadata` 
-  - a `time_series` which is a sequence of `time_interval`s
-- Each (`time_interval`) has a list of `location`s where each `location` is an ISO country code (with optional subdivision) or [Longitude, Latitude] geographical coordinates. 
-- Each (`time_interval`, `location`) has a list of (sub-)`population`s
-- Each (`time_interval`, `location`, `population`) can have arbitrary attributes. 
+The core data model can be summarized as follows.
+- An `outbreak` has
+  - a `metadata` header 
+  - a `time_series` which is a sequence of `time_intervals`
+- Each (`time_interval`) has
+  - a list of `locations` where each `location` is 
+    - an ISO country code (with optional subdivision) or
+    - a [Longitude, Latitude] geographical coordinates 
+- Each (`time_interval`, `location`) has 
+  - a list of (sub)`populations`
+- Each (`time_interval`, `location`, `population`) has
+  - arbitrary attributes
 
 The following `population` attributes are pre-defined in this specification:
 - `cases_probable`
@@ -68,7 +73,7 @@ The following standards are used in this specification.
 - [Humanitarian Exchange Language](http://hxlstandard.org/) and its [standard dictionary](http://hxlstandard.org/standard/dictionary/)  
 - [ISO 3166: Country Codes](http://www.iso.org/iso/country_codes.htm) 
 - [RFC 5141: A Uniform Resource Name (URN) Namespace for the International Organization for Standardization (ISO)](https://tools.ietf.org/html/rfc5141)
-- **Name this properly** [OGC CRS URNs](http://www.opengeospatial.org/ogcna)
+- [RFC 5165: A Uniform Resource Name (URN) Namespace for the Open Geospatial Consortium (OGC)](https://tools.ietf.org/html/rfc5165), specifically for [OGC CRS URNs](http://www.opengeospatial.org/ogcna)
 
 ## Terminology <a name='terminology'></a>
 #### Resource

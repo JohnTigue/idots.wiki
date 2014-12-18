@@ -26,9 +26,11 @@ Here is an example of one of those "frames." It is simply a GeoJSON doc on GitHu
 
 https://github.com/benbalter/dc-maps/blob/master/embassies.geojson
 
-Hover over a marker and you will see for that location the cases and deaths data for one particular week (outbreak data is usually tabulated weekly). By itself it is not as interesting as a time series (being just one interval of a series) but is something and it a standard GeoJSON object. An Outbreak Time Series Spec comformant doc essentially just has an array of such interval frames, plus some metadata describing what the frames represent. Taken together the frames provide the information for an outbreak time series. 
+Hover over a marker and you will see for that location the cases and deaths data for one particular week (outbreak data is usually tabulated weekly). By itself it is not a time series, rather it is simply one time interval in a time series yet that *is exactly* the information that is contained in a latest cases report. In other words, a document like the above is what a health treatment organization would publish once a week (outbreak reports are normally weekly, although The Spec does not impose a weekly constraint since any report periodicity can be expressed).
 
-**Note**: this example is simply to illustrate the core model -- things are _slightly_ more complicated; for example, in a real Outbreak Time Series Spec comformant document the cases-and-deaths data is broken out into sub-populations for a location, but that wouldn't show up in the GitHub viewer. For example, here a real Spec conformant GeoJSON document (notice the properties view is not very helpful):
+An Outbreak Time Series Spec comformant doc essentially just has an array of such interval frames, plus some metadata describing what the frames represent. Taken together the frames provide the information for an outbreak time series. 
+
+**Note**: this example is simply to illustrate the core model -- things are _slightly_ more complicated; for example, in a real Outbreak Time Series Spec comformant document the cases-and-deaths data is broken out into sub-populations for a location, but that wouldn't show up in the GitHub viewer. Also, even a one interval report would still need to be wrapped with metadata. For example, here a real Spec conformant GeoJSON document (notice the properties view is not very helpful as GitHub's naive GeoJSON does not know what to do with the Outbreak Time Series info embedded in the `properites`):
 
 https://github.com/benbalter/dc-maps/blob/master/embassies.geojson
 

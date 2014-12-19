@@ -120,7 +120,7 @@ A `population` is the highest resolution object in The Spec. **The Spec is inten
 The usual case for a `population` is a sub-population i.e. a subset of the overall population. Example populations could be:
 - all
 - health care workers
-- [males, females](http://www.voanews.com/content/is-ebola-exacting-a-heavier-toll-on-women/2545987.html) 
+- males, females ([[1](http://www.voanews.com/content/is-ebola-exacting-a-heavier-toll-on-women/2545987.html)], [[2](http://www.unwomen.org/en/news/stories/2014/12/un-women-action-to-confront-the-ebola-crisis)]) 
 - adults, children
 - etc.
 

@@ -63,6 +63,8 @@ The information this spec defines is simply the time series of summary informati
 Although other aspects of epidemic outbreaks could be modeled with Web-native specifications and APIs, this Outbreak Time Series Specification intentionally does not address issues which require information identifying individuals (PII). 
 #### Contact tracing
 Contact tracing is out of scope. This spec does not address contact listing and contact tracing or any other information which might identify individuals, not even anonymized individual -- only population level information is involved. The highest resolution would be an individual treatment center.
+#### Line listings
+Lines listings involve PII such as name or identification number. Line listings also involve more detail than required for the scope of this effort and the information that needs to be quantified varies case-by-case.
 
 ## Referenced standards<a name='#referenced-standards'></a>
 The following standards are used in this specification.
@@ -103,6 +105,10 @@ In some cases this information will be shown to end users, in titles and graph k
 
 Andrej Verity @andrejverity · Nov 7
 >licencing of CODs much trickier than most imagine - it is often mashed together from multiple sources with own licences #iccmnyc
+
+#### Periodicity
+http://www.dhss.delaware.gov/dph/epi/principles.html:  
+>Changing the unit of time on the x axis may be necessary to best "see" the outbreak. This will depend on the incubation period of the disease you are dealing with.
 
 ### `time_series` <a name='time_series'></a>
 http://en.wikipedia.org/wiki/Time_series

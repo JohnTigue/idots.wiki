@@ -46,7 +46,7 @@ The following `population` attributes are pre-defined in this specification:
 - `deaths_confirmed`
 - `deaths_all`
 - `basic_reproductive_number`
-- `case-fatality rate`
+- `case_fatality_rate`
 
 Not all of the above attributes are guaranteed to be in an Outbreak Time Series Specification conformant Resource. Additional attribute assignments may also be enumerated as the population attribute naming mechanism is extensible.
 

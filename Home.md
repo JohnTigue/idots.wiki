@@ -26,7 +26,7 @@ The project has been mindfully designed with an eye for multiple use, that is th
 
 ### Users
 Potential users of **EbolaMapper** include:
-- News organizations large and small
+- [News organizations large and small](http://theconversation.com/a-tale-of-two-epidemics-media-reporting-on-ebola-34803)
 - Governments large and small
 - NGOs who need highly engaging tools with which to promote their causes
 - Local individuals: (this is the one near and dear to my heart) those special individuals on the ground in the heat of things who get things started all by their lonesome. In this context, that would be someone realizing there is trouble afoot and they want to get the word out.

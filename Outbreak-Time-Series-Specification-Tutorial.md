@@ -150,7 +150,10 @@ attributes: {}
 As [Rob Baker(@rrbaker)](https://twitter.com/rrbaker) at USAID [tweeted](https://twitter.com/rrbaker/status/530760280448704512):
 >A main takeaway from #iccmnyc: stop building closed off, complex shit. Help an org turn their Excel files into APIs.
 
-Although this tutorial has used JSON as the format with which to introduce the concepts of the Outbreak Time Series Specification, CSV and XML serializations are also described in The Spec. The CSV case is important because of the above quote from Rob Baker. If you are coming to this project from a Web dev perspective, it may be surprising just how much the humanitarian community works in spreadsheets. So, to service their modus operandi CSV exported from spreadsheets has to be supported as an format of this Spec. See the HXL docs for just [how important it is to have CVS in the mix](http://hxlstandard.org/questions/approach/).
+Although this tutorial has used JSON as the format with which to introduce the concepts of the Outbreak Time Series Specification, CSV and XML serializations are also described in The Spec. The CSV case is important because of the above quote from Rob Baker. If you are coming to this project from a Web dev perspective, it may be surprising just how much the humanitarian community works in spreadsheets. So, to service their modus operandi CSV exported from spreadsheets has to be supported as an format of this Spec. See the HXL docs for just [how important it is to have CVS in the mix](http://hxlstandard.org/questions/approach/). Note the [attitude of HXL](http://hxlstandard.org/standard/tagging/):
+>HXL is designed for exchanging tabular-style data within the humanitarian community. Our primary audience is information-management specialists who are familiar with spreadsheets or relational databases; our second audience is computer programmers and database specialists looking to consume data produced by those information-management specialists.
+
+Gotta go to where the users are if this innovation is to diffuse.
 
 Notice that the JSON serialization has an efficiency build in by have `populations` and `locations` in the metadata. This allows for the main data payload, the GeoJSON time_interval frames, to simply reference a `population` or `location` by ID, rather than repeat those strings and geometries many times in API responses. 
 

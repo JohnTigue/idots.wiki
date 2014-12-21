@@ -153,7 +153,10 @@ As [Rob Baker(@rrbaker)](https://twitter.com/rrbaker) at USAID [tweeted](https:/
 Although this tutorial has used JSON as the format with which to introduce the concepts of the Outbreak Time Series Specification, CSV and XML serializations are also described in The Spec. The CSV case is important because of the above quote from Rob Baker. If you are coming to this project from a Web dev perspective, it may be surprising just how much the humanitarian community works in spreadsheets. So, to service their modus operandi CSV exported from spreadsheets has to be supported as an format of this Spec. See the HXL docs for just [how important it is to have CVS in the mix](http://hxlstandard.org/questions/approach/). Note the [attitude of HXL](http://hxlstandard.org/standard/tagging/):
 >HXL is designed for exchanging tabular-style data within the humanitarian community. Our primary audience is information-management specialists who are familiar with spreadsheets or relational databases; our second audience is computer programmers and database specialists looking to consume data produced by those information-management specialists.
 
-Gotta go to where the users are if this innovation is to diffuse.
+Gotta go to where the users are if this innovation is to diffuse. Also from the previously linked document:
+>One or more rows of each data table will consist of human-readable headers.
+
+That is one reason why ISO-3166 alpha2 rather than ISO-3166 numeric3 codes are used for countries and subdivisions (not to mention that there are no numeric3 codes for subdivisions; what's with that ISO?)
 
 Notice that the JSON serialization has an efficiency build in by have `populations` and `locations` in the metadata. This allows for the main data payload, the GeoJSON time_interval frames, to simply reference a `population` or `location` by ID, rather than repeat those strings and geometries many times in API responses. 
 

@@ -80,7 +80,7 @@ The following standards are used in this specification.
 
 ## Terminology <a name='terminology'></a>
 #### Resource
-This is a fancy was of saying file or Web page. If an app wants data to work with it loads it via a Resource. If the Resource identity starts with `file://` then the Resource will be the contents of a file. If the Resource identity starts with `http://` then the Resource will be the body of an HTTP response. The goal of this document is to define the structure of such a Resource.
+This is a fancy was of saying "file or Web page." If an app needs data to work with then it loads the data via a Resource. If the Resource identity starts with `file://` then the Resource will be the contents of a file. If the Resource identity starts with `http://` then the Resource will be the body of an HTTP response. The goal of this document is to define the structure of such Resources.
 
 
 ## Abstract data model

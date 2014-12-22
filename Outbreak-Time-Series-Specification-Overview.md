@@ -7,7 +7,7 @@ This is the start page for information about The Outbreak Time Series Specificat
 - [Data](#data)
 
 ## Introduction
-The data model described by The Outbreak Time Series Specification (The Spec) is very specific and simple: **The Spec quantifies only the population level information required for plotting epidemic curves in time and space visualizations.** [Personally Identifiable Information (PII)](http://en.wikipedia.org/wiki/Personally_identifiable_information) is explicitly out of scope.** The Spec is not intended to address things like line lists nor contact tracing; doing so would involve a much greater level of complexity, technically and politically.
+The data model described by The Outbreak Time Series Specification (The Spec) is very specific and simple: **The Spec quantifies only the population level information required for plotting epidemic curves in time and space visualizations. [Personally Identifiable Information (PII)](http://en.wikipedia.org/wiki/Personally_identifiable_information) is explicitly out of scope.** The Spec is not intended to address things like line lists nor contact tracing; doing so would involve a much greater level of complexity, technically and politically.
 
 It is intentionally simple: small wins first, and stay out of privacy concern quagmires. Yet just this small bit of structure might have a big payoff quickly if the rapid diffusion of this innovation means more eyeballs engagingly being kept aware of the 2014 Ebola Outbreak in West Africa. Beyond the immediate emergency, it is hoped that the technology can be repurposed for other outbreaks.
 

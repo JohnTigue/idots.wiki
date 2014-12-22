@@ -24,5 +24,5 @@ Various implementations conformant to this specification may make available outb
 
 For a recommendation for how to do the latter ("a Web service API") case, see [[Outbreak Time Series Web Service API Design Recommendations]]. 
 
-## Data model
+## Data
 To actually code against a realization of those recommendations, there is a GitHub repository which maintains an example set of HTTP URLs which provide GETable data on the 2014 Ebola Outbreak in West Africa, see [[Outbreak Time Series Spec'd 2014 Ebola Outbreak in West Africa data]]. Also maintained is a set of CSV files which is conformant and provides the same information.

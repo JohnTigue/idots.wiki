@@ -57,7 +57,7 @@ The following sections describe what is in scope and what is out of scope of thi
 ### In scope
 Population level outbreak summary information enumerated over a set of time series intervals.
 
-The information this spec defines is simply the time series of summary information of an outbreak down to the level of sub-populations, the summary information which should be publicly available and easily propagated.
+The information this spec defines is simply the time series of summary information of an outbreak down to the level of sub-populations, information which should be publicly available and easy to propagate.
 
 ### Out of scope
 Although other aspects of epidemic outbreaks could be modeled with Web-native specifications and APIs, this Outbreak Time Series Specification intentionally does not address issues which require information identifying individuals (PII). 

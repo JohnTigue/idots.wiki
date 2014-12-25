@@ -98,6 +98,16 @@ In some cases this information will be shown to end users, in titles and graph k
 - StartDate:
 - EndDate:
 - GeoArea: World, Africa, Country, or sub area. These are the ADM IDs in topoJSON.
+- Geospatial resolution: maximum precision of location identity
+  - admin1
+  - admin2
+  - admin3
+  - admin4
+  - admin1_plus_cities
+  - admin2_plus_cities
+  - admin3_plus_cities
+  - admin4_plus_cities
+  - coordinates (if coordinates specify resolution precision)
 - ID (could be an URL) of data source
 - Source
 - Data license

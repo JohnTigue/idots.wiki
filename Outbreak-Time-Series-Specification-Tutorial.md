@@ -53,15 +53,15 @@ Although there is no CSV or XML equivalent to GeoJSON, the CSV and XML serializa
 Ignoring metadata, for sake of discussion, the core top level of the Outbreak Time Series Specification model is a time series: a sequence (read: a JSON array) of time_intervals. Each time_interval is basically a GoeJSON object (I am simplifying here yet nonetheless the GeoJSON spec is completely respected, not modified nor "embraced and extended"). The GeoJSON spec does have an extensibility mechanism build in, the `properties` member -- the contents of which can be any JSON object, including hierarchical information. 
 
 Outbreak Time Series Specification builds within the GeoJSON spec by defining a model for data within the `properties`. Specifically, an array of (sub)-`population`s is the value of `properties`. Each `population` has attributes such as: 
-- `cases_all`
-- `cases_probable`
-- `cases_suspected`
-- `cases_confirmed`
-- `deaths_all`
-- `deaths_probable`
-- `deaths_suspected`
-- `deaths_confirmed`
-- `basic_reproductive_number` 
+- `otss_cases_all`
+- `otss_cases_probable`
+- `otss_cases_suspected`
+- `otss_cases_confirmed`
+- `otss_deaths_all`
+- `otss_deaths_probable`
+- `otss_deaths_suspected`
+- `otss_deaths_confirmed`
+- `otss_basic_reproductive_number` 
 
 That's about it. It is that simple. The whole Outbreak Time Series Specification is designed to be extremely simple by building maximally on existing standards and specifications to describe an interchange format for serialized information describing the high level numbers of an epidemiological outbreak.
 

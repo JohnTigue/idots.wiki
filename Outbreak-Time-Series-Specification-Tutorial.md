@@ -3,7 +3,7 @@ This is an informal introduction to [[Outbreak Time Series Specification]] which
 # Table of contents
 - [Introduction](#introduction)
 - [Mental model](#mental_model)
-- [Enabled tool examples](#enabled-tools)
+- [Examples of tools that can use The Spec](#enabled-tools)
   - [Predictive modeling](#predictive-modeling)
   - [Bulls-eye plots](#bulls_eye_plots)
 - [Quick API overview](#quick_api_overview)
@@ -71,7 +71,7 @@ That's about it. It is that simple. The whole Outbreak Time Series Specification
 https://github.com/benbalter/dc-maps/blob/master/embassies.geojson
 
 
-## Benefits of this model
+### Benefits of this model
 The benefits of this design include:
 - Existing code can ignore the root and dot into a specific GeoJSON frame and render it.
 - Same for testing.
@@ -80,7 +80,7 @@ The benefits of this design include:
 - Hopefully deployers publishing data, say a health care NGO, will be able to easily build upon existing GIS machinery in order to implement The Spec's data model i.e. create data input and publishing tools.
 - Hopefully deployers visualizing data conformant to **The Spec** will be able to actually use existing GeoJSON code to actually create GeoJSON (stop motion) movie visualizations.
  
-## Enabled tool examples <a name='enabled-tools'></a>
+## Examples of tools that can use The Spec <a name='enabled-tools'></a>
 This section presents some use cases enabled by OutbreakTSS.
 
 ### Predictive modeling <a name='predictive-modeling'></a>

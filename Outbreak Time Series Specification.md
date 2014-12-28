@@ -37,16 +37,16 @@ The core data model can be summarized as follows.
   - arbitrary attributes
 
 The following `population` attributes are pre-defined in this specification:
-- `cases_probable`
-- `cases_suspected`
-- `cases_confirmed`
-- `cases_all`
-- `deaths_probable`
-- `deaths_suspected`
-- `deaths_confirmed`
-- `deaths_all`
-- `basic_reproductive_number`
-- `case_fatality_rate`
+- `otss_cases_all`
+- `otss_cases_probable`
+- `otss_cases_suspected`
+- `otss_cases_confirmed`
+- `otss_deaths_all`
+- `otss_deaths_probable`
+- `otss_deaths_suspected`
+- `otss_deaths_confirmed`
+- `otss_basic_reproductive_number` 
+- `otss_case_fatality_rate`
 
 Not all of the above attributes are guaranteed to be in an Outbreak Time Series Specification conformant Resource. Additional attribute assignments may also be enumerated as the population attribute naming mechanism is extensible.
 
@@ -153,14 +153,15 @@ Not sure if that is the same thing.
 The main pre-defined attributes cover cases and deaths, with each have various qualifiers: probable, suspected, confirmed, all.
 
 There are eight permutations (2 x 4) so there are eight different pre-defined attributes for describing this info:
-- `cases_probable`
-- `cases_suspected`
-- `cases_confirmed`
-- `cases_all`
-- `deaths_probable`
-- `deaths_suspected`
-- `deaths_confirmed`
-- `deaths_all`
+- `otss_cases_all`
+- `otss_cases_probable`
+- `otss_cases_suspected`
+- `otss_cases_confirmed`
+- `otss_deaths_all`
+- `otss_deaths_probable`
+- `otss_deaths_suspected`
+- `otss_deaths_confirmed`
+- `otss_basic_reproductive_number` 
 
 `all` is included in the predefineds because sometime there is not a breakdown into `probable`, `suspected`, `confirmed` with which to apply the equation `all = probable + suspected + confirmed` and furthermore that equation may not even hold true with the provided numbers.
 

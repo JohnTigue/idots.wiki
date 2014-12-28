@@ -195,7 +195,7 @@ var regionCases = [
 ### Liberia's site
 [ebolainliberia.org](http://ebolainliberia.org/dashboard.html)  
 
-This is good work. This is an excellent example for how this should be done. 
+This is good work. This is an excellent example for how this should be done. The map is implemented via CartoDB, an high quality service.
 
 **The interesting part**: they have a separate counter for "hcw" i.e. Health Care Workers. This brings in a whole new dimension to the data, sub-sets of a population. The API will need to handle this in an expandable way. For example, perhaps the breakdown is "male" and "female" and "child." Point is the API needs to be able to allow use of arbitrary labels for subsets. (Call these "population-id" or such? Dunno.)
 

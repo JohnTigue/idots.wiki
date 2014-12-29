@@ -1,6 +1,6 @@
 The `outbreak_time_series_reader` module is JavaScript which can read data conforming to the [[Outbreak Time Series Specification]] (The Spec, also abbreviated in the code as the prefix `otss_*`). It can read all three serializations defined in The Spec. 
 
-Relavant convenience utilities are also provided, for example 'outbreak.time_series.maximums.otss_cases_all' is a count of the maximum value of `otss_cases_all` encountered while reading a Outbreak Time Series document, which is useful for scaling.
+Relavant convenience utilities are also provided, for example `outbreak.time_series.maximums.otss_cases_all` is a count of the maximum value of `otss_cases_all` encountered while reading a Outbreak Time Series document, which is useful for scaling.
 
 ## Table of Contents
 - [Introduction](#introduction)

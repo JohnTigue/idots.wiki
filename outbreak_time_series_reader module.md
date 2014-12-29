@@ -29,19 +29,19 @@ aPopulation.deaths.confirmed === aPopulation.attributes( "deathsConfirmed" ).val
 aPopulation.deaths.suspected === aPopulation.attributes( "deathsSuspected" ).value;
 ```
 
-### `outbreak` <a name='outbreak`></a>
-An outbreak has 2 members:
+### outbreak <a name='outbreak`></a>
+An `outbreak` has 2 members:
 - `metadata`
 - `time_series
 
-#### `metadata` <a name='metadata'></a>
+#### outbreak.metadata <a name='metadata'></a>
 ##### `payload_manifest`
 This is a quick summary of which data attributes where actually found while parsing a Resource.
 
-#### `time_series` <a name='time_series'></a>
+#### outbreak.time_series <a name='time_series'></a>
 A `time_series` is a sequence of `time_intervals`, and some metadata.
 
-##### `maximums` <a name='maximums'></a>
+##### outbreak.time_series.maximums <a name='maximums'></a>
 After loading an Outbreak Time Series document, 'outbreak.time_series.maximums' will have the maximum encountered value for all population properties found in the docs that begin with the prefix `otss_`. 
 
 So, if the document has data for:

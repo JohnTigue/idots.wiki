@@ -46,9 +46,9 @@ After loading an Outbreak Time Series document, 'outbreak.time_series.maximums' 
 - `otss_basic_reproductive_number`
 
 Then there will be the following properties:
-- 'outbreak.time_series.maximums.otss_cases_all'
-- 'outbreak.time_series.maximums.otss_deaths_all'
-- 'outbreak.time_series.maximums.otss_basic_reproductive_number'
+- `outbreak.time_series.maximums.otss_cases_all`
+- `outbreak.time_series.maximums.otss_deaths_all`
+- `outbreak.time_series.maximums.otss_basic_reproductive_number`
 
 If the data has sub-population data, the `maximums` will be across all sub-populations
 

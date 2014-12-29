@@ -39,8 +39,12 @@ An outbreak has 2 members:
 This is a quick summary of which data attributes where actually found while parsing a Resource.
 
 #### `time_series` <a name='time_series'></a>
+A `time_series` is a sequence of `time_intervals`, and some metadata.
+
 ##### `maximums` <a name='maximums'></a>
-After loading an Outbreak Time Series document, 'outbreak.time_series.maximums' will have a property with then same name as any property found in the docs that begins with the prefix `otss_`. So, if the document has data for:
+After loading an Outbreak Time Series document, 'outbreak.time_series.maximums' will have the maximum encountered value for all population properties found in the docs that begin with the prefix `otss_`. 
+
+So, if the document has data for:
 - `otss_cases_all`
 - `otss_deaths_all`
 - `otss_basic_reproductive_number`

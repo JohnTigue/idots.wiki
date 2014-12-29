@@ -6,6 +6,7 @@ The `outbreak_time_series_reader` module is JavaScript which can read data confo
   - [`outbreak`](#outbreak)
     - [`metadata`](#metadata)
     - [`time_series`](#time_series)
+      - [`maximums`](#maximums)
 - [Examples](#examples)
 
 ## Introduction <a name='introduction'></a>
@@ -38,11 +39,12 @@ An outbreak has 2 members:
 This is a quick summary of which data attributes where actually found while parsing a Resource.
 
 #### `time_series` <a name='time_series'></a>
-##### `maximums`
+##### `maximums` <a name='maximums'></a>
 After loading an Outbreak Time Series document, 'outbreak.time_series.maximums' will have a property with then same name as any property found in the docs that begins with the prefix `otss_`. So, if the document has data for:
 - `otss_cases_all`
 - `otss_deaths_all`
 - `otss_basic_reproductive_number`
+
 Then there will be the following properties:
 - 'outbreak.time_series.maximums.otss_cases_all'
 - 'outbreak.time_series.maximums.otss_deaths_all'

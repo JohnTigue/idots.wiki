@@ -1,6 +1,4 @@
-The `outbreak_time_series_reader` module is JavaScript which can read data conforming to the [[Outbreak Time Series Specification]]. It can read all three serializations defined in that spec. Related utility functions are provided.
-
-This document describe how to code against the API of `outbreak_time_series_reader`. If you are interested in issues related to the raw JSON of the Outbreak Time Series Specification, check out [[Outbreak Time Series Specification Tutorial]].
+The `outbreak_time_series_reader` module is JavaScript which can read data conforming to the [[Outbreak Time Series Specification]] (The Spec, also abbreviated in the code as the prefix `otss_`*). It can read all three serializations defined in The Spec. Related convenience utilities are also provided, for example 'outbreak.time_series.maximums.otss_cases_all' is a count of the maximum value of `otss_cases_all` encountered while reading a Outbreak Time Series document, which is useful for scaling.
 
 ## Table of Contents
 - [Introduction](#introduction)
@@ -16,9 +14,11 @@ This document describe how to code against the API of `outbreak_time_series_read
 - AngularJS
 - node.js 
 
-The main reason to use `outbreak_time_series_reader` rather than just directly ripping up the data through [the JSON object](https://es5.github.io/x15.12.html) is that you get an easy to use model of the data that you can dot into yet the data might have come from any 3 of the serializations defined in [[Outbreak Time Series Specification]]: JSON, XML, and CSV 
+This document describe how to code against the `outbreak_time_series_reader` API. If you are interested in issues related to the raw JSON of the Outbreak Time Series Specification, check out [[Outbreak Time Series Specification Tutorial]].
 
-Do not underestimate CSV in the browser context; the are significant use cases where info is exported from spreadsheets to CSV. So, if you code up an outbreak visualization in a browser primarily for a data-in-JSON context but you code against `outbreak_time_series_reader`, then folks who know how to export data from a spreadsheet program to CSV will be able to reuse your code without modification.
+The main reason to use `outbreak_time_series_reader` rather than just directly ripping up the data through [the JSON object](https://es5.github.io/x15.12.html) is that you get an easy to use model of the data that you can dot into, yet the data modeled can come from any 3 of the serializations defined in [[Outbreak Time Series Specification]]: JSON, XML, and CSV. 
+
+Do not underestimate CSV in the browser context, compared to JSON; in the humanitarian community context there are significant use cases where info is exported from spreadsheets to CSV. So, if you code up an outbreak visualization in a browser primarily for a data-in-JSON context but you nonetheless code against the `outbreak_time_series_reader` API, then folks who know how to export data from a spreadsheet program to CSV will be able to reuse your code without modification. That is, someone who can export CSV from Excell (of course, formatting the data according to the guidelines in The Spec) can immediately use your code. This use case is surprisingly prevalent in the humanitarian community. They will shower you with roses.
 
 ## Object model<a name='object_model'></a>
 The `outbreak_time_series_reader` JavaScript object model is simply the abstract model of the [[Outbreak Time Series Specification]] realized in JavaScript. There is a one-to-one correspondence between each part of the abstract model and the various object types described here. There are also conveniences added in, e.g.:
@@ -38,7 +38,17 @@ An outbreak has 2 members:
 This is a quick summary of which data attributes where actually found while parsing a Resource.
 
 #### `time_series` <a name='time_series'></a>
+##### `maximums`
+After loading an Outbreak Time Series document, 'outbreak.time_series.maximums' will have a property with then same name as any property found in the docs that begins with the prefix `otss_`. So, if the document has data for:
+- `otss_cases_all`
+- `otss_deaths_all`
+- `otss_basic_reproductive_number`
+Then there will be the following properties:
+- 'outbreak.time_series.maximums.otss_cases_all'
+- 'outbreak.time_series.maximums.otss_deaths_all'
+- 'outbreak.time_series.maximums.otss_basic_reproductive_number'
 
+If the data has sub-population data, the `maximums` will be across all sub-populations
 
 ## Examples <a name='examples'></a>
 var anOutbreakReader = require("outbreak_time_series_reader");

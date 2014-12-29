@@ -13,9 +13,9 @@ Relavant convenience utilities are also provided, for example `outbreak.time_ser
 
 ## Introduction <a name='introduction'></a>
 `outbreak_time_series_reader` is a JavaScript module which works with:
-- Web browsers (stand alone)
-- AngularJS
-- node.js 
+- web browsers (stand alone)
+- the AngularJS framework in a browser
+- node.js, in a server or the command line
 
 This document describe how to code against the `outbreak_time_series_reader` API. If you are interested in issues related to the raw JSON of the Outbreak Time Series Specification, check out [[Outbreak Time Series Specification Tutorial]].
 

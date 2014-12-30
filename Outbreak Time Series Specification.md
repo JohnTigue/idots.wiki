@@ -224,6 +224,12 @@ D3.js has CSV reading capability built-in.
 
 (Caitlin Rivers' CSV)[https://github.com/cmrivers/ebola/blob/master/country_timeseries.csv] has column names like `Date`, `Day`, `Cases_Guinea`, `Deaths_Guinea`, ... and it goes on for each country. Note `Cases_UnitedStates` doesn't look like any standard.
 
+Here's Megginson using #HXL with exactly the tags I want:  
+http://demo.hxlstandard.org/data/rowca-gin-adm2/2014-11-11+04%3A14%3A43.241623/data
+- #adm1	#adm1_id
+- #adm2	#adm2_id
+
+
 Johnson and Capelo are using #HXL in [the treatment centers spreadsheet](https://docs.google.com/spreadsheets/d/1iR-JFC3CUykIHfw88Plvfoukvww6AZaf-EYYrOn_KYw/edit#gid=1656685143)
 - #status	
 - #loc_id	

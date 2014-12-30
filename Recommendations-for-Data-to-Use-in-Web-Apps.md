@@ -1,5 +1,7 @@
 Web developers looking for data on the 2014 Ebola outbreak in West Africa may consider this short list. 
 
+For further data, http://eboladata.org is good for multiple types of data. For information coming from the humanitarian community, the [[HDX Repository]] is developing into the premiere site.
+
 ## Outbreak timeseries
 The best datasets for timeseries are: 
 - [Caitlin Rivers' ebola repo](https://github.com/cmrivers/ebola) (CSV)

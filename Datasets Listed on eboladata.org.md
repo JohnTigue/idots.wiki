@@ -65,17 +65,13 @@ Moving forward with `Sub-national time series data on Ebola cases and deaths in 
 ## Long answer
 The EbolaMapper widget will need datasources (i.e. the app and the data are separate things, with the data source being specified via an HTTP URL). We'll need to come up with an API aka data structure to that data but first let's see which of the above 14 are candidates for feeding to EbolaMapper.
 
-The following are quick notes on each of the data sources
+The following are quick notes on each of the listed data sources, [sorted by title](http://eboladata.org/dataset?query=&sort_by=title&sort_order=ASC).
+
 ##### Caitlin Rivers' GitHub
 http://eboladata.org/dataset/caitlin-rivers-github  
 - The github links have high quality CSV files. 
 - The DataMart stuff mentions APIs but download of files required login, so passed on.
 Good stuff. The basis of many folks numbers. See [[Other Coders#caitlin-rivers]] for more info.
-
-##### Democratic Republic of Congo Indicators
-http://eboladata.org/dataset/democratic-republic-congo-indicators  
-This is a subset of Caitlin Rivers' GitHub.  
-Ignore this entry but **do** check out her repo. 
 
 ##### CrisisNet Ebola data
 http://eboladata.org/dataset/crisisnet-ebola-data  
@@ -83,6 +79,11 @@ This does have JSON. Not really clear what's going on or what is available. They
 
 https://twitter.com/IgorBrigadir/status/538006710347386880:  
 >has anyone come across a nice API that simply wraps other APIs? e.g. access to municipal data stored across multiple departments... @mikedewar @knowtheory I think @CrisisNET has something like what you describe. Pulls Data from many sources, exposing a single API... we cache transformed/augmented data in the format we use and credit the original source. It's a like a data warehouse.
+
+##### Democratic Republic of Congo Indicators
+http://eboladata.org/dataset/democratic-republic-congo-indicators  
+This is a subset of Caitlin Rivers' GitHub.  
+Ignore this entry but **do** check out her repo. 
 
 ##### Ebola Treatment Centres, Isolation Wards, Hospitals and Transit Centres
 http://eboladata.org/dataset/ebola-treatment-centres-isolation-wards-hospitals-and-transit-centres  

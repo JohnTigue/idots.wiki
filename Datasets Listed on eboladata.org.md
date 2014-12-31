@@ -16,44 +16,50 @@ The datasets are listed at http://eboladata.org/dataset. The first dataset seems
 | 2014-11-22 | 27 |
 | 2014-11-23 | 30 |
 | 2014-11-24 | 32 |
-| 2014-12-13 | 35 (latest 3 not inspected yet)|
+| 2014-12-13 | 35 |
+| 2014-12-31 | 36 |
 
 [This link](http://eboladata.org/dataset?sort_by=changed&sort_order=DESC) lists the datasets by date-modified, useful for checking for new stuff. 
 
 Following are the datasets listed on http://eboladata.org/dataset, [as sorted by title by eboladata.org](http://eboladata.org/dataset?query=&sort_by=title&sort_order=ASC). The `Useful` column indicates whether the dataset might be useful for developing the [[Outbreak Time Series Specification]] and visualizations that would use Outbreak Dashboard API. This essentially means JSON, well structured XML (not some random xhtml page), or CSV. Randomly structured HTML pages and PDFs do not qualify (others are already on the screen scraping machinery issue). This is not a judgement of the dataset's usefulness in other contexts.
 
 | Useful | Name |
-|---|----|
+|-----|----|
 | Yes | Caitlin Rivers' GitHub |
-| ? | CrisisNet Ebola data |
-| No |  Democratic Republic of Congo Indicators |
-| Yes | Ebola Treatment Centres, Isolation Wards, Hospitals and Transit Centres |
-| ? | Ebola Twitter Data |
+| ?   | CrisisNet Ebola data |
+| No  | Democratic Republic of Congo Indicators |
+| Yes | Ebola Treatment Centers or Units |
+| No  | Ebola Treatment Centres, Isolation Wards, Hospitals and Transit Centres |
+| ?   | Ebola Twitter Data |
 | Yes | Ebola Virus Disease in West Africa — The First 9 Months of the Epidemic and Forward Projections |
 | Yes | Ebola in Liberia |
 | Yes | EbolaBigData.org Case Counts |
-| No | Esri Disaster Response Program |
+| No  | Esri Disaster Response Program |
 | Yes | Flowminder Estimated Mobility Patterns for West Africa |
-| ? | Guinea official socio economic statistics |
+| ?   | Guinea official socio economic statistics |
 | Yes | Health Map RSS |
 | Yes | Humanitarian Data Exchange |
-| No | Liberia Ministry of Health & Social Welfare |
-| No | Liberia official economic data |
-| No | Liberia official regional statistics |
-| No | Liberia official trade data |
+| No  | Liberia Ministry of Health & Social Welfare |
+| No  | Liberia official economic data |
+| No  | Liberia official regional statistics |
+| No  | Liberia official trade data |
 | Yes | NetHope Open Humanitarian Data Repository |
 | Yes | Non-Governmental Organizations Responding to Ebola |
 | Yes | Open Street Map - Republic of Sierra Leone |
 | Yes |  OpenStreetMap - Republic of Guinea |
 | Yes | OpenStreetMap - Republic of Liberia |
-| No | ReliefWeb |
-| No | Sierra Leone Open Government Initiative |
-| No | Sierra Leone official regional statistics |
+| No  | ReliefWeb |
+| No  | Sierra Leone Health Facilities |
+| No  | Sierra Leone Ministry of Health and Sanitation |
+| No  | Sierra Leone Open Government Initiative |
+| No  | Sierra Leone official regional statistics |
 | Yes | Spatio-Temporal Epidemiological Modeler Ebola Parameter Comparison |
-| Yes |    Sub-national time series data on Ebola cases and deaths in Guinea, Liberia, Sierra Leone, Nigeria and Senegal since March 2014  |
+| No  | Standby Task Force |
+| Yes | Sub-national time series data on Ebola cases and deaths in Guinea, Liberia, Sierra Leone, Nigeria and Senegal since March 2014  |
 | Yes | The Microbe-scope |
 | Yes | UK redcross data on cases, deaths, treatment centers |
 | Yes | Wikipedia Case Counts |
+| Yes | World Health Organisation |
 | Yes | Worldwide Flights |
 
 # Analysis
@@ -85,6 +91,15 @@ http://eboladata.org/dataset/democratic-republic-congo-indicators
 This is a subset of Caitlin Rivers' GitHub.  
 Ignore this entry but **do** check out her repo. 
 
+##### Ebola Treatment Centers or Units
+http://eboladata.org/dataset/ebola-treatment-centers-or-units  
+>This dataset represents the best-known collection of status and location of the facilities known as Ebola Treatment Centers or Ebola Treatment Units in Guinea, Liberia and Sierra Leone. Maintained by UNMEER in the HDX website.
+
+Links through to shapefiles and CSVs:  
+https://data.hdx.rwlabs.org/dataset/ebola-treatment-centers  
+
+So, HDX. Good stuff. Not the first task for EbolaMapper but perhaps.
+
 ##### Ebola Treatment Centres, Isolation Wards, Hospitals and Transit Centres
 http://eboladata.org/dataset/ebola-treatment-centres-isolation-wards-hospitals-and-transit-centres  
 Essentially a link to a google doc: http://goo.gl/pVb4GC
@@ -92,6 +107,9 @@ Essentially a link to a google doc: http://goo.gl/pVb4GC
 This is Simon Johnson and Luis Capelo work so it is good stuff.
 Notice the #HXL being used. Updated daily.
 This on [GitHub as GeoJson](https://github.com/BrcMapsTeam/Ebola_2014_West_Africa_medical_centres/blob/master/Ebola_medical_centres_open_closed_pending.geojson)
+
+**UPDATE** 2014-12-31, seems this is inactive now and the latest version is to be found at:  
+http://eboladata.org/dataset/ebola-treatment-centers-or-units
 
 ##### Ebola Twitter Data
 http://eboladata.org/dataset/ebola-twitter-data  
@@ -210,6 +228,20 @@ A link to http://reliefweb.int/disaster/ep-2014-000041-gin
 
 ReliefWeb is a good thing but these seem to be reports as PDFs and maps, not JSON, XML, or CSV.
 
+##### Sierra Leone Health Facilities
+http://eboladata.org/dataset/sierra-leone-health-facilities  
+Could be useful but duplicate of info that is already on HDX.
+
+##### Sierra Leone Ministry of Health and Sanitation
+http://eboladata.org/dataset/sierra-leone-ministry-health-and-sanitation  
+>Updates and situation reports on disease incidence, treatment statistics, contact tracing Numerical data extracted by Caitlin Rivers on GitHub: http://github.com/cmrivers/ebola Suggested uses: epidemiology, intervention planning, contact tracing
+
+2 links through to PDFs:  
+- [Ebola Virus Disease Updates](http://health.gov.sl/?page_id=576)
+- [Ebola Situation Reports](http://health.gov.sl/?page_id=583)
+
+So, good stuff but PDF and Rivers is already translating that to CSV.
+
 ##### Sierra Leone Open Government Initiative
 http://eboladata.org/dataset/sierra-leone-open-government-initiative  
 A link to http://ogi.gov.sl/content/transparency-sierra-leone-registries  
@@ -225,6 +257,14 @@ http://eboladata.org/dataset/spatio-temporal-epidemiological-modeler-ebola-param
 >This data source by the spatio-temporal epidemiological modeler (STEM) team gives epidemiological parameters for Ebola from different sources.
 
 A small CSV ebola_param_comparison.csv, seems to be the output of a modeler of this ebola by country. E.g. Basic Reproductive Number, #day from onset to end of infectiousness.
+
+##### Standby Task Force
+http://eboladata.org/dataset/standby-task-force  
+>Comprehensive crowd-sourced maps of health facilities and related data: hospitals, laboratories, Ebola treatment centers, health centers, pharmacies Suggested uses: intervention and health facility planning, humanitarian resource allocation
+
+A link to http://standbytaskforce.maps.arcgis.com/home/gallery.html
+
+SBTF is doing great work. The above link can be followed to their [tools](http://standbytaskforce.maps.arcgis.com/home/gallery.html#c=organization&o=modified&f=tools) but that wasn't showing any content on 2014-12-31. There has to be more but this link is not the way forward.
 
 ##### Sub-national time series data on Ebola cases and deaths in Guinea, Liberia, Sierra Leone, Nigeria and Senegal since March 2014  
 http://eboladata.org/dataset/sub-national-time-series-data-ebola-cases-and-deaths-guinea-liberia-sierra-leone-nigeria-and
@@ -249,13 +289,17 @@ http://eboladata.org/dataset/wikipedia-case-counts
 
 A link to http://en.wikipedia.org/wiki/Ebola_virus_epidemic_in_West_Africa#Understanding_the_data_and_its_limitations
 
-##### World Health Organisation - Ebola data
-http://eboladata.org/dataset/world-health-organisation-ebola-data  
+##### World Health Organisation
+http://eboladata.org/dataset/world-health-organisation  
 >Ebola data and news maintained by the World Health Organisation... Not an API but the WHO website with news and data.
 
-A link to: http://www.who.int/csr/disease/ebola/en/
-
+A link to: http://www.who.int/csr/disease/ebola/en/  
 Not accepted for this project since others are working on the screen scraping route.
+
+**UPDATE** by 2014-12-31 this has more links some of which are directly useful:  
+- [Sit Reps](http://apps.who.int/gho/data/node.ebola-sitrep) in "csv, Excel, html, xml"
+- [Sit Reps, more detail](http://www.who.int/csr/disease/ebola/situation-reports/en/)
+- http://maps.who.int/MapGallery/ (maps; but raw data?)
 
 ##### Worldwide Flights
 http://eboladata.org/dataset/worldwide-flights  

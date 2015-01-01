@@ -218,7 +218,7 @@ Metadata:
 - #report_date
 - #to_date
 - #from_date
-- #period_date
+- #period_date (e.g. http://hxlstandard.org/standard/tagging/ Notice Year gets #period_date)
 
 Maybe:
 - #status	

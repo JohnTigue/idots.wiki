@@ -185,3 +185,53 @@ This CSV serialization does not do the above for two reasons.
 
 1. Simply because that is not what is seen in practice.
 2. To implement an equivalent to the JSON serialization's `populations_index` and `locations_index` would require more than a single CSV files, which is not desirable given the use case of someone exporting data from a spread sheet to CSV.
+
+# BELOW HERE: came from spec
+Why? The most important reason is to make it easy for users to deploy. Humanitarians seem to be into their spreadsheets. With spreadsheet apps it is easy to export to CSV. With a CSV reading **EbolaMapper** humanitarians could more easily make compelling visualization they could put on the Web to raise the alarm earlier.
+
+Some of the humanitarian folks have already done the work of compiling outbreak data into CSV files. So, this is the easiest way for many folks to feed data to **EbolaMapper**. 
+
+**TODO** this is a CSV only comment:  
+It might seem obvious that constantly repeating a string for location name repeatedly should be replace by a reference to an ID in order to make the JSON more compact. This starts to get complicated for folks manually exporting data from a spreadsheet to CSV. A future version of this API may well address this inefficiency.
+
+The `outbreak_time_series_reader.js` JavaScript Library can read this information?
+
+D3.js has CSV reading capability built-in. 
+
+[jsonv.sh](https://github.com/archan937/jsonv.sh) A Bash command line tool for converting JSON to CSV will come in handy for taking a JSON file and dumping to CSV for testing.
+
+[D3 assumes](https://github.com/mbostock/d3/wiki/CSV) that CSV data will comply with [IEFT RFC 4180](http://tools.ietf.org/html/rfc4180) Common Format and MIME Type for Comma-Separated Values (CSV) Files.
+
+- [ ] This should be confirmed via a naive tester (someone who has never seen any of this **EbolaMapper** stuff before) but has a spreadsheet they want to visualize. See [Issue #6](https://github.com/JohnTigue/EbolaMapper/issues/6)
+
+#### How to structure your own CSV file
+**TBD [Issue #7](https://github.com/JohnTigue/EbolaMapper/issues/7)**
+
+(Caitlin Rivers' CSV)[https://github.com/cmrivers/ebola/blob/master/country_timeseries.csv] has column names like `Date`, `Day`, `Cases_Guinea`, `Deaths_Guinea`, ... and it goes on for each country. Note `Cases_UnitedStates` doesn't look like any standard.
+
+Here's Megginson using #HXL with exactly the tags I want:  
+http://demo.hxlstandard.org/data/rowca-gin-adm2/2014-11-11+04%3A14%3A43.241623/data
+- #adm1	#adm1_id
+- #adm2	#adm2_id
+
+Johnson and Capelo are using #HXL in [the treatment centers spreadsheet](https://docs.google.com/spreadsheets/d/1iR-JFC3CUykIHfw88Plvfoukvww6AZaf-EYYrOn_KYw/edit#gid=1656685143)
+- #status	
+- #loc_id	
+- #country	
+- #adm1 #adm1_id	
+- #adm2#adm2_id	
+- #loc #loctype	
+- #status	
+- #people_num	
+- #x_notes	
+- #report_date	
+- #source_lnk	
+- #from_date	
+- #to_date	
+- #loc_lnk	
+- #lat_deg	
+- #lon_deg	
+- #x_verified	
+- #people_num
+
+An HXL demo: http://demo.hxlstandard.org/data/sbtf-lbr-health/map?tag=loc&org=sc-uk

@@ -189,76 +189,63 @@ This will fetch just the top line numbers i.e. the Metadata and Summary info but
 `http://outbreakapis.com/v1/ebola-2014/top-line`
 
 ### CSV <a name='csv-serialization'></a>
-Why? The most important reason is to make it easy for users to deploy. Humanitarians seem to be into their spreadsheets. With spreadsheet apps it is easy to export to CSV. With a CSV reading **EbolaMapper** humanitarians could more easily make compelling visualization they could put on the Web to raise the alarm earlier.
+The info needed to model an outbreak is rather simple and CSV suffices i.e. a single table. 
 
-Some of the humanitarian folks have already done the work of compiling outbreak data into CSV files. So, this is the easiest way for many folks to feed data to **EbolaMapper**. 
+ [IEFT RFC 4180](http://tools.ietf.org/html/rfc4180) Common Format and MIME Type for Comma-Separated Values (CSV) Files.
 
 **TODO** what? cram GeoJSONs into a column? Maybe just OGC CRS URNs?  
 
-**TODO** this is a CSV only comment:  
-It might seem obvious that constantly repeating a string for location name repeatedly should be replace by a reference to an ID in order to make the JSON more compact. This starts to get complicated for folks manually exporting data from a spreadsheet to CSV. A future version of this API may well address this inefficiency.
+This is kinda weird from a design perspective but CSV does break down at some level of complexity. So, what we have here is a failure... no we have a HATEOAS API where the leaves of the hyperlinked structure are CSV files. In other words an xhtml file with links to multiple CSV files. Well, not necessarily: a CSV table could link to another CSV file (right? is that still Hyper? they call JSON Hyper so... yeah?)). With this view then folks could be given a blank template spreadsheet file with multiple tables in it. They fill out the tables (or just use it to see what they need to do in their pre-existing spreadsheet). Then a standard CSV export would generated multiple CSV files, right? And that there is you HATEOAS mult-table datastructure, no? Weird stuff.
 
-The info needed to model an outbreak is rather simple and CSV suffices i.e. a single table. 
+#### HXL
+Outbreak Time Series Specification maximally leverages [the HXL spec](http://hxlstandard.org/standard/dictionary/). The follow tags from [the HXL core schema](https://docs.google.com/spreadsheets/d/1En9FlmM8PrbTWgl3UHPF_MXnJ6ziVZFhBbojSJzBdLI/edit#gid=0) are used in this spec:
 
-(http://hxlstandard.org/standard/dictionary/)  
-- #crisis	Crisis description
+Cultural region info (country, state, etc.):
+- `#country`, `#country_id`
+- `#adm1`, `#adm1_id`
+- `#adm2`, `#adm2_id`
+- `#adm3`, `#adm3_id`
+- `#adm4`, `#adm4_id`
+- `#adm5`, `#adm5_id`
+
+Geographical region info:
+- `#lat_deg`: Latitude
+- `#lon_deg`: Longitude
+
+Metadata:
+- #crisis, #crisis_id
 - #data_lnk	Data origin link
-- #lat_deg	Latitude
-- #lon_deg	Longitude
+- #report_date
+- #to_date
+- #from_date
+- #period_date
 
-This is kinda weird from a design perspective but CSV does break down at some level of complexity. So, what we have here is a failure... no we have a HATEOAS API where the leaves of the hyperlinked structure are CSV files. In other words an xhtml file with links to multiple CSV files. The Outbreak JavaScript Library can read this information.
-
-Note that the data source is [JSON](http://en.wikipedia.org/wiki/JSON), that is real JavaScript data which is a better API format than [CSV](http://en.wikipedia.org/wiki/Comma-separated_values), which in this context is usually the result of someone manually exporting data from a spreadsheet. Nonetheless, easy-to-use tools will need to [be able to read CSV files as data feeds (Issue #7)](https://github.com/JohnTigue/EbolaMapper/issues/7).
-
-
-D3.js has CSV reading capability built-in. 
-
-[jsonv.sh](https://github.com/archan937/jsonv.sh) A Bash command line tool for converting JSON to CSV will come in handy for taking a JSON file and dumping to CSV for testing.
-
-[D3 assumes](https://github.com/mbostock/d3/wiki/CSV) that CSV data will comply with [IEFT RFC 4180](http://tools.ietf.org/html/rfc4180) Common Format and MIME Type for Comma-Separated Values (CSV) Files.
-
-- [ ] This should be confirmed via a naive tester (someone who has never seen any of this **EbolaMapper** stuff before) but has a spreadsheet they want to visualize. See [Issue #6](https://github.com/JohnTigue/EbolaMapper/issues/6)
-
-#### How to structure your own CSV file
-**TBD [Issue #7](https://github.com/JohnTigue/EbolaMapper/issues/7)**
-
-(Caitlin Rivers' CSV)[https://github.com/cmrivers/ebola/blob/master/country_timeseries.csv] has column names like `Date`, `Day`, `Cases_Guinea`, `Deaths_Guinea`, ... and it goes on for each country. Note `Cases_UnitedStates` doesn't look like any standard.
-
-Here's Megginson using #HXL with exactly the tags I want:  
-http://demo.hxlstandard.org/data/rowca-gin-adm2/2014-11-11+04%3A14%3A43.241623/data
-- #adm1	#adm1_id
-- #adm2	#adm2_id
-
-
-Johnson and Capelo are using #HXL in [the treatment centers spreadsheet](https://docs.google.com/spreadsheets/d/1iR-JFC3CUykIHfw88Plvfoukvww6AZaf-EYYrOn_KYw/edit#gid=1656685143)
+Maybe:
 - #status	
 - #loc_id	
-- #country	
-- #adm1 #adm1_id	
-- #adm2#adm2_id	
 - #loc #loctype	
-- #status	
 - #people_num	
-- #x_notes	
-- #report_date	
-- #source_lnk	
-- #from_date	
-- #to_date	
-- #loc_lnk	
-- #lat_deg	
-- #lon_deg	
-- #x_verified	
 - #people_num
 
-An HXL demo: http://demo.hxlstandard.org/data/sbtf-lbr-health/map?tag=loc&org=sc-uk
+##### New tags
+See [HXL hashtag dictionary](http://hxlstandard.org/standard/dictionary/), Section 1.1, Tag Format:
+- should start with `#x_`
+- should end with
+  - (none)	Plain, human-readable text (e.g. a placename).
+  - _date	A date or time period (e.g. 2012).
+  - _deg	Degrees of latitude or longitude.
+  - _id	A code or unique identifier (e.g. a P-code from the Common Operational Datasets).
+  - _lnk	A URL (web link).
+  - _num	A numeric value.
 
 #### CSV examples
 **TBD**
 
 #### HTML
-The same #HXL tags as used in the CSV serialization can also be put in an HTML table. 
+**OR is this XML subsection?**
 
-If the page/blog post has the hashtag #outbreak_time_series then GOMNO can find it via search engines and index the numbers.
+The same #HXL tags as used in the CSV serialization can also be put in an HTML table. 
+If the page/blog post has the hashtag #GOMNO #outbreak_time_series then GOMNO can find it via search engines and index the numbers.
 
 
 ### XML <a name='xml-serialization'></a>

@@ -134,6 +134,8 @@ Location information can be specified in two ways: by name or by coordinates.
   - [ISO 3166](http://en.wikipedia.org/wiki/ISO_3166) specifically ISO 3166-1 numeric-3 and ISO 3166-2.
   - [ISO 3166]((http://en.wikipedia.org/wiki/ISO_3166-2)) country subdivision codes
 
+If both a name and coordinates are provided, the coordinates MUST be used over any point derived from the name. For example, if the name is an ADM2 code that code's geo-centroid MUST not be used over the explicitly provided coordinates.
+
 For reasons of localization, [ISO 3166-1 numeric](http://en.wikipedia.org/wiki/ISO_3166-1_numeric) (a.k.a. numeric-3) country codes are used for location identification, rather than the alpha-2 or alpha-3 codes.
 
 [ISO 3166-2] country subdivision codes "are represented as the alpha-2 code for the country, followed by up to three characters." So if a `location` value starts with a numeral it is an 3166-1 value; if it starts with a alpha then it is a 3166-2 value.

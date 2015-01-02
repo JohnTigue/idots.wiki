@@ -198,7 +198,7 @@ The info needed to model an outbreak is rather simple and CSV suffices i.e. a si
 This is kinda weird from a design perspective but CSV does break down at some level of complexity. So, what we have here is a failure... no we have a HATEOAS API where the leaves of the hyperlinked structure are CSV files. In other words an xhtml file with links to multiple CSV files. Well, not necessarily: a CSV table could link to another CSV file (right? is that still Hyper? they call JSON Hyper so... yeah?)). With this view then folks could be given a blank template spreadsheet file with multiple tables in it. They fill out the tables (or just use it to see what they need to do in their pre-existing spreadsheet). Then a standard CSV export would generated multiple CSV files, right? And that there is you HATEOAS mult-table datastructure, no? Weird stuff.
 
 #### HXL
-Outbreak Time Series Specification maximally leverages [the HXL spec](http://hxlstandard.org/standard/dictionary/). The follow tags from [the HXL core schema](https://docs.google.com/spreadsheets/d/1En9FlmM8PrbTWgl3UHPF_MXnJ6ziVZFhBbojSJzBdLI/edit#gid=0) are used in this spec:
+Outbreak Time Series Specification maximally leverages [the HXL spec](http://hxlstandard.org/standard/dictionary/), including the idea that column headers should not be data (e.g. year2014, year2015, etc.), as that hinders reusability. The follow tags from [the HXL core schema](https://docs.google.com/spreadsheets/d/1En9FlmM8PrbTWgl3UHPF_MXnJ6ziVZFhBbojSJzBdLI/edit#gid=0) are used in this spec:
 
 Cultural region info (country, state, etc.):
 - `#country`, `#country_id`

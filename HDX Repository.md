@@ -37,6 +37,9 @@ GitHub: https://github.com/OCHA-DAP/hdxviz-ebola-cases-total
 
 This is very important, see [[JSON Ebola2014 Data Found on the Web|JSON Ebola2014 Data Found on the Web#the-hdx-ebola-dashboard]] for detailed analysis.
 
+2015-01-07: found this:  
+http://docs.hdx.rwlabs.org/west-africa-ebola-outbreak-visualization/
+
 #### The ebola narrative
 [In 2014-08 Capelo was contributing](https://github.com/luiscape/Ebola-Narrative/network) to [an ebola narrative](http://simonbjohnson.github.io/Ebola-Narrative/). It's D3.js-based and can run (tested by JFT) via `file://` URLs so it should be easily offlined, which is one of the things I am interested in.
 

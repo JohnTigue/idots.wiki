@@ -1,19 +1,19 @@
 This is the start page of the wiki for the **EbolaMapper** project. 
 
 ## Table of Contents
-- [Introduction](#)
+- [Introduction](#introduction)
 - [Scope](#scope)
 - [Status, schedule, and road map](#status)
 - [Further information](#further-information)
 
-## Introduction
+## Introduction<a name='introduction'></a>
 The first mental impression **EbolaMapper** may make is that it is a collection of open source Web page widgets (a.k.a. "Web Components"), mobile apps (the "Web Components" packaged via Cordova, a.k.a. PhoneGap), and related tools for visualizing epidemiological outbreaks, including the 2014 Ebola Outbreak in West Africa. 
 
 Arguably more important than pretty visualizations, this project also defines the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]], a simple spec for expressing outbreak timelines through APIs over the Web, as well as over other network protocols such as email or file systems.
 
 The "why" of **EbolaMapper** is discussed on [[the Goals page|Goals]].
 
-## Scope
+## Scope<a name='scope'></a>
 Together the visualization tools and the data spec can be deployed over non-exotic Web and Internet infrastructure technologies to create a global epidemiological outbreak monitoring network, Internet style without the architectural weakness of a centralized authority so that the network can continue to work in times of extreme crisis.
 
 Note that the scope of the project is intentionally limited to **population level information only**; out of scope are issues like contact tracing, the use of private phone data, or anything that involves "personally identifiable information" (PII), even if such information is anonymized. 

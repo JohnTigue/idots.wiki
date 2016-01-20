@@ -1,4 +1,4 @@
-This is the start page of the wiki for the **EbolaMapper** project. 
+This is the start page of the wiki for the **Outbreak Time Series** project. 
 
 ## Table of Contents
 - [Introduction](#introduction)
@@ -7,25 +7,25 @@ This is the start page of the wiki for the **EbolaMapper** project.
 - [Further information](#further-information)
 
 ## Introduction<a name='introduction'></a>
-The first mental impression **EbolaMapper** may make is that it is a collection of open source Web page widgets (a.k.a. "Web Components"), mobile apps (the "Web Components" packaged via Cordova, a.k.a. PhoneGap), and related tools for visualizing epidemiological outbreaks, including the 2014 Ebola Outbreak in West Africa. 
+The first mental impression **Outbreak Time Series Project** may make is that it is a collection of open source Web page widgets (a.k.a. "Web Components"), mobile apps (the "Web Components" packaged via Cordova, a.k.a. PhoneGap), and related tools for visualizing epidemiological outbreaks, including the 2014 Ebola Outbreak in West Africa. 
 
 Arguably more important than pretty visualizations, this project also defines the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]], a simple spec for expressing outbreak timelines through APIs over the Web, as well as over other network protocols such as email or file systems.
 
-The "why" of **EbolaMapper** is discussed on [[the Goals page|Goals]].
+The "why" of **Outbreak Time Series Spec** is discussed on [[the Goals page|Goals]].
 
 ## Scope<a name='scope'></a>
 Together the visualization tools and the data spec can be deployed over non-exotic Web and Internet infrastructure technologies to create a global epidemiological outbreak monitoring network, Internet style without the architectural weakness of a centralized authority so that the network can continue to work in times of extreme crisis.
 
 Note that the scope of the project is intentionally limited to **population level information only**; out of scope are issues like contact tracing, the use of private phone data, or anything that involves "personally identifiable information" (PII), even if such information is anonymized. 
 
-Nor is this project about fulfilling roles such as what [Oxford's SEEG](http://seeg.zoo.ox.ac.uk/who-cc-in-geospatial-disease-modelling) is becoming. SEEG closely collaborates with the WHO and has private agreements with multiple governments to centralize potentially sensitive information. Think of those a backend services; **EbolaMapper** is very much an edge-of-network front end, Internet focused effort designed to work even when the is no connection to the global network.
+Nor is this project about fulfilling roles such as what [Oxford's SEEG](http://seeg.zoo.ox.ac.uk/who-cc-in-geospatial-disease-modelling) is becoming. SEEG closely collaborates with the WHO and has private agreements with multiple governments to centralize potentially sensitive information. Think of those a backend services; **Outbreak Time Series Spec** is very much an edge-of-network front end, Internet focused effort designed to work even when the is no connection to the global network.
 
 These tools were initially developed during the 2014 Ebola Outbreak in West Africa. As such they are specifically designed to work in situations where connectivity to the Internet is limited or intermittent. This is actually one of the features that sharply differentiates this project from other excellent visualizations tools, which usually require a connection to dynamic Web servers. 
 
-The project has been mindfully designed with an eye for multiple use, that is there is nothing Ebola 2014 specific under the hood. As such the software will be at the ready for the next outbreak which will happen within three or four year (according to folks who know about such things). Hopefully this will help accelerate the crisis response next time.
+The project has been mindfully designed with an eye for multiple use, that is there is nothing Ebola 2014 specific under the hood although that crisis is what engendered this effort. As such the software will be at the ready for the next outbreak which will happen within three or four year (according to folks who know about such things). Hopefully this will help accelerate the crisis response next time.
 
 ### Users
-Potential users of **EbolaMapper** include:
+Potential users of **Outbreak Time Series Spec** include:
 - [News organizations large and small](http://theconversation.com/a-tale-of-two-epidemics-media-reporting-on-ebola-34803)
 - Governments large and small
 - NGOs who need highly engaging tools with which to promote their causes
@@ -36,14 +36,14 @@ A lot of work has gone into this project but at this time (mid December 2014) ac
 
 Currently (mid December 2014), the main development is on the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]], the low level code to read documents conformant to The Spec, trivial HTML visualizations of the data (barebones UI), and a site with Web services to supply the data (Milestone 1). Basic HTML5 offline-able (a poor man's mobile app) D3.js-based visualizations are next (Milestone 2). 
 
-**The goal is to have Milestone 2 completed by January 9th, 2015.** Specifically, that means a world class ebola dashboard running on gomno.org, which will also be the site serving [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]] data feeds of the 2014 Ebola Outbreak in West Africa. Additional proof of the architecture will involve having the **EbolaMapper** dashboard white labeled at other sites. 
+**The goal is to have Milestone 2 completed by January 9th, 2015.** Specifically, that means a world class ebola dashboard running on gomno.org, which will also be the site serving [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]] data feeds of the 2014 Ebola Outbreak in West Africa. Additional proof of the architecture will involve having the **Outbreak Time Series Widgets** dashboard white labeled at other sites. 
 
 Once fundamental outbreak monitoring is working in Web browsers, sufficient to be comparable to other existing ebola dashboards, the Cordova packaging of the dashboard "Web Components" into mobile apps is next (Milestone 3). At that point in time the the outbreak monitoring network infrastructure will be minimally functional across multiple servers and multiple clients, and the dev build system will wired up such that development can be scaled and wide spread engagement with deploy targets can begin.
 
 Next step would be adding outbreak detection algorithms for monitoring as well as notification machinery, including Atom feeds and email. Twitter integration would follow after that.
 
 For details on the status of work, the kanban is on HuBoard:
-https://huboard.com/JohnTigue/EbolaMapper/
+https://huboard.com/JohnTigue/outbreak_time_series/
 
 ## Further information
 A good non-technical summary of how this project started and its status in December 2014 is the [[AODG Report 1 from John Tigue]].
@@ -63,11 +63,11 @@ Does this sound interesting? Well, get some caffeine and check out the [[To Do L
 <!--
 # Uses
 - Deploy to your Web site   
-**EbolaMapper** is easily [[styled and customized|White Label]].
+**Outbreak Time Series Widgets** is easily [[styled and customized|White Label]].
 - Create videographics  
-Load it up in full screen, dial in the UI on what you want to discuss, and [[record a screencast|Videographics]] with the help of **EbolaMapper**
+Load it up in full screen, dial in the UI on what you want to discuss, and [[record a screencast|Videographics]] with the help of **Outbreak Time Series Widgets**
 - Generate static maps  
-**EbolaMapper** uses SVG under the hood which means that high quality static images can be created, as either raster or PDF files.
+**Outbreak Time Series** uses SVG under the hood which means that high quality static images can be created, as either raster or PDF files.
 - Fork it  
 This project is in the public domain
 -->

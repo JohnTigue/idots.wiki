@@ -1,6 +1,9 @@
 ## Requirements <a name='requirements'></a>
 This document enumerates requirements for the Outbreak Time Series Specification. The hub document for the spec is [[Outbreak Time Series Specification Overview]].
 
+### Be compliant with the W3C's CSV on the Web effort
+The W3C has been working on [CSV on the Web](https://www.w3.org/standards/techs/csv#w3c_all). This project should comply with all their recommendations.
+
 ### Work with GeoJSON and TopoJSON
 GeoJSON has an openend extension mechanism, `properties`. This is a place where Outbreak Time Series data can be attached.  
 http://geojson.org/geojson-spec.html

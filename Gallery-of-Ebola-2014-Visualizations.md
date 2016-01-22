@@ -1,4 +1,4 @@
-This page is a collection of Ebola outbreak visualizations that are based on **EbolaMapper**. All viz listed on this page are based on **EbolaMapper**. For visualizations **NOT** based on **EbolaMapper** see [[Gallery of Ebola Visualizations Found Across the Web]].
+This page **will be* a collection of visualizations based on `outbreak_mapper` visualizing the 2014 Ebola outbreak. All visualizations listed on this page are **to be** based on `outbreak_mapper`. For visualizations based on software **other** than `outbreak_mapper` see [[Gallery of Ebola Visualizations Found Across the Web]].
 
 ## Examples
 Donald Knuth put it well:

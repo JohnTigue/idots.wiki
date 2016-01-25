@@ -1,10 +1,10 @@
-This page is a collection of ebola outbreak visualizations found on the Web. All visualizations listed on this page are **not** based on **EbolaMapper**. This gallery is broken down into three sections according to the level of interactivity of the visualization. 
+This page is a collection of ebola outbreak visualizations found on the Web. All visualizations listed on this page are **not** based on **outbreak_mapper**. This gallery is broken down into three sections according to the level of interactivity of the visualization. 
 
 The single best example is the first one, which is from The New York Times. It would seem that the NYT's hiring of Mike "Mr. D3" Bostock is paying off handsomely.
 
 Click on any image below to check out the visualization.
 
-<!-- For visualizations based on **EbolaMapper** see [[Gallery of EbolaMapper Visualizations]]. -->
+<!-- For visualizations based on **outbreak_mapper** see [[Gallery of outbreak_mapper Visualizations]]. -->
 
 ## High interactivity D3 based visualizations
 Viz based on [D3.js](http://d3js.org/) are by nature highly interactive. By collecting multiple D3 implementations together the audience can quickly get a feel for how D3-base viz compare to other non-D3 interactive visualizations. 
@@ -106,7 +106,7 @@ Items in this section cluster towards the highly interactive end of the spectrum
 </table>
 
 ## Low interactivity visualizations
-These viz are essentially static. Static viz can be very good and they have their place. But there are tons of those available so there really is not a problem that needs to be addressed with new tools. **EbolaMapper** is all about open sourcing highly interactive outbreak visualizations. These viz are collected here because they each have at least one interesting technique that is worth considering for inclusion in the various **EbolaMapper**-based visualizations. 
+These viz are essentially static. Static viz can be very good and they have their place. But there are tons of those available so there really is not a problem that needs to be addressed with new tools. **outbreak_mapper** is all about open sourcing highly interactive outbreak visualizations. These viz are collected here because they each have at least one interesting technique that is worth considering for inclusion in the various **outbreak_mapper**-based visualizations. 
 <table>
   <tr valign='top'>
     <td width='193'>The Economist<br/>
@@ -162,7 +162,7 @@ Goal
 This collection is maintained in order to:
 
 1. Have a centralized place on the web which provides a quick survey of what other folks have created.
-2. Set the bar for what EbolaMapper has to do better than.
+2. Set the bar for what `outbreak_mapper` has to do better than.
 3. Provide a loose list of micro-features to potentially implement. 
 4. Provide eye candy to this project.
 

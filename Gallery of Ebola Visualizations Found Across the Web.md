@@ -42,8 +42,8 @@ Viz based on [D3.js](http://d3js.org/) are by nature highly interactive. By coll
     <td width='193'>The Economist<br/>
       <a href='http://www.economist.com/blogs/graphicdetail/2014/11/interactive-ebola-map'><img src='https://johntigue.github.io/ebola-viz-twumbshots/twumbshot/economist-d3.png' width='188' /></a>
     </td>
-    <td width='193'><br/>
-      <a href=''><img src='' width='188' /></a>
+    <td width='193'>The WHO sit rep<br/>
+      <a href='http://maps.who.int/MapJournal/?appid=223bd87700304b6a87178dacfe714bd0'><img src='https://raw.githubusercontent.com/JohnTigue/ebola-viz-twumbshots/gh-pages/twumbshot/who-sit-rep.png' width='188' /></a>
     </td>
   </tr>
 

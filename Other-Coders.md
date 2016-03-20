@@ -43,4 +43,4 @@ Home page: http://www.caitlinrivers.com/
 Twitter: [@cmyeaton](https://twitter.com/cmyeaton)  
 Organization: Virginia Tech
   
-Caitlin Rivers has manually collected outbreak time series data and maintained it in [a Github repository](https://github.com/cmrivers/ebola/), which currently updates API-grade CSV files roughly daily with [27 people contributing](https://github.com/cmrivers/ebola/graphs/contributors) to the repository. 
+In the early days of the West Africa ebola outbreak, Caitlin Rivers manually collected data from the Web and maintained resulting CVS files in [a Github repository](https://github.com/cmrivers/ebola/), which was being updated roughly daily with [27 people contributing](https://github.com/cmrivers/ebola/graphs/contributors) to the repository. Eventually, the WHO started putting out numbers and the effort was wound down.

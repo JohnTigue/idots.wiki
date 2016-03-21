@@ -4,11 +4,14 @@ This document enumerates requirements for the Outbreak Time Series Specification
 ### Be compliant with the W3C's CSV on the Web effort
 The W3C has been working on [CSV on the Web](https://www.w3.org/standards/techs/csv#w3c_all). This project should comply with all their recommendations.
 
+### The core data schema must work in many data store types
+The data should be able to be easily represented in SQL, NOSQL, and big data clusters.
+
 ### Work with GeoJSON and TopoJSON
 GeoJSON has an openend extension mechanism, `properties`. This is a place where Outbreak Time Series data can be attached.  
 http://geojson.org/geojson-spec.html
 
-The work is designed to work with GeoJSON. It should be tested to work with TopoJSON
+(The work is designed to work with GeoJSON. It should be tested to work with TopoJSON but that should be a no-brainer
 
 ### Be able to work via file:// URLs
 This is so that that consumers of Outbreak Time Series API data, e.g.  **EbolaMapper**, can be distributed via, say, USB sticks. In a `file://` context URL query terms do not serve to qualify what data should be loaded from the file. This also means that HTTP POST must not be a dependency.

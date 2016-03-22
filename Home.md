@@ -7,7 +7,7 @@ This is the start page of the wiki for the **Outbreak Time Series** project.
 - [Further information](#further-information)
 
 ## Introduction<a name='introduction'></a>
-The first mental impression **Outbreak Time Series Project** may make is that it is a collection of open source Web page widgets (a.k.a. "Web Components"), mobile apps (the "Web Components" packaged via Cordova, a.k.a. PhoneGap), and related tools for visualizing epidemiological outbreaks, including the 2014 Ebola Outbreak in West Africa. 
+A decent introductory description of the **Outbreak Time Series Project** is: a collection of open source Web page widgets (a.k.a. "Web Components"), mobile apps (the "Web Components" packaged via Cordova, a.k.a. PhoneGap), and related tools for visualizing epidemiological outbreaks. The first use of the software was for the 2014 Ebola Outbreak in West Africa (software development started during that outbreak but was not a widely deployable state during the event).
 
 Arguably more important than pretty visualizations, this project also defines the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]], a simple spec for expressing outbreak timelines through APIs over the Web, as well as over other network protocols such as email or file systems.
 

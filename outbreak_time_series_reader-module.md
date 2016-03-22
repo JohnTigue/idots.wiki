@@ -5,6 +5,7 @@ Another example: `outbreak.time_series.maximums.otss_cases_all` is a count of th
 
 ## Table of Contents
 - [Introduction](#introduction)
+- [Architectural context](#context)
 - [Object model](#object_model)
   - [`outbreak`](#outbreak)
     - [`metadata`](#metadata)
@@ -23,6 +24,11 @@ This document describe how to code against the `outbreak_time_series_reader` API
 The main reason to use `outbreak_time_series_reader` rather than just directly ripping up the data through [the JSON object](https://es5.github.io/x15.12.html) is that you get an easy to use model of the data that you can dot into, yet the data modeled could have come from any one of the three serializations defined in [[Outbreak Time Series Specification]]: JSON, XML, and CSV. 
 
 Do not underestimate CSV in the browser context, compared to the more common syntax of JSON; in the humanitarian community there are significant use cases where info is exported from spreadsheets to CSV. So, if you code up an outbreak visualization in a browser primarily for a data-in-JSON context but you nonetheless code against the `outbreak_time_series_reader` API, then folks who know how to export data from a spreadsheet program to CSV will be able to reuse your code without modification. That is, someone who can export CSV from Excell (of course, formatting the data according to the guidelines in The Spec) can immediately use your code. This use case is surprisingly prevalent in the humanitarian community. They will shower you with roses.
+
+## Architectural context <a name='context'></a>
+`outbreak_time_series_reader` is just a parsers and object model generator. It is intentionally designed without assumptions of the context within which it will be used. For example it can be used in a node server or in an Angular SPA, but there are no dependencies on those context.
+
+<img title='outbreak_time_series_reader in multiple contexts' src='https://s3-us-west-2.amazonaws.com/jft-blog-images/outbreak_time_series/reader_in_multi_contexts.jpg' width='600' />
 
 ## Object model<a name='object_model'></a>
 The `outbreak_time_series_reader` JavaScript object model is simply the abstract model of the [[Outbreak Time Series Specification]] realized in JavaScript. There is a one-to-one correspondence between each part of the abstract model and the various object types described here. There are also conveniences added in, e.g.:

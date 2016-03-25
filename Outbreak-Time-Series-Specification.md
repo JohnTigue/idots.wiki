@@ -48,9 +48,11 @@ The following `population` attributes are pre-defined in this specification:
 - `otss_basic_reproductive_number` 
 - `otss_case_fatality_rate`
 
-Not all of the above attributes are guaranteed to be in an Outbreak Time Series Specification conformant Resource. Additional attribute assignments may also be enumerated as the population attribute naming mechanism is extensible.
+Not all of the above attributes are guaranteed to be in an Outbreak Time Series Specification conformant Resource. Additional attribute assignments may also be enumerated because the population attribute naming mechanism was designed to be extensible.
 
 This simple information is sufficient for high level outbreak dashboards and similar visualization to be created. 
+
+*TODO*: what about, for e.g., "cases suspected per 1000" and "cases confirmed per 1000"? The "per 1000" is a different dimension of attribute typing, no?
 
 ## Scope <a name='scope'></a>
 The following sections describe what is in scope and what is out of scope of this specification. 

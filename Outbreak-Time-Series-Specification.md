@@ -193,12 +193,11 @@ This will fetch just the top line numbers i.e. the Metadata and Summary info but
 `http://outbreakapis.com/v1/ebola-2014/top-line`
 
 ### CSV <a name='csv-serialization'></a>
-The info needed to model an outbreak is rather simple and CSV suffices i.e. a single table. 
+The info needed to model an outbreak is rather simple. CSV is already used in various outbreak modeling software. The core of an OTSS document can be expressed in a single CSV file. But this spec also defines a multi-document serialization which consists of multiple interlinking CSV files. I.e. CSV files that work together with pointers occurring between the CSV files, as is common in database serialization scenarios.
 
- [IEFT RFC 4180](http://tools.ietf.org/html/rfc4180) Common Format and MIME Type for Comma-Separated Values (CSV) Files.
-
-**TODO** what? cram GeoJSONs into a column? Maybe just OGC CRS URNs?  
-
+- [IEFT RFC 4180](http://tools.ietf.org/html/rfc4180) Common Format and MIME Type for Comma-Separated Values (CSV) Files.
+- **TODO** what? cram GeoJSONs into a column? Clearly not the geometeries, rather IDs/Names. Maybe just OGC CRS URNs?  
+- http://www.convertcsv.com/json-to-csv.htm
 This is kinda weird from a design perspective but CSV does break down at some level of complexity. So, what we have here is a failure... no we have a HATEOAS API where the leaves of the hyperlinked structure are CSV files. In other words an xhtml file with links to multiple CSV files. Well, not necessarily: a CSV table could link to another CSV file (right? is that still Hyper? they call JSON Hyper so... yeah?)). With this view then folks could be given a blank template spreadsheet file with multiple tables in it. They fill out the tables (or just use it to see what they need to do in their pre-existing spreadsheet). Then a standard CSV export would generated multiple CSV files, right? And that there is you HATEOAS mult-table datastructure, no? Weird stuff.
 
 #### HXL

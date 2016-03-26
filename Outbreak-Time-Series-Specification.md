@@ -177,6 +177,8 @@ This is the data format for outbreak info that **EbolaMapper** can read. These a
 - Times, dates, and periods are formatted according to the W3C's ISO8601 profile, [NOTE-datetime](http://www.w3.org/TR/NOTE-datetime). Here's an [overview](http://www.cl.cam.ac.uk/~mgk25/iso-time.html).
 
 ### JSON<a name='json-serialization'></a>
+[Generating JSON from Tabular Data on the Web W3C Recommendation 17 December 2015](https://www.w3.org/TR/2015/REC-csv2json-20151217/)
+
 **TODO: define the JSON schema**  
 http://en.wikipedia.org/wiki/JSON#Schema_and_Metadata
 

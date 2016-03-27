@@ -203,12 +203,12 @@ Notes:
 - [IEFT RFC 4180](http://tools.ietf.org/html/rfc4180) Common Format and MIME Type for Comma-Separated Values (CSV) Files.
 - **TODO** what? cram GeoJSONs into a column? Clearly not the geometeries, rather IDs/Names. Maybe just OGC CRS URNs?  
 - http://www.convertcsv.com/json-to-csv.htm
-- [CSVW: geospaptial representation](https://www.w3.org/TR/2016/NOTE-tabular-data-primer-20160225/#geospatial)
 
 #### CSVW
 CSV for the Web ("CSVW") is the W3C's way of working with CSV files on the web, almost like a simple database schema. Basically, now that the W3C has completed its [CSV on the Web](https://www.w3.org/2013/csvw/wiki/Main_Page) work, that working groups guidelines can simply be applied to the CSV serialization.
 
 Notes:
+- [CSVW: geospaptial representation](https://www.w3.org/TR/2016/NOTE-tabular-data-primer-20160225/#geospatial)
 - The basic encoding should be to a single CSV. But there should be *optional* alternative, more efficient encodings to multiple CSVs interlinked via HATEOAS file a la CVSW.
 - Accoring to the W3C: "These metadata documents should be served from a web server with a media type of application/csvm+json if possible." [CSV on the Web: A Primer](https://www.w3.org/TR/2016/NOTE-tabular-data-primer-20160225/)
 

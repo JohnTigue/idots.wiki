@@ -199,17 +199,19 @@ This will fetch just the top line numbers i.e. the Metadata and Summary info but
 ### CSV <a name='csv-serialization'></a>
 The info needed to model an outbreak is rather simple. CSV is already used in various outbreak modeling software. The core of an OTSS document can be expressed in a single CSV file. But this spec also defines a multi-document serialization which consists of multiple interlinking CSV files. I.e. CSV files that work together with pointers occurring between the CSV files, as is common in database serialization scenarios.
 
-Basically, now that the W3C has completed its [CSV on the Web](https://www.w3.org/2013/csvw/wiki/Main_Page) work, that working groups guidelines can simply be applied to the CSV serialization.
-
 Notes:
-- Accoring to the W3C: "These metadata documents should be served from a web server with a media type of application/csvm+json if possible." [CSV on the Web: A Primer](https://www.w3.org/TR/2016/NOTE-tabular-data-primer-20160225/)
 - [IEFT RFC 4180](http://tools.ietf.org/html/rfc4180) Common Format and MIME Type for Comma-Separated Values (CSV) Files.
 - **TODO** what? cram GeoJSONs into a column? Clearly not the geometeries, rather IDs/Names. Maybe just OGC CRS URNs?  
 - http://www.convertcsv.com/json-to-csv.htm
 This is kinda weird from a design perspective but CSV does break down at some level of complexity. So, what we have here is a failure... no we have a HATEOAS API where the leaves of the hyperlinked structure are CSV files. In other words an xhtml file with links to multiple CSV files. Well, not necessarily: a CSV table could link to another CSV file (right? is that still Hyper? they call JSON Hyper so... yeah?)). With this view then folks could be given a blank template spreadsheet file with multiple tables in it. They fill out the tables (or just use it to see what they need to do in their pre-existing spreadsheet). Then a standard CSV export would generated multiple CSV files, right? And that there is you HATEOAS mult-table datastructure, no? Weird stuff.
 
 #### CSVW
-**TBD**
+Basically, now that the W3C has completed its [CSV on the Web](https://www.w3.org/2013/csvw/wiki/Main_Page) work, that working groups guidelines can simply be applied to the CSV serialization.
+
+Notes:
+- Accoring to the W3C: "These metadata documents should be served from a web server with a media type of application/csvm+json if possible." [CSV on the Web: A Primer](https://www.w3.org/TR/2016/NOTE-tabular-data-primer-20160225/)
+
+
 
 #### HXL
 Outbreak Time Series Specification maximally leverages [the HXL spec](http://hxlstandard.org/standard/dictionary/), including the idea that column headers should not be data (e.g. year2014, year2015, etc.), as that hinders reusability. The follow tags from [the HXL core schema](https://docs.google.com/spreadsheets/d/1En9FlmM8PrbTWgl3UHPF_MXnJ6ziVZFhBbojSJzBdLI/edit#gid=0) are used in this spec:

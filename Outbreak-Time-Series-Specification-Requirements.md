@@ -2,10 +2,13 @@
 This document enumerates requirements for the Outbreak Time Series Specification. The hub document for the spec is [[Outbreak Time Series Specification Overview]].
 
 ### Be compliant with the W3C's CSV on the Web effort
-The W3C has been working on [CSV on the Web](https://www.w3.org/standards/techs/csv#w3c_all). This project should comply with all their recommendations.
+The W3C has been working on [CSV on the Web](https://www.w3.org/standards/techs/csv#w3c_all) (a.k.a CSVW). This project should comply with all their recommendations. The CSV serialization should maximally leverage CSVW
 
 ### The core data schema must work in many data store types
 The data should be able to be easily represented in SQL, NOSQL, and big data clusters.
+
+### Work with existing epidemiology tools
+For example, tools such as [GleamViz](http://www.gleamviz.org/) can already export outbreak time series to a set of CSV files. This spec should enable the repurposing of those CSV within web visualizations. From the GleamViz perspective, the `outbreak_time_series` web apps will provide a web UI player for epidemic simulations run in GleamViz (which is a desktop client, without any web UI).
 
 ### Work with GeoJSON and TopoJSON
 GeoJSON has an openend extension mechanism, `properties`. This is a place where Outbreak Time Series data can be attached.  

@@ -194,12 +194,15 @@ This will fetch all the information about the Ebola outbreak of 2014 for the who
 This will fetch just the top line numbers i.e. the Metadata and Summary info but not OutbreakTimeline. This is useful for small "ticker" widgets. The JSON is much smaller that `all-global-data`:  
 `http://outbreakapis.com/v1/ebola-2014/top-line`
 
+
+
 ### CSV <a name='csv-serialization'></a>
 The info needed to model an outbreak is rather simple. CSV is already used in various outbreak modeling software. The core of an OTSS document can be expressed in a single CSV file. But this spec also defines a multi-document serialization which consists of multiple interlinking CSV files. I.e. CSV files that work together with pointers occurring between the CSV files, as is common in database serialization scenarios.
 
 Basically, now that the W3C has completed its [CSV on the Web](https://www.w3.org/2013/csvw/wiki/Main_Page) work, that working groups guidelines can simply be applied to the CSV serialization.
 
 Notes:
+- Accoring to the W3C: "These metadata documents should be served from a web server with a media type of application/csvm+json if possible." [CSV on the Web: A Primer](https://www.w3.org/TR/2016/NOTE-tabular-data-primer-20160225/)
 - [IEFT RFC 4180](http://tools.ietf.org/html/rfc4180) Common Format and MIME Type for Comma-Separated Values (CSV) Files.
 - **TODO** what? cram GeoJSONs into a column? Clearly not the geometeries, rather IDs/Names. Maybe just OGC CRS URNs?  
 - http://www.convertcsv.com/json-to-csv.htm

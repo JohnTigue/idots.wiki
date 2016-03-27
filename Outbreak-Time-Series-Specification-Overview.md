@@ -13,7 +13,7 @@ The Spec has been designed to be intentionally simple in order to enable small, 
 
 ## Documents
 Relevant documents included the following.
-- [[Outbreak Time Series Specification Tutorial]]: an informal introduction to the Specification. The tutorial is non-normative but it is very informative. This is the place to go to quickly wrap your head around The Spec and the type of thing The Spec enables.
+- [[Outbreak Time Series Specification Primer]]: an informal introduction to the Specification. The tutorial is non-normative but it is very informative. This is the place to go to quickly wrap your head around The Spec and the type of thing The Spec enables.
 - [[Outbreak Time Series Specification]]: the core document. The Spec is a tightly worded technical document and therefore is intentionally terse. It is not the place to start learning, it is the place where the buck stops.
 - [[Outbreak Time Series Specification Requirements]]: the reqs are not as formally written as the Specification but they enumerate features of what a solution to the problem at hand should encompass.
 

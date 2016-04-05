@@ -183,7 +183,9 @@ This is the data format for outbreak info that **EbolaMapper** can read. These a
 - Times, dates, and periods are formatted according to the W3C's ISO8601 profile, [NOTE-datetime](http://www.w3.org/TR/NOTE-datetime). Here's an [overview](http://www.cl.cam.ac.uk/~mgk25/iso-time.html).
 
 ### JSON<a name='json-serialization'></a>
-For the JSON serialization, the names of items in the infoset are lowercased. For example `Timeseries` becomes `"timeseries"`.
+For the JSON serialization, the names of items in the infoset are lowercased. For example `Timeseries` becomes `"timeseries"` and `Disease name` becomes `disease_name`. 
+
+**TBD: Cannot simply the abstract names be ones that work in JSON, XML, and CSV? Does not [snake_case](https://en.wikipedia.org/wiki/Snake_case) fit the criteria?**
 
 [Generating JSON from Tabular Data on the Web W3C Recommendation 17 December 2015](https://www.w3.org/TR/2015/REC-csv2json-20151217/)
 

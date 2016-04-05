@@ -70,15 +70,21 @@ Lines listings involve PII such as name or identification number. Line listings 
 
 ## Referenced standards<a name='#referenced-standards'></a>
 The following standards are used in this specification.
-- [RFC 2119: Key words for use in RFCs to Indicate Requirement Levels](https://www.ietf.org/rfc/rfc2119.txt)
-- [RFC 4180: Common Format and MIME Type for Comma-Separated Values (CSV) Files](http://tools.ietf.org/html/rfc4180)
-- [RFC 7158: The JavaScript Object Notation (JSON) Data Interchange Format](http://tools.ietf.org/html/rfc7158)
-- [RFC 4627: The application/json Media Type for JavaScript Object Notation (JSON)](http://www.ietf.org/rfc/rfc4627.txt)
-- [The GeoJSON Format Specification](http://geojson.org/geojson-spec.html)
-- [Humanitarian Exchange Language](http://hxlstandard.org/) and its [standard dictionary](http://hxlstandard.org/standard/dictionary/)  
-- [ISO 3166: Country Codes](http://www.iso.org/iso/country_codes.htm) 
-- [RFC 5141: A Uniform Resource Name (URN) Namespace for the International Organization for Standardization (ISO)](https://tools.ietf.org/html/rfc5141)
-- [RFC 5165: A Uniform Resource Name (URN) Namespace for the Open Geospatial Consortium (OGC)](https://tools.ietf.org/html/rfc5165), specifically for [OGC CRS URNs](http://www.opengeospatial.org/ogcna)
+- CSV
+  - [RFC 4180: Common Format and MIME Type for Comma-Separated Values (CSV) Files](http://tools.ietf.org/html/rfc4180)
+  - [Model for Tabular Data and Metadata on the Web](https://www.w3.org/TR/2015/REC-tabular-data-model-20151217/)
+  - [Metadata Vocabulary for Tabular Data](https://www.w3.org/TR/2015/REC-tabular-metadata-20151217/)
+- JSON
+  - [RFC 7158: The JavaScript Object Notation (JSON) Data Interchange Format](http://tools.ietf.org/html/rfc7158)
+  - [RFC 4627: The application/json Media Type for JavaScript Object Notation (JSON)](http://www.ietf.org/rfc/rfc4627.txt)
+- Geo
+  - [The GeoJSON Format Specification](http://geojson.org/geojson-spec.html)
+  - [ISO 3166: Country Codes](http://www.iso.org/iso/country_codes.htm) 
+  - [RFC 5165: A Uniform Resource Name (URN) Namespace for the Open Geospatial Consortium (OGC)](https://tools.ietf.org/html/rfc5165), specifically for [OGC CRS URNs](http://www.opengeospatial.org/ogcna)
+- Misc
+  - [RFC 2119: Key words for use in RFCs to Indicate Requirement Levels](https://www.ietf.org/rfc/rfc2119.txt)
+  - [Humanitarian Exchange Language](http://hxlstandard.org/) and its [standard dictionary](http://hxlstandard.org/standard/dictionary/)  
+  - [RFC 5141: A Uniform Resource Name (URN) Namespace for the International Organization for Standardization (ISO)](https://tools.ietf.org/html/rfc5141)
 
 ## Terminology <a name='terminology'></a>
 #### Resource

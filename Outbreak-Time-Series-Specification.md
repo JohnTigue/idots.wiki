@@ -183,6 +183,8 @@ This is the data format for outbreak info that **EbolaMapper** can read. These a
 - Times, dates, and periods are formatted according to the W3C's ISO8601 profile, [NOTE-datetime](http://www.w3.org/TR/NOTE-datetime). Here's an [overview](http://www.cl.cam.ac.uk/~mgk25/iso-time.html).
 
 ### JSON<a name='json-serialization'></a>
+For the JSON serialization, the names of items in the infoset are lowercased. For example `Timeseries` becomes `"timeseries"`.
+
 [Generating JSON from Tabular Data on the Web W3C Recommendation 17 December 2015](https://www.w3.org/TR/2015/REC-csv2json-20151217/)
 
 **TODO: define the JSON schema**  
@@ -194,6 +196,8 @@ Note that there is a design requirement in V1 of this API that all information b
 
 
 #### JSON examples
+There are sample OTSS-compliant sample files in the repository in `test/data/otss_examples/` including `ebola_2014_west_africa.json`.
+
 This will fetch all the information about the Ebola outbreak of 2014 for the whole world (e.g. that includes the USA and Spain cases):  
 `http://outbreakapis.com/v1/ebola-2014/all-global-data`
 

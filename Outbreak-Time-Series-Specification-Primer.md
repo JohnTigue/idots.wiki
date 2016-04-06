@@ -113,7 +113,7 @@ outbreak_data:
 ```
 `metadata` defines which outbreak an `outbreak_data` applies to, the source of the data, the period and periodicity of the data, and related metadata, as well as a full enumeration of all locations referenced in the dataset and a full enumeration of all (sub)populations which the dataset applies to. For example:
 ```JavaScript
-{
+"metadata" : {
 "name" : "2014 Ebola Outbreak in West Africa Time Series, sub-national",
 "source" : "foobar",
 "period" : "2014-05-01T00:00:00Z/2015-05-07T23:59:59Z",

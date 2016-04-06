@@ -11,6 +11,8 @@ This is an informal introduction to [[Outbreak Time Series Specification]] which
 - [CSV](#csv)
 
 ## Introduction <a name='introduction'></a>
+It is simple enough for a single person to receive data about an infectious disease and quickly do ["ETL"](https://en.wikipedia.org/wiki/Extract,_transform,_load). Usually that info would come as a CSV or a spreadsheet. The core information of an outbreak time series is the table of disease metric recordings over time i.e. one simple table. One might wonder if such simple thing even needs a standardization. Nonetheless, with just a bit more structured and well-defined "metadata" (as provided by the Spec) then the task can be automated thereby enabling the automatic exchange of infectious disease time series information. Any random tool should be able to simply get an URL (or filename) to an outbreak time series and instantly (no manual ETL involved) load that data, even if the data was produced by some other tool.
+
 The Spec is a formal document meant to precisely define an outbreak time series data interchange format. Formal language should be as terse as possibly thereby reducing the possibility of errors. That is a good thing but it certainly does not make for good introductory reading. Doing so is the job of this document.
 
 Since the main envisioned use case for The Spec is the definition of APIs for Web services, this document describes how a programmer can interact with the GOMNO API which was designed based on The Spec. Other APIs can be realized from the Spec; the GOMNO API is used for illustration purposes simply because it is a concrete example with which to illustrate the concepts. 

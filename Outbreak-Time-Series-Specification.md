@@ -149,6 +149,8 @@ For reasons of localization, [ISO 3166-1 numeric](http://en.wikipedia.org/wiki/I
 [ISO 3166-2] country subdivision codes "are represented as the alpha-2 code for the country, followed by up to three characters." So if a `location` value starts with a numeral it is an 3166-1 value; if it starts with a alpha then it is a 3166-2 value.
 
 ### Populations <a name='populations' ></a>
+**(The domain term may well be "indicators" but that's an HDX label, not from the epi community.)**
+
 Example sub-populations: `male`/`female`, `<10yo`/`10yo+`, `heath_care_workers`, etc. Clearly these names are values and there is a list of know values/tags to use.
 
 There may only be one sub-population. Usually that would be `all` but that is not required to be the case.

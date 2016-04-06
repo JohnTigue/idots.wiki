@@ -111,15 +111,15 @@ outbreak_data:
   }
 }
 ```
-`metadata` defines which outbreak an `outbreak_data` applies to, the source of the data, the period and periodicity of the data, and related metadata, as well as a full enumeration of all locations referenced in the dataset and a full enumeration of all (sub)populations which the dataset applies to. 
+`metadata` defines which outbreak an `outbreak_data` applies to, the source of the data, the period and periodicity of the data, and related metadata, as well as a full enumeration of all locations referenced in the dataset and a full enumeration of all (sub)populations which the dataset applies to. For example:
 ```JavaScript
 {
-name = "2014 Ebola Outbreak in West Africa Time Series, sub-national",
-source = "foobar",
-period = "2014-05-01T00:00:00Z/2015-05-07T23:59:59Z",
-periodicity ="P7D",
-locations = [{id: "baz", lat_long: [20.1, 59.5] }, { id: "qux", lat_long: [20.5, 59.9] }, ... ],
-populations = ["all", "healthcare works"]
+"name" : "2014 Ebola Outbreak in West Africa Time Series, sub-national",
+"source" : "foobar",
+"period" : "2014-05-01T00:00:00Z/2015-05-07T23:59:59Z",
+"periodicity" : "P7D",
+"locations" : [{"id": "Freetown_SL", "lat_long": [8.29, 13.14] }, { "id": "Conakry_GN", "lat_long": [9.31, 13.42] }, ... ],
+"populations" : ["all", "healthcare works"]
 }
 ```
 `period` is an [ISO8601 time interval](http://en.wikipedia.org/wiki/ISO_8601#Time_intervals). `periodicity` is an [ISO8601 period](http://en.wikipedia.org/wiki/ISO_8601#Durations), for example `P7D` means weekly.

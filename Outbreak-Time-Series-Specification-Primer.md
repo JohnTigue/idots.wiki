@@ -11,9 +11,11 @@ This is an informal introduction to [[Outbreak Time Series Specification]], whic
 - [CSV](#csv)
 
 ## Introduction <a name='introduction'></a>
-It is simple enough for a single person to receive data about an infectious disease and quickly do ["ETL"](https://en.wikipedia.org/wiki/Extract,_transform,_load). Usually that info would come as a CSV or a spreadsheet. The core information of an outbreak time series is the table of disease metric recordings over time i.e. one simple table. One might wonder if such a simple thing even needs a standardization. 
+The core information of an outbreak time series is the table of disease metric recordings over time i.e. one simple table. One might wonder if such a simple thing even needs a standardization. Nonetheless, with just a bit more structured and well-defined "metadata" (as provided by the Spec) then the task can be automated thereby enabling the automatic exchange of infectious disease time series information. 
 
-Nonetheless, with just a bit more structured and well-defined "metadata" (as provided by the Spec) then the task can be automated thereby enabling the automatic exchange of infectious disease time series information. Any random tool should be able to simply get an URL (or filename) to an outbreak time series and instantly (no manual ETL involved) load that data, even if the data was produced by some other tool.
+It is simple enough for a single person to receive data about an infectious disease and quickly do ["ETL"](https://en.wikipedia.org/wiki/Extract,_transform,_load). Usually that info would come as a CSV or a spreadsheet.  
+The ETL work might involve opening the CSV and reading the column headers, then mapping that to names used by the person's local processing tools to, say, store the info in a relation database. The goal of The Spec is to take the manual part out of the process. Any random tool should be able to simply get an URL (or filename) to an outbreak time series and instantly (no manual ETL involved) load that data, even if the data was produced by some other tool.
+
 
 The Spec is a formal document meant to precisely define an outbreak time series data interchange format. Formal language should be as terse as possibly thereby reducing the possibility of errors. That is a good thing but it certainly does not make for good introductory reading. Doing so is the job of this document.
 

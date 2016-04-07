@@ -223,6 +223,7 @@ CSV for the Web ("CSVW") is the W3C's way of working with CSV files on the web, 
 
 Notes:
 - [CSVW: geospaptial representation](https://www.w3.org/TR/2016/NOTE-tabular-data-primer-20160225/#geospatial)
+- ibid: ["How can you specify a single schema for multiple CSV files?"](https://www.w3.org/TR/2016/NOTE-tabular-data-primer-20160225/#shared-schemas)
 - The basic encoding should be to a single CSV. But there should be *optional* alternative, more efficient encodings to multiple CSVs interlinked via HATEOAS file a la CVSW.
 - Accoring to the W3C: "These metadata documents should be served from a web server with a media type of application/csvm+json if possible." [CSV on the Web: A Primer](https://www.w3.org/TR/2016/NOTE-tabular-data-primer-20160225/)
 

@@ -20,6 +20,8 @@ Relevant documents included the following.
 - [[Outbreak Time Series Specification Requirements]]: the reqs are not as formally written as the Specification but they enumerate features of what a solution to the problem at hand should encompass.
 
 ## Code
+<a href='http://tigue.com/projects/omolumeter/src/apps/omolumeter/'>Omolumeter</a> is a client web app written in JavaScript which can read and visualize Outbreak Time Series Specification compliant documents.
+
 Various implementations conformant to this specification may make available outbreak time series information in many ways, examples include: as a single CSV file on a USB stick, as XML attachments to blog posts, as XML markup namespaced into an Atom feed (which is actually how a global outbreak monitoring network should be implemented but more on that later), or as a set of HTTP URLs with can be used to fetch the information as JSON. For a recommendation for how to do the latter ("a web service API") case, see [[Outbreak Time Series web Service API Design Recommendations]]. 
 
 `outbreak_time_series_reader` is a JavaScript module which reads all three serializations defined in the Outbreak Time Series Specification. The `outbreak_time_series_reader` module runs in node.js based servers and in web browsers (via browserify), compatible with various popular frameworks, for example AngularJS. See [[outbreak_time_series_reader module]] for details.

@@ -27,4 +27,7 @@ Various implementations conformant to this specification may make available outb
 `outbreak_time_series_reader` is a JavaScript module which reads all three serializations defined in the Outbreak Time Series Specification. The `outbreak_time_series_reader` module runs in node.js based servers and in web browsers (via browserify), compatible with various popular frameworks, for example AngularJS. See [[outbreak_time_series_reader module]] for details.
 
 ## Data
-To actually code against a realization of those recommendations, there is a GitHub repository which maintains an example set of HTTP URLs which provide GETable data on the 2014 Ebola Outbreak in West Africa, see [[Outbreak Time Series Spec'd 2014 Ebola Outbreak in West Africa data]]. Also maintained is a set of CSV files which which provide the same information but which are conformant to this Spec.
+To actually code against a realization of those recommendations, there is a GitHub repository which maintains an example set of HTTP URLs which provide GETable data on the 2014 Ebola Outbreak in West Africa, see [[Ebola 2014 Outbreak in West Africa data]]. Also maintained is a set of CSV files which which provide the same information but which are conformant to this Spec.
+
+The Omolumeter client web-app is focused on reading data according to the Spec, but it also reads existing well-kwown data feeds. For example, the Omolumeter can read [the situation reports from the WHO](  - E.g. [WHO's Ebola data (CSV & JSON)](http://apps.who.int/gho/data/node.ebola-sitrep.quick-downloads?lang=en)
+).

@@ -211,14 +211,22 @@ This will fetch just the top line numbers i.e. the Metadata and Summary info but
 
 
 ### CSV <a name='csv-serialization'></a>
+#### Table of Contents
+- [CSV basics](#csv_basics)
+- [CSVW](#csv_csvw)
+- [HXL](#csv_hxl)
+- [Example](#csv_example)
+- [HTML](#csv_html)
+
+#### CSV basics <a name='csv_basics'></a>
 The info needed to model an outbreak is rather simple. CSV is already used in various outbreak modeling software. The core of an OTSS document can be expressed in a single CSV file. But this spec also defines a multi-document serialization which consists of multiple interlinking CSV files. I.e. CSV files that work together with pointers occurring between the CSV files, as is common in database serialization scenarios.
 
-Notes:
+**Notes**
 - [IEFT RFC 4180](http://tools.ietf.org/html/rfc4180) Common Format and MIME Type for Comma-Separated Values (CSV) Files.
 - **TODO** what? cram GeoJSONs into a column? Clearly not the geometeries, rather IDs/Names. Maybe just OGC CRS URNs?  
 - http://www.convertcsv.com/json-to-csv.htm
 
-#### CSVW
+#### CSVW <a name='csv_csvw'></a>
 CSV for the Web ("CSVW") is the W3C's way of working with CSV files on the web, almost like a simple database schema. Basically, now that the W3C has completed its [CSV on the Web](https://www.w3.org/2013/csvw/wiki/Main_Page) work, that working groups guidelines can simply be applied to the CSV serialization.
 
 Notes:
@@ -231,7 +239,7 @@ CSV does break down at some level of complexity. But with CSVW, a HATEOAS API ca
 
 Folks could be given a template in a zip file containing multiple CSV tables and the JSON metadata file. The JSON files can be hand-tweaked (and would possibly remain unchanged after initial creation) and software apps would generate the core CSV data during a data export, which possibly involves multiple CSV files but this spec allows for simply a single CSV file to work.
 
-#### HXL
+#### HXL <a name='csv_hxl'></a>
 **[HXL is cool but will probably end out not getting used. This section is probably going to be edited out soon]**
 
 Outbreak Time Series Specification maximally leverages [the HXL spec](http://hxlstandard.org/standard/dictionary/), including the idea that column headers should not be data (e.g. year2014, year2015, etc.), as that hinders reusability. The follow tags from [the HXL core schema](https://docs.google.com/spreadsheets/d/1En9FlmM8PrbTWgl3UHPF_MXnJ6ziVZFhBbojSJzBdLI/edit#gid=0) are used in this spec:
@@ -274,10 +282,10 @@ See [HXL hashtag dictionary](http://hxlstandard.org/standard/dictionary/), Secti
   - _lnk	A URL (web link).
   - _num	A numeric value.
 
-#### CSV examples
+#### CSV examples <a name='csv_example'></a>
 **TBD**
 
-#### HTML
+#### HTML <a name='csv_html'></a>
 **OR is this XML subsection?**
 
 The same #HXL tags as used in the CSV serialization can also be put in an HTML table. 

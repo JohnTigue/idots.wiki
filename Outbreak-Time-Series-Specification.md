@@ -216,7 +216,6 @@ This will fetch just the top line numbers i.e. the Metadata and Summary info but
 - [CSVW](#csv_csvw)
 - [HXL](#csv_hxl)
 - [Example](#csv_example)
-- [HTML](#csv_html)
 
 #### CSV basics <a name='csv_basics'></a>
 The info needed to model an outbreak is rather simple. CSV is already used in various outbreak modeling software. The core of an OTSS document can be expressed in a single CSV file. But this spec also defines a multi-document serialization which consists of multiple interlinking CSV files. I.e. CSV files that work together with pointers occurring between the CSV files, as is common in database serialization scenarios.
@@ -244,7 +243,12 @@ Folks could be given a template in a zip file containing multiple CSV tables and
 #### HXL <a name='csv_hxl'></a>
 **[HXL is cool but will probably end out not getting used. This section is probably going to be edited out soon]**
 
-Outbreak Time Series Specification maximally leverages [the HXL spec](http://hxlstandard.org/standard/dictionary/), including the idea that column headers should not be data (e.g. year2014, year2015, etc.), as that hinders reusability. The follow tags from [the HXL core schema](https://docs.google.com/spreadsheets/d/1En9FlmM8PrbTWgl3UHPF_MXnJ6ziVZFhBbojSJzBdLI/edit#gid=0) are used in this spec:
+Outbreak Time Series Specification maximally leverages [the HXL spec](http://hxlstandard.org/standard/dictionary/), including the idea that column headers should not be data (e.g. year2014, year2015, etc.), as that hinders reusability. 
+
+If the page/blog post has the hashtag #GOMNO #outbreak_time_series then GOMNO can find it via search engines and index the numbers.
+
+
+The follow tags from [the HXL core schema](https://docs.google.com/spreadsheets/d/1En9FlmM8PrbTWgl3UHPF_MXnJ6ziVZFhBbojSJzBdLI/edit#gid=0) are used in this spec (these same #HXL tags as used in the CSV serialization and in HTML table, the latter being a specific case of XML.):
 
 Cultural region info (country, state, etc.):
 - `#country`, `#country_id`
@@ -290,26 +294,29 @@ See [HXL hashtag dictionary](http://hxlstandard.org/standard/dictionary/), Secti
 #### HTML <a name='csv_html'></a>
 **OR is this XML subsection?**
 
-The same #HXL tags as used in the CSV serialization can also be put in an HTML table. 
-If the page/blog post has the hashtag #GOMNO #outbreak_time_series then GOMNO can find it via search engines and index the numbers.
 
 
 ### XML <a name='xml-serialization'></a>
-#### Why XML 
-- The WHO data stores produces XML and hopefully will adopt this spec.
-- Having a well defined (yet simple) XML schema will enable namespacing Outbreak Time Series info into Atom feeds. 
-- (... and [I was a member of the XML 1.0 Working Group](http://www.w3.org/TR/1998/REC-xml-19980210#sec-xml-wg) so I have a soft spot in my mind for the beast.)
+The XML serialization is actually just a direct translation of the CSVW JSON metadata to XML.
+The time series part is still in CSV, only the JSON gets translated to XML.
 
-D3.js can read XML:
+#### Why XML 
+- Having a well defined (yet simple) XML schema and a well-known name for that schema enables namespacing Outbreak Time Series info into, say, Atom feeds. 
+
+"Upcasting" from JSON to XML is pretty straight forward. XML --> JSON is where things can get sticky. So, by focusing on JSON first, XML will be easy, automatic translation of JSON. 
+
+Goals:
+- XML for HATEOAS rendering via XSLT. Start from metadata, show whole datastructure. (How is CSV rendered?)
+  - Simple use should have option to have all data in one file so no "H" in HATEOS, for simple cases.
+
+Relevant:
+- http://www.internetsociety.org/articles/using-json-ietf-protocols
+  - watch out for mixed content and metadata (is that attributes?)
+- [CSVW Note: Embedding Tabular Metadata in HTML](https://www.w3.org/TR/2016/NOTE-csvw-html-20160225/) (XML-to-HTML converter?)
+- https://www.npmjs.org/package/js2xmlparser
+- https://www.npmjs.org/package/xml2js
+
+D3.js can read XML. So D3 for both CSV and XML reading:
 - http://bl.ocks.org/mbostock/1080941
 - https://gist.github.com/lgrammel/2772585
 
-"Upcasting" from JSON to XML is pretty straight forward. XML --> JSON is where things can get sticky. So, by focusing on JSON first, XML will be easy. But I want XML for HATEOAS rendering via XSLT but that only comes into play later. The current effort is will have all data in one file so no "H" in HATEOS, yet.
-- http://www.internetsociety.org/articles/using-json-ietf-protocols
-  - watch out for mixed content and metadata (is that attributes?)
-
-There should be an XML-to-HTML converter.
-
-Relevant:
-- https://www.npmjs.org/package/js2xmlparser
-- https://www.npmjs.org/package/xml2js

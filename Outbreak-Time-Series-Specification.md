@@ -221,9 +221,11 @@ This will fetch just the top line numbers i.e. the Metadata and Summary info but
 #### CSV basics <a name='csv_basics'></a>
 The info needed to model an outbreak is rather simple. CSV is already used in various outbreak modeling software. The core of an OTSS document can be expressed in a single CSV file. But this spec also defines a multi-document serialization which consists of multiple interlinking CSV files. I.e. CSV files that work together with pointers occurring between the CSV files, as is common in database serialization scenarios.
 
+The abstract data model has the concept of sub-populations. Each sub-population is serialized as a separate CSV file. **Why?** Could just have sub_population_id as a column then main data is all in one CSV. At least that has to be an option, such that folks can cram a full-but-simple report into one CSV.
+
 **Notes**
 - [IEFT RFC 4180](http://tools.ietf.org/html/rfc4180) Common Format and MIME Type for Comma-Separated Values (CSV) Files.
-- **TODO** what? cram GeoJSONs into a column? Clearly not the geometeries, rather IDs/Names. Maybe just OGC CRS URNs?  
+- **TODO** what? cram GeoJSONs into a column? Clearly not the geometries, rather IDs/Names. Maybe just OGC CRS URNs?  
 - http://www.convertcsv.com/json-to-csv.htm
 
 #### CSVW <a name='csv_csvw'></a>

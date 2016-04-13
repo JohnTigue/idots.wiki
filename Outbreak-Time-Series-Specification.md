@@ -133,7 +133,7 @@ http://en.wikipedia.org/wiki/Time_series
 - time interval (full start and end time of time series)
 - time series
 
-An `time_series` is a sequence of of `time_interval`s. Each `time_interval` period is a single unit of the `periodicity` defined in the `metadata` e.g. `day`, `week`, `month`, or `year`.
+A `time_series` is a sequence of of `time_interval`s. Each `time_interval` period is a single unit of the `periodicity` defined in the `metadata` e.g. `day`, `week`, `month`, or `year`. It should not be assumed that all `time_interval`s are present in the sequence. There may be missing data in the `time_series`.
 
 ### Locations<a name='locations'></a>
 Location information can be specified in two ways: by name or by coordinates.

@@ -7,7 +7,7 @@ This is the home page for information about The Outbreak Time Series Specificati
 - [Data](#data)
 
 ## Introduction
-The data model described by The Outbreak Time Series Specification (The Spec) is very specific and simple: **The Spec quantifies only the population level information required for rendering spatio-temporal visualizations of epidemics. The data model can be serialized as JSON, CSV, and/or XML but the expected main use will be of the CSV representation combined with JSON metadata as prescribed by [the W3C's CSV for the Web (CSVW)](https://www.w3.org/2013/csvw/wiki/Main_Page).
+The data model described by The Outbreak Time Series Specification (The Spec) is rather simple and specific. The Spec quantifies **only the population level information** required for rendering spatio-temporal visualizations of epidemics. The data model can be serialized as JSON, CSV, and/or XML but the expected main use will be of the CSV representation combined with JSON metadata as prescribed by [the W3C's CSV for the Web (CSVW)](https://www.w3.org/2013/csvw/wiki/Main_Page).
 
 **[Personally Identifiable Information (PII)](http://en.wikipedia.org/wiki/Personally_identifiable_information) is explicitly out of scope.** The Spec is not intended to address things like line lists nor contact tracing; doing so would involve a much greater level of complexity, technically and politically.
 

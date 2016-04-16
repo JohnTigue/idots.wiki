@@ -130,9 +130,14 @@ http://en.wikipedia.org/wiki/Time_series
 - time interval (full start and end time of time series)
 - time series
 
-A `time_series` is a sequence of of `time_interval`s. Each `time_interval` period is a single unit of the `periodicity` defined in the `metadata` e.g. `day`, `week`, `month`, or `year`. It should not be assumed that all `time_interval`s are present in the sequence. There may be missing data in the `time_series`.
+A `time_series` is a sequence of of `time_interval`s. 
+
 
 #### Periodicity
+Each `time_interval` period is a single unit of the `periodicity` defined in the `metadata` (**TBD**: currently this is on the outbreak.time_series.periodicity, not outbreak.metadata.periodicity)e.g. `day`, `week`, `month`, or `year`. It should not be assumed that all `time_interval`s are present in the sequence. There may be missing data in the `time_series`.
+
+For HDX data, just used `weekly` but not sure if there are a nice set of periodicity values already defined in some standard (say, ISO8601 or similar).
+
 http://www.dhss.delaware.gov/dph/epi/principles.html:  
 >Changing the unit of time on the x axis may be necessary to best "see" the outbreak. This will depend on the incubation period of the disease you are dealing with.
 

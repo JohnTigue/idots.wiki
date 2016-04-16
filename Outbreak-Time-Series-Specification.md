@@ -140,6 +140,9 @@ For HDX data, just used `daily` and `weekly` but surely there are a nice set of 
 http://www.dhss.delaware.gov/dph/epi/principles.html:  
 >Changing the unit of time on the x axis may be necessary to best "see" the outbreak. This will depend on the incubation period of the disease you are dealing with.
 
+#### `intervals` <a name='intervals'></a>
+`intervals` is a property of `time_series`. **Array? Object? What is best for multiple languages?**
+
 ### Locations<a name='locations'></a>
 Location information can be specified in two ways: by name or by coordinates.
 - By geospatial coordinates [longitude, latitude] e.g. `[-122.3239,47.5987]`  

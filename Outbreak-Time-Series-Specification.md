@@ -88,7 +88,7 @@ The following standards are used in this specification.
 
 ## Terminology <a name='terminology'></a>
 #### Resource
-This is a fancy was of saying "file or Web page." If an app needs data to work with then it loads the data via a Resource. If the Resource identity starts with `file://` then the Resource will be the contents of a file. If the Resource identity starts with `http://` then the Resource will be the body of an HTTP response. The goal of this document is to define the structure of such Resources.
+"Resource" in this document refers to the definition used for URIs (read: a file or Web page). This specification defines a data format for Resources, usually loaded via an URL of type `file:` or `http:` or `https:` although other URI schemes could be used. If the Resource identity starts with `file://` then the Resource will be the contents of a file. If the Resource identity starts with `http://` then the Resource will be the body of an HTTP response. The goal of this document is to define the structure of such Resources.
 
 
 ## Abstract data model
@@ -124,9 +124,6 @@ In some cases this information will be shown to end users, in titles and graph k
 Andrej Verity @andrejverity · Nov 7
 >licencing of CODs much trickier than most imagine - it is often mashed together from multiple sources with own licences #iccmnyc
 
-#### Periodicity
-http://www.dhss.delaware.gov/dph/epi/principles.html:  
->Changing the unit of time on the x axis may be necessary to best "see" the outbreak. This will depend on the incubation period of the disease you are dealing with.
 
 ### `time_series` <a name='time_series'></a>
 http://en.wikipedia.org/wiki/Time_series
@@ -134,6 +131,10 @@ http://en.wikipedia.org/wiki/Time_series
 - time series
 
 A `time_series` is a sequence of of `time_interval`s. Each `time_interval` period is a single unit of the `periodicity` defined in the `metadata` e.g. `day`, `week`, `month`, or `year`. It should not be assumed that all `time_interval`s are present in the sequence. There may be missing data in the `time_series`.
+
+#### Periodicity
+http://www.dhss.delaware.gov/dph/epi/principles.html:  
+>Changing the unit of time on the x axis may be necessary to best "see" the outbreak. This will depend on the incubation period of the disease you are dealing with.
 
 ### Locations<a name='locations'></a>
 Location information can be specified in two ways: by name or by coordinates.

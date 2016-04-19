@@ -102,7 +102,7 @@ This is the abstract model for the data. This abstract model can be represented 
 In some cases this information will be shown to end users, in titles and graph keys.
 - Title
 - Disease name
-- Label: e.g. "West Africa Ebola Outbreak 2014"
+- Label: e.g. "West Africa Ebola Outbreak 2014" **How to handle this regarding i18n?**
 - StartDate:
 - EndDate:
 - GeoArea: World, Africa, Country, or sub area. These are the ADM IDs in topoJSON.

@@ -14,7 +14,7 @@ For further overview information, see [[Outbreak Time Series Specification Overv
   - [`time_series`](#time_series)
     - [`location`](#locations)
       - [`population`](#populations)
-        - [`indicators](#indicators)
+        - [`indicators`](#indicators)
 - [Serializations](#serializations)
   - [JSON](#json-serialization)
   - [CSV](#csv-serialization)

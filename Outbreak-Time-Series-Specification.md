@@ -94,7 +94,7 @@ The following standards are used in this specification.
 ## Abstract data model
 This is the abstract model for the data. This abstract model can be represented in files in different formats. See the next section if you just want to see examples in a specific format and go from there.
 
-**TBD** [Issue #8: Define abstract data model, map it to JSON, CSV, etc.](https://github.com/JohnTigue/EbolaMapper/issues/8)
+**TBD** [Issue #8: Define abstract data model, map it to JSON, CSV, etc.](https://github.com/JohnTigue/outbreak_time_series/issues/8)
  
 ### Metadata <a name='metadata' ></a>
 **_This should also be summary info. The info in this section may be all the client wants. No need to bring down the relatively larger full time series. HDX calls this topline numbers. Maybe call this `properties` ala GeoJSON or would that just be confusing?_**
@@ -169,10 +169,10 @@ $scope.indicators = dataService.getIndicators();
 $scope.selectedIndicator = "population";  
 Not sure if that is the same thing.
 
-#### Populations attributes <a name='attributes'></a>
-The main pre-defined attributes cover cases and deaths, with each have various qualifiers: probable, suspected, confirmed, all.
+#### Populations attributes (indicators)<a name='attributes'></a>
+**Define indicator**
 
-There are eight permutations (2 x 4) so there are eight different pre-defined attributes for describing this info:
+The following indicators are pre-defined in this Spec.
 - `otss_cases_all`
 - `otss_cases_probable`
 - `otss_cases_suspected`
@@ -181,14 +181,16 @@ There are eight permutations (2 x 4) so there are eight different pre-defined at
 - `otss_deaths_probable`
 - `otss_deaths_suspected`
 - `otss_deaths_confirmed`
-- `otss_basic_reproductive_number` 
+- `otss_basic_reproductive_number` **TODO: can this really change? Rather, is this a prop of something else?**
 
-`all` is included in the predefineds because sometime there is not a breakdown into `probable`, `suspected`, `confirmed` with which to apply the equation `all = probable + suspected + confirmed` and furthermore that equation may not even hold true with the provided numbers.
+The main pre-defined attributes cover cases and deaths, with probability qualifiers: probable, suspected, or confirmed. There are eight permutations (2 x 4) so there are eight different pre-defined attributes for describing this info. `otss_cases_all` is supposed to equal `otss_cases_probable` plus `otss_cases_suspected` plus `otss_cases_confirmed`. Unfortunately that equation does not always hold; this Spec does not require that. Similiarly, `otss_deaths_all` may not equal `otss_deaths_probable` plus `otss_deaths_suspected` plus. `otss_deaths_confirmed`.
+
+`all` is included in the list of predefined indicators because sometime there is not a breakdown into `probable`, `suspected`, `confirmed` with which to apply the equation `all = probable + suspected + confirmed` and furthermore that equation may not even hold true with the provided numbers.
 
 ## Serializations
 Format is a less formal word for this; the more technical term is serializations or, in the case of REST, representations.
 
-This is the data format for outbreak info that **EbolaMapper** can read. These are serializations of the in-memory JavaScript objects defined above.
+This is the data format for outbreak info that can be read by **Omolumeter**, and any other software which knows how to work with this Spec. These are serializations of the in-memory JavaScript objects defined above.
 
 - Times, dates, and periods are formatted according to the W3C's ISO8601 profile, [NOTE-datetime](http://www.w3.org/TR/NOTE-datetime). Here's an [overview](http://www.cl.cam.ac.uk/~mgk25/iso-time.html).
 

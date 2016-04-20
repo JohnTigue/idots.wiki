@@ -14,7 +14,7 @@ For further overview information, see [[Outbreak Time Series Specification Overv
   - [`time_series`](#time_series)
     - [`location`](#locations)
       - [`population`](#populations)
-        - [population attributes](#attributes)
+        - [`indicators](#indicators)
 - [Serializations](#serializations)
   - [JSON](#json-serialization)
   - [CSV](#csv-serialization)
@@ -34,9 +34,9 @@ The core data model can be summarized as follows.
 - Each (`time_interval`, `location`) has 
   - a list of (sub)`populations`
 - Each (`time_interval`, `location`, `population`) has
-  - arbitrary attributes
+  - zero or more indicators
 
-The following `population` attributes are pre-defined in this specification:
+The following `population` indicators are pre-defined in this specification:
 - `otss_cases_all`
 - `otss_cases_probable`
 - `otss_cases_suspected`
@@ -48,7 +48,7 @@ The following `population` attributes are pre-defined in this specification:
 - `otss_basic_reproductive_number` 
 - `otss_case_fatality_rate`
 
-Not all of the above attributes are guaranteed to be in an Outbreak Time Series Specification conformant Resource. Additional attribute assignments may also be enumerated because the population attribute naming mechanism was designed to be extensible.
+Not all of the above indicators are guaranteed to be in an Outbreak Time Series Specification conformant Resource. Additional attribute assignments may also be enumerated because the population attribute naming mechanism was designed to be extensible.
 
 This simple information is sufficient for high level outbreak dashboards and similar visualization to be created. 
 
@@ -169,7 +169,7 @@ $scope.indicators = dataService.getIndicators();
 $scope.selectedIndicator = "population";  
 Not sure if that is the same thing.
 
-#### Populations attributes (indicators)<a name='attributes'></a>
+#### Population indicators<a name='indicators'></a>
 **Define indicator**
 
 The following indicators are pre-defined in this Spec.
@@ -183,7 +183,7 @@ The following indicators are pre-defined in this Spec.
 - `otss_deaths_confirmed`
 - `otss_basic_reproductive_number` **TODO: can this really change? Rather, is this a prop of something else?**
 
-The main pre-defined attributes cover cases and deaths, with probability qualifiers: probable, suspected, or confirmed. There are eight permutations (2 x 4) so there are eight different pre-defined attributes for describing this info. `otss_cases_all` is supposed to equal `otss_cases_probable` plus `otss_cases_suspected` plus `otss_cases_confirmed`. Unfortunately that equation does not always hold; this Spec does not require that. Similiarly, `otss_deaths_all` may not equal `otss_deaths_probable` plus `otss_deaths_suspected` plus. `otss_deaths_confirmed`.
+The main pre-defined indicators cover cases and deaths, with probability qualifiers: probable, suspected, or confirmed. There are eight permutations (2 x 4) so there are eight different pre-defined indicators for describing this info. `otss_cases_all` is supposed to equal `otss_cases_probable` plus `otss_cases_suspected` plus `otss_cases_confirmed`. Unfortunately that equation does not always hold; this Spec does not require that. Similiarly, `otss_deaths_all` may not equal `otss_deaths_probable` plus `otss_deaths_suspected` plus. `otss_deaths_confirmed`.
 
 `all` is included in the list of predefined indicators because sometime there is not a breakdown into `probable`, `suspected`, `confirmed` with which to apply the equation `all = probable + suspected + confirmed` and furthermore that equation may not even hold true with the provided numbers.
 
@@ -321,7 +321,7 @@ Goals:
 
 Relevant:
 - http://www.internetsociety.org/articles/using-json-ietf-protocols
-  - watch out for mixed content and metadata (is that attributes?)
+  - watch out for mixed content and metadata (is that indicators?)
 - [CSVW Note: Embedding Tabular Metadata in HTML](https://www.w3.org/TR/2016/NOTE-csvw-html-20160225/) (XML-to-HTML converter?)
 - https://www.npmjs.org/package/js2xmlparser
 - https://www.npmjs.org/package/xml2js

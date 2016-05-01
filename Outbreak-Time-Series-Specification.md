@@ -99,6 +99,8 @@ This is the abstract model for the data. This abstract model can be represented 
 ### Metadata <a name='metadata' ></a>
 **_This should also be summary info. The info in this section may be all the client wants. No need to bring down the relatively larger full time series. HDX calls this topline numbers. Maybe call this `properties` ala GeoJSON or would that just be confusing?_**
 
+**What about things like incubation_period?**
+
 In some cases this information will be shown to end users, in titles and graph keys.
 - Title
 - Disease name

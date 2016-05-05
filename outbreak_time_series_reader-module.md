@@ -1,7 +1,9 @@
-The `outbreak_time_series_reader` module is JavaScript which can read data conforming to the [[Outbreak Time Series Specification]] (The Spec, also abbreviated in the code as the prefix `otss_*`). It can read all three serializations defined in The Spec. 
+The `outbreak_time_series_reader` module is JavaScript which can read data conforming to the [[Outbreak Time Series Specification]] (The Spec). It can read all three serializations defined in The Spec. 
 
-Relavant convenience utilities are also provided, for example in the JSON format data is grouped primarily by `time_interval` yet `outbreak_time_series_reader` provides a view of data sorted by `location`.
-Another example: `outbreak.time_series.maximums.otss_cases_all` is a count of the maximum value of `otss_cases_all` encountered while reading a Outbreak Time Series document, which is useful for scaling markers and calibrating legends.
+Relevant convenience utilities are also provided. For example in the JSON format data is grouped primarily by `time_interval` yet `outbreak_time_series_reader` provides an index of data sorted by `location`.
+Another example: `outbreak.time_series.maximums.otss_cases_all` is a count of the maximum value of `otss_cases_all` encountered while reading a Outbreak Time Series document, which is useful information for scaling markers and calibrating dimensions in visualizations.
+
+This is JavaScript code. JavaScript has various naming conventions. OTSS abstract data model names are algorithmically translated to JavaScript names, with JavaScript naming conventions. For example, `foo_bar` would be translated to `fooBar`.
 
 ## Table of Contents
 - [Introduction](#introduction)

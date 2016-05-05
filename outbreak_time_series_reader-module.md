@@ -12,6 +12,7 @@ Another example: `outbreak.time_series.maximums.otss_cases_all` is a count of th
     - [`time_series`](#time_series)
       - [`maximums`](#maximums)
 - [Examples](#examples)
+- [Omolumeter](#omolumeter)
 
 ## Introduction <a name='introduction'></a>
 `outbreak_time_series_reader` is a JavaScript module which works with:
@@ -66,8 +67,22 @@ Then there will be the following properties:
 If the data has sub-population data, the `maximums` will be across all sub-populations
 
 ## Examples <a name='examples'></a>
+```JavaScript
 var anOutbreakReader = require("outbreak_time_series_reader");
 
+// Data loading starts from JSON because the data in CSVW (essentially CSV plus a wee bit of JSON)
 anOutbreakReader.read( "https://example.com/an_outbreak.json" );
 ...
+```
+
+## Omolumeter <a name='omolumeter'></a>
+[Omolumeter](http://omolumeter.com) is an Angular SPA web-app which reads OTSS data and presents it via various visualizations.
+
+Omolumeter is the proof of concept software for OTSS. As such the APIs of the `OutbreakService` are crude at this time (May 2016) but they do their job. This section documents the APIs for the `OutbreakService` as implemented in Omolumeter. Point is: Omolumeter and `OutbreakService` are Angular things – JavaScript yes, but APIs on a higher level than those of `outbreak_time_series_reader`.
+
+### OutbreakService
+#### Deprecated
+##### outbreak.time_series.intervals.bySequence
+The array `outbreak.time_series.intervals.bySequence` should probably not be used. This is the sequence of `intervals` as they occurred as rows in the CVS files. It is not the temporalIndex; rather, that array is called `outbreak.time_series.intervals.byTime`. For example, in certain WHO files, the sequence of rows in the CSV is not the same sequence as when those rows (read:`intervals`) occurred in time.
+
 

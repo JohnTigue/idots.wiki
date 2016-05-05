@@ -85,4 +85,6 @@ Omolumeter is the proof of concept software for OTSS. As such the APIs of the `O
 ##### outbreak.time_series.intervals.bySequence
 The array `outbreak.time_series.intervals.bySequence` should probably not be used. This is the sequence of `intervals` as they occurred as rows in the CVS files. It is not the temporalIndex; rather, that array is called `outbreak.time_series.intervals.byTime`. For example, in certain WHO files, the sequence of rows in the CSV is not the same sequence as when those rows (read:`intervals`) occurred in time.
 
+##### interval.locations.bySequence
+Same problem as `outbreak.time_series.intervals.bySequence` above.
 

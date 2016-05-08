@@ -174,7 +174,7 @@ Not sure if that is the same thing.
 #### Population indicators<a name='indicators'></a>
 **Define indicator**
 
-The following indicators are pre-defined in this Spec.
+Indicator is a flat namespace such that anyone can arbitrarily define a new indicator. Nonetheless, the following indicators are pre-defined in this Spec.
 - `otss_cases_all`
 - `otss_cases_probable`
 - `otss_cases_suspected`

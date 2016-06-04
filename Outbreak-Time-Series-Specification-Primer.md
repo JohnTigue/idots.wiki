@@ -46,6 +46,10 @@ Note that the latter, fancier rendering also displays some information that is n
 GitHub's GeoJSON renderer does not doing anything with the `outbreak_time_series_metadata` but the metadata does not interfere with that GeoJSON renderer. The rendered on GOMNO does know what to do with the `outbreak_time_series_metadata`. That is to say the Outbreak Time Series Specification's JSON serialization builds upon the GeoJSON spec.
 
 ## NEXT REWRITE
+
+`otss_basic_reproductive_number` can possibly be used for forecasting:
+[An IDEA for short term outbreak projection: nearcasting using the basic reproduction number (Spanish)](http://www.ins.gov.co/boletin-epidemiologico/Boletn%20Epidemiolgico/2016%20Boletin%20epidemiologico%20semana%207.pdf) as referenced from [another journal article (ref #18)](http://publichealth.jmir.org/2016/1/e30/).
+
 An Outbreak Time Series Spec comformant doc essentially just has an array of such interval frames, plus some metadata describing what the frames represent. Taken together the frames provide the information for an outbreak time series. 
 
 Looking at the model from a JSON perspective, **an Outbreak Time Series Specification conformant document can be thought of as a GeoJSON movie**, where each frame (read: a GeoJSON object) enumerates the new cases, deaths, etcetera of a single interval of time for multiple locations and sub-populations.

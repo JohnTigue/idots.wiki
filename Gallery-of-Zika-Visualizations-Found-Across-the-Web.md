@@ -1,7 +1,12 @@
 This page is a collection of Zika outbreak visualizations found on the Web. All visualizations listed on this page are **not** based on Outbreak Time Series Specification and related software. This gallery is broken down into three sections according to the level of interactivity of the visualization. 
 
-Click on any image below to check out the visualization.
+Click on any image below to visit the original site where the visualization can be found.
 
+Zika
+- [PAHO's epicurve viz](http://ais.paho.org/phip/viz/ed_zika_epicurve.asp)
+
+
+**[Below here is Ebola stuff i.e. template out of which this doc was started]**
 <!-- For visualizations based on **outbreak_mapper** see [[Gallery of outbreak_mapper Visualizations]]. -->
 
 ## High interactivity D3 based visualizations

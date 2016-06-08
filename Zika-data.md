@@ -1,4 +1,4 @@
-**[This page started on 2016-06-08 and is under development.]*
+**[This page started on 2016-06-08 and is under development.]**
 
 Simon B. Johnson and others are using [Google Sheets](https://docs.google.com/spreadsheets/d/1_S6PA5L32Mq7H_cfp9NAe-Y8-17hNer2OMyb3hVPTvU/edit#gid=1516521608) as a collaboration point for curated Zika data.
 

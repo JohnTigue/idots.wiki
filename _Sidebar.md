@@ -4,12 +4,12 @@
 - **[[Terminology]]**
 - **[[To Do List]]**
 
-**The Spec**
-- **[[Outbreak Time Series Specification Overview]]**
-- **[[Outbreak Time Series Specification Primer]]**
-- **[[Outbreak Time Series Specification]]**
-- **[[Outbreak Time Series Specification Requirements]]**
-- **[[Outbreak Time Series Web Service API Design Recommendations]]**
+**The Outbreak Time Series Specification**
+- **[[Overview|Outbreak Time Series Specification Overview]]**
+- **[[Primer|Outbreak Time Series Specification Primer]]**
+- **[[Specification|Outbreak Time Series Specification]]**
+- **[[Requirements|Outbreak Time Series Specification Requirements]]**
+- **[[Recommendations|Outbreak Time Series Web Service API Design Recommendations]]**
 
 **The Code**
 - **Tools**
@@ -37,13 +37,14 @@
 - **[[Other Coders]]**
 
 **Visualizations**
-- **[[Gallery of Ebola Visualizations Found Across the Web]]**
-- **[[Gallery of Zika Visualizations Found Across the Web]]**
+- **[[Ebola|Gallery of Ebola Visualizations Found Across the Web]]**
+- **[[Zika|Gallery of Zika Visualizations Found Across the Web]]**
 - **[[Videographics]]**
 
 **Data**
-- **[[Ebola Outbreak Data on the Web Overview]]**
-- **[[Datasets Listed on eboladata.org]]**
-- **[[Ebola 2014 Outbreak in West Africa data]]**
-- **[[JSON Ebola2014 Data Found on the Web]]**
-- **[[Recommendations for Data to Use in Web Apps]]**
+- Ebola
+  - **[[Ebola 2014 Outbreak in West Africa data]]**
+  - **[[Ebola Outbreak Data on the Web Overview]]**
+  - **[[Datasets Listed on eboladata.org]]**
+  - **[[JSON Ebola2014 Data Found on the Web]]**
+  - **[[Recommendations for Data to Use in Web Apps]]**

@@ -47,4 +47,4 @@
   - **[[JSON Data|JSON Ebola2014 Data Found on the Web]]**
   - **[[Recommendations|Recommendations for Data to Use in Web Apps]]**
 - **Zika**
-  - **[[Zika data]]**
+  - **[[Data|Zika data]]**

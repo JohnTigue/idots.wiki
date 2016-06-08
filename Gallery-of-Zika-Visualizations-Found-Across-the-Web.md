@@ -4,6 +4,7 @@ Click on any image below to visit the original site where the visualization can 
 
 Zika
 - [PAHO's epicurve viz](http://ais.paho.org/phip/viz/ed_zika_epicurve.asp)
+- [Simon B. Johnson](http://simonbjohnson.github.io/zika-epi-curves/)
 
 
 **[Below here is Ebola stuff i.e. template out of which this doc was started]**

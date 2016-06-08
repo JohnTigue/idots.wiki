@@ -19,7 +19,7 @@
   - **[[outbreak_time_series_reader module]]**
 - **Features**
   - **[[Data Ingestion]]**
-  - **[[Exporting from outbreak_mapper]]**
+  - **[[Exporting Data|Exporting from outbreak_mapper]]**
   - **[[Internet and InterNOT]]**
   - **[[Localization]]**
   - **[[Offline Mode]]**
@@ -47,7 +47,7 @@
   - **[[Data|Ebola 2014 Outbreak in West Africa data]]**
   - **[[Overview|Ebola Outbreak Data on the Web Overview]]**
   - **[[eboladata.org|Datasets Listed on eboladata.org]]**
-  - **[[JSON data|JSON Ebola2014 Data Found on the Web]]**
+  - **[[JSON Data|JSON Ebola2014 Data Found on the Web]]**
   - **[[Recommendations|Recommendations for Data to Use in Web Apps]]**
 - **Zika**
   - **[[Zika data]]**

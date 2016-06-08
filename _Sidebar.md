@@ -13,10 +13,7 @@
 
 **The Code**
 - **[[Omolumeter]]**
-- **Tools**
-  - **[[Examples of outbreak_mapper]]**
-  - **[[outbreak_mapper.html]]**
-  - **[[outbreak_time_series_reader module]]**
+- **[[outbreak_time_series_reader module]]**
 - **Features**
   - **[[Data Ingestion]]**
   - **[[Exporting Data|Exporting from outbreak_mapper]]**

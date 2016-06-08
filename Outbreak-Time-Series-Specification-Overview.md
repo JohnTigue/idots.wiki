@@ -1,4 +1,4 @@
-This is the home page for information about The Outbreak Time Series Specification. The [[primer|Outbreak Time Series Specification Primer]] is a good place to start learning.
+This is the home page for information about The Outbreak Time Series Specification. The [[primer|Outbreak Time Series Specification Primer]] is a good place to start learning. Clearly, this is a work in progress...
 
 ## Table of Contents
 - [Introduction](#introduction)

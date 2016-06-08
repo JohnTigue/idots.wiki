@@ -12,6 +12,7 @@
 - **[[Recommendations|Outbreak Time Series Web Service API Design Recommendations]]**
 
 **The Code**
+- **[[Omolumeter]]**
 - **Tools**
   - **[[Examples of outbreak_mapper]]**
   - **[[outbreak_mapper.html]]**

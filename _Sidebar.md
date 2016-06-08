@@ -4,7 +4,7 @@
 - **[[Terminology]]**
 - **[[To Do List]]**
 
-**The Outbreak Time Series Specification**
+**The Specification**
 - **[[Overview|Outbreak Time Series Specification Overview]]**
 - **[[Primer|Outbreak Time Series Specification Primer]]**
 - **[[Specification|Outbreak Time Series Specification]]**
@@ -42,7 +42,7 @@
 - **[[Videographics]]**
 
 **Data**
-- Ebola
+- **Ebola**
   - **[[Ebola 2014 Outbreak in West Africa data]]**
   - **[[Ebola Outbreak Data on the Web Overview]]**
   - **[[Datasets Listed on eboladata.org]]**

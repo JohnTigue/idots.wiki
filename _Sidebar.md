@@ -13,7 +13,7 @@
 
 **The Code**
 - **[[Omolumeter]]**
-- **[[outbreak_time_series_reader module]]**
+- **[[outbreak_time_series_reader|outbreak_time_series_reader module]]**
 - **Features**
   - **[[Data Ingestion]]**
   - **[[Exporting Data|Exporting from outbreak_mapper]]**
@@ -26,7 +26,7 @@
   - **[[White Label]]**
 
 **Reports**
-- **[[AODG Report 1 from John Tigue]]**
+- **[[AODG Report #1|AODG Report 1 from John Tigue]]**
 
 **Organizations & People**
 - **[[Africa Open Data Group]]**

@@ -49,6 +49,9 @@ The Outbreak Time Series API must have a mechanism by which all information abou
 
 On the other hand, there are ways of using the Outbreak Time Series API which does not return all data available on an outbreak. For example, time series data on cases and deaths can be a sizable chunk of bits. If that information is not needed, there has to be a way of not calling for all that.
 
+### Enable web crawling
+APIs based on the Spec should be designed in such a way that a single root URL can be used to exhaustively crawl a collection of conformant documents. For example, a single command line evocation of, say, [Wget](https://www.gnu.org/software/wget/) should be able to copy down a complete repository of Spec conformant documents.
+
 ### Enable blogging infrastructure 
 Be cognizant of Atom and AtomPub. The XML serialization schema should enable the namespacing of outbreak information into an Atom feed.
 

@@ -44,6 +44,8 @@ Any standard API which cannot be realized in a cache friendly manner is deeply f
 
 This requirement implies that URL query terms are not a great thing as they by definition do not play well with caching. But that does not mean that an implementation that uses URL query terms (`Content-Type: application/x-www-form-urlencoded`) fails to comply with this standard. It simply means that being HTTP cache friendly is a design goal of this project.
 
+(Similarly, things like AWS's API Gateway has a caching mechanism, which could also be leveraged if these Outbreak APIs are defined properly.)
+
 ### Be able to express all information in a single serialization
 The Outbreak Time Series API must have a mechanism by which all information about an outbreak can be represented in a single file or HTTP Resource. This is useful for serializations via XML or especially CSV. For the CSV case, this enables someone to export from a spreadsheet and use the CSV file to feed, say, **EbolaMapper**.
 

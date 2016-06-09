@@ -30,6 +30,9 @@ The Spec has been design to enable conformance with minimal effort on the part o
 In order to simplify, this tutorial will initially focus on only the JSON serialization. For the purposes of discussion the simplest cases will be introduces first. 
 
 ## Mental model <a name='mental_model'></a>
+
+The Spec mainly describes the structure of data about a single outbreak. The Spec also additionally models the concept of collections of multiple OTSS compliant documents. Collections allow for the Spec to describe a library of multiple outbreak time series. For example, a collection of multiple outbreaks of Ebola, or a collection containing time series for both Ebola and Zika. This could also enable tools which compare multiple data sources describing the same outbreak.
+
 GeoJSON is, as the name implies, a JSON-based format for encoding geographical information. A simple GeoJSON file can be conformant to The Spec. The follow is an example GeoJSON file, hosted on GitHub.
  
 https://github.com/benbalter/dc-maps/blob/master/embassies.geojson

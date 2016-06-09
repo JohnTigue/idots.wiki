@@ -31,7 +31,7 @@ In order to simplify, this tutorial will initially focus on only the JSON serial
 
 ## Mental model <a name='mental_model'></a>
 
-The Spec mainly describes the structure of data about a single outbreak. The Spec also additionally models the concept of collections of multiple OTSS compliant documents. Collections allow for the Spec to describe a library of multiple outbreak time series. For example, a collection of multiple outbreaks of Ebola, or a collection containing time series for both Ebola and Zika. This could also enable tools which compare multiple data sources describing the same outbreak.
+The Spec mainly describes the structure of data about a single outbreak. The Spec also additionally models the concept of collections of multiple OTSS compliant documents. Collections allow for the Spec to describe a library of multiple outbreak time series. For example, a collection of multiple outbreaks of Ebola, or a collection containing time series for both Ebola and Zika. This could also enable tools which compare multiple data sources describing the same outbreak. In CSVW this concept is realized via [table groups](https://www.w3.org/TR/2015/REC-tabular-data-model-20151217/#table-groups).
 
 GeoJSON is, as the name implies, a JSON-based format for encoding geographical information. A simple GeoJSON file can be conformant to The Spec. The follow is an example GeoJSON file, hosted on GitHub.
  

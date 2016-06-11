@@ -1,10 +1,17 @@
 ## Requirements <a name='requirements'></a>
-This document enumerates requirements for the Outbreak Time Series Specification. The hub document for the spec is [[Outbreak Time Series Specification Overview]].
+This document enumerates requirements and use cases for the Outbreak Time Series Specification. The hub document for the spec is [[Outbreak Time Series Specification Overview]].
 
-### Be compliant with the W3C's CSV on the Web effort
-The W3C has been working on [CSV on the Web](https://www.w3.org/standards/techs/csv#w3c_all) (a.k.a CSVW). This project should comply with all their recommendations. The CSV serialization should maximally leverage CSVW
+### Simplest cases must be realizable
+For example, the following should be compliant with the spec: a user (agent) has a single URL (or, more generally, URI); it should be able to fetch a single CSV file which contains data about a single outbreak. This should work as a HTTP or in the case of a file system a filename should be loadable into, say, a spreadsheet program. 
 
-Hopefully, CSVW can be used to map existing infectious disease data on the web, some of which is CSV. CSVW can map those columns to the Outbreak Time Series Specification data model. Hopefully.
+The next more complicated case would be a single URI to a CSVW JSON metadata file. Continuing with the complications: a single URI to a CSVW metadata file might contain a list of multiple CSVs, etc.
+
+(Note the Spec is being developed along with a web site ([omolumeter.com](http://omolumeter.com)) which hosts files conformant with the Spec. That site also has an API for enumerating and manipulating Spec conformant documents. That is a separate topic from the Spec. Nonetheless, the core job of omolumeter.com's API is to serve up OTSS documents.)
+
+### Serialization should be realizable as CSVW
+The W3C has completed the work on [CSV on the Web](https://www.w3.org/standards/techs/csv#w3c_all) (a.k.a CSVW). This project should comply with all their recommendations. The CSV serialization should maximally leverage CSVW.
+
+Hopefully, CSVW can be used to map existing infectious disease data on the web, some of which is CSV. CSVW can map those columns to the Outbreak Time Series Specification data model. 
  
 ### The core data schema must work in many data store types
 The data should be able to be easily represented in SQL, NOSQL, and big data clusters.

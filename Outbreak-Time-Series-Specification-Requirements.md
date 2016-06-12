@@ -29,9 +29,11 @@ http://geojson.org/geojson-spec.html
 (The work is designed to work with GeoJSON. It should be tested to work with TopoJSON but that should be a no-brainer
 
 ### Be able to work via file:// URLs
-This is so that that consumers of Outbreak Time Series API data, e.g.  **EbolaMapper**, can be distributed via, say, USB sticks. In a `file://` context URL query terms do not serve to qualify what data should be loaded from the file. This also means that HTTP POST must not be a dependency.
+This is so that that consumers of Outbreak Time Series API data, e.g. [[Omolumeter]], can be distributed via, say, USB sticks. In a `file://` context URL query terms do not serve to qualify what data should be loaded from the file. This also means that HTTP POST must not be a dependency.
 
 This requirement does **not** mean that Web services providing Outbreak Time Series API data via HTTP GET with URL query terms or using the HTTP POST method fail to comply. It simply means that working via `file://` URLs is a design goal of this project.
+
+Also related, the Spec should be designed such that tools such as [Wget](https://www.gnu.org/software/wget/) should be usable to copy down an entire library of OTSS-compliant documents from just a single start URL (read: [HATEOAS](https://en.wikipedia.org/wiki/HATEOAS) interlinking). A collection of files on a file system should be internally interlinked such that all data can be discover and used by OTSS aware tools. This requirement also makes the data HTTP cache friendly and implies the HTTP GET is the only verb which should be used.
 
 #### Aside: consider a JSON document of the form:
 ```
@@ -54,7 +56,7 @@ This requirement implies that URL query terms are not a great thing as they by d
 (Similarly, things like AWS's API Gateway has a caching mechanism, which could also be leveraged if these Outbreak APIs are defined properly.)
 
 ### Be able to express all information in a single serialization
-The Outbreak Time Series API must have a mechanism by which all information about an outbreak can be represented in a single file or HTTP Resource. This is useful for serializations via XML or especially CSV. For the CSV case, this enables someone to export from a spreadsheet and use the CSV file to feed, say, **EbolaMapper**.
+The Outbreak Time Series API must have a mechanism by which all information about an outbreak can be represented in a single file or HTTP Resource. This is useful for serializations via XML or especially CSV. For the CSV case, this enables someone to export from a spreadsheet and use the CSV file to feed, say, [[Omolumeter]].
 
 On the other hand, there are ways of using the Outbreak Time Series API which does not return all data available on an outbreak. For example, time series data on cases and deaths can be a sizable chunk of bits. If that information is not needed, there has to be a way of not calling for all that.
 

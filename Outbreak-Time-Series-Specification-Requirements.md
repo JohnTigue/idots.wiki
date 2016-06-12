@@ -4,6 +4,8 @@ This document enumerates requirements and use cases for the Outbreak Time Series
 ### Simplest cases must be realizable
 For example, the following should be compliant with the spec: a user (agent) has a single URL (or, more generally, URI); it should be able to fetch a single CSV file which contains data about a single outbreak. This should work as a HTTP or in the case of a file system a filename should be loadable into, say, a spreadsheet program. 
 
+A person who knows how to load a CSV file into a spreadsheet programs should be able to understand the information in a Spec-compliant document. Of course by starting from a CSV rather than the CSVW JSON, information is lost but it would be desirable for the case to be enabled, if not for editing purposes then at least for quick comprehension of the value of the Spec.
+
 The next more complicated case would be a single URI to a CSVW JSON metadata file. Continuing with the complications: a single URI to a CSVW metadata file might contain a list of multiple CSVs (a [CSVW Table Group](https://www.w3.org/TR/tabular-data-model/#table-groups)), etc.
 
 (Note the Spec is being developed along with a web site ([omolumeter.com](http://omolumeter.com)) which hosts files conformant with the Spec. That site also has an API for enumerating and manipulating Spec conformant documents. That is a separate topic from the Spec. Nonetheless, the core job of omolumeter.com's API is to serve up OTSS documents.)

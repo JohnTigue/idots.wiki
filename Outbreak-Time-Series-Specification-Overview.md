@@ -7,15 +7,22 @@ This is the home page for information about The Outbreak Time Series Specificati
 - [Data](#data)
 
 ## Introduction
-The data model described by The Outbreak Time Series Specification (The Spec) is rather simple and specific. The Spec quantifies **only the population level information** required for rendering spatio-temporal visualizations of epidemics. The data model can be serialized as JSON, CSV, and/or XML but the expected main use will be of the CSV representation combined with JSON metadata as prescribed by [the W3C's CSV for the Web (CSVW)](https://www.w3.org/2013/csvw/wiki/Main_Page).
+The data model described by The Outbreak Time Series Specification (the Spec) is intentionally simple and specific. The Spec quantifies **only the population level information** required for representing on the World Wide Web, as first class objects, information about infectious disease outbreaks. The Spec includes specific web-native serialization for transferring the information over the web and file systems. The information is sufficient for the exchange of outbreak information between governments, GNOs, researchers, etc. The information can also drive spatio-temporal visualizations of epidemics. 
 
 **[Personally Identifiable Information (PII)](http://en.wikipedia.org/wiki/Personally_identifiable_information) is explicitly out of scope.** The Spec is not intended to address things like line lists nor contact tracing; doing so would involve a much greater level of complexity, technically and politically.
 
-The Spec has been designed to be intentionally simple in order to enable small, quick wins while staying out of any privacy concern quagmires. Yet just this small bit of structure might have a big payoff quickly if the rapid diffusion of this innovation means more eyeballs engagingly being kept conscious of the 2014 Ebola Outbreak in West Africa. Beyond the immediate emergency, it is hoped that the technology can be repurposed for other outbreaks.
+The core data serialization is based upon [the W3C's CSV for the Web (CSVW)](https://www.w3.org/2013/csvw/wiki/Main_Page). CSVW fits the definition of "web-native" as used here. CSVW serializations are mainly CSV files plus a bit of JSON for metadata and schema information. The CSVW Working Group defined algorithmic was of translating CSVW JSON+CSV information into pure JSON and XML (RDF), so systems which need such formats can also consume Spec-compliant documents.
+
+The Spec has been designed to be intentionally simple in order to enable small, quick wins while staying out of any privacy concern quagmires (as much as possible). Yet just this small bit of structure might have a big payoff quickly. 
+
+The Spec defines a novel, specific was of structuring outbreak data. Nonetheless, the Spec has also been intentionally designed to work as well as possible with existing CSVs already deployed on the web. CSVW can used to "up translate" existing CSVs on the Web, see the W3C's [CSV on the Web: A Primer](https://www.w3.org/TR/2016/NOTE-tabular-data-primer-20160225/#shared-schemas):
+>CSV on the Web is designed to enable you to reuse the same schema when publishing multiple CSV files, even if those files are created by different organisations and therefore reside in different places... Experience shows that publishers of data in CSV files often use their own headings for the columns... The titles property allows you to provide multiple alternative titles that people may use in an array.
+
+In this way it is hoped that existing agencies will be able to "adopt" the Spec with great easy in the short term, yet long term more and more agencies will publish outbreak data intentionally fully conformant with the Spec. This is a design strategy to improve the diffusion of innovation.
 
 ## Documents
 Relevant documents included the following.
-- [[Outbreak Time Series Specification Primer]]: an informal introduction to the Specification. The tutorial is non-normative but it is very informative. This is the place to go to quickly wrap your head around The Spec and the type of thing The Spec enables.
+- [[Outbreak Time Series Specification Primer]]: an informal introduction to the Specification. The tutorial is non-normative but it is very informative. This is the place to go to quickly wrap your head around the Spec and the type of thing the Spec enables.
 - [[Outbreak Time Series Specification]]: the core document. The Spec is a tightly worded technical document and therefore is intentionally terse. It is not the place to start learning, it is the place where the buck stops.
 - [[Outbreak Time Series Specification Requirements]]: the reqs are not as formally written as the Specification but they enumerate features of what a solution to the problem at hand should encompass.
 

@@ -24,7 +24,7 @@
   - **[[P2P]]**
 - **Deploying**
   - **[[Deployment HOWTO]]**
-  - **[[White Label]]**
+  - **[[White Labeling]]**
 
 **Reports**
 - **[[AODG Report #1|AODG Report 1 from John Tigue]]**

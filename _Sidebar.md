@@ -8,6 +8,7 @@
 - **[[Overview|Outbreak Time Series Specification Overview]]**
 - **[[Primer|Outbreak Time Series Specification Primer]]**
 - **[[Specification|Outbreak Time Series Specification]]**
+- **[[Indicator Ontology]]**
 - **[[Requirements|Outbreak Time Series Specification Requirements]]**
 - **[[Recommendations|Outbreak Time Series Web Service API Design Recommendations]]**
 

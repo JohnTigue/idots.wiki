@@ -23,34 +23,32 @@ Additionally, a web site data service is maintained containing [a library of out
 The curate data is drawn from existing published data found on the web. That data is transformed (if necessary) to comply with the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]]. So, existing data from around the web is cached and cleaned up, with sources credited. Hopefully, eventually the original sources will eventually publish (and sign) their data in a fashion the complies with the Outbreak Time Series Specification.
 
 ## Scope<a name='scope'></a>
-Together the visualization tools and the data spec can be deployed over non-exotic Web and Internet infrastructure technologies to create a global epidemiological outbreak monitoring network, Internet style without the architectural weakness of a centralized authority so that the network can continue to work in times of extreme crisis.
+Together the visualization tools and the data spec can be deployed over non-exotic Web and Internet infrastructure technologies to create a global epidemiological outbreak monitoring network, Internet style without the architectural weakness of a centralized authority so that the network can continue to work in times of extreme crisis. A crisis might be solely one of trust; that should be accounted for.
 
 Note that the scope of the project is intentionally limited to **population level information only**; out of scope are issues like contact tracing, the use of private phone data, or anything that involves "personally identifiable information" (PII), even if such information is anonymized. 
 
 Nor is this project about fulfilling roles such as what [Oxford's SEEG](http://seeg.zoo.ox.ac.uk/who-cc-in-geospatial-disease-modelling) is becoming. SEEG closely collaborates with the WHO and has private agreements with multiple governments to centralize potentially sensitive information. Think of those a backend services; **Outbreak Time Series Spec** is very much an edge-of-network front end, Internet focused effort designed to work even when the is no connection to the global network.
 
-These tools were initially developed during the 2014 Ebola Outbreak in West Africa. As such they are specifically designed to work in situations where connectivity to the Internet is limited or intermittent. This is actually one of the features that sharply differentiates this project from other excellent visualizations tools, which usually require a connection to dynamic Web servers. 
+These tools were initially developed during the 2014 Ebola Outbreak in West Africa. As such they are specifically designed to work in situations where connectivity to the Internet is limited or intermittent. This is actually **one of the features that differentiates this project from other excellent visualizations tools**, which usually require a connection to dynamic content Web servers (although that should improve over time). Additionally, this data and software can be transferred and run via, say, USB flash drives.
 
 The project has been mindfully designed with an eye for multiple use, that is there is nothing Ebola 2014 specific under the hood although that crisis is what engendered this effort. As such the software will be at the ready for the next outbreak which will happen within three or four year (according to folks who know about such things). Hopefully this will help accelerate the crisis response next time.
 
 ### Users
 Potential users of **Outbreak Time Series Spec** include:
+- Researchers exchanging and/or distributing outbreak data.
 - [News organizations large and small](http://theconversation.com/a-tale-of-two-epidemics-media-reporting-on-ebola-34803)
 - Governments large and small
 - NGOs who need highly engaging tools with which to promote their causes
-- Local individuals: (this is the one near and dear to my heart) those special individuals on the ground in the heat of things who get things started all by their lonesome. In this context, that would be someone realizing there is trouble afoot and they want to get the word out.
+- Local individuals: those special individuals on the ground in the heat of things who get things started all by their lonesome.
 
 ## Status, schedule, and road map <a name='status'></a>
-A lot of work has gone into this project but at this time (mid December 2014) actual software development has only recently started. For example, things like mobile apps are only in the planning stage (yet they are simply the packaging up of the "Web Components" via Cordova, so they are almost free corollaries of the main development effort).
+Omolumeter, the primary demo app, is a version 0.4.5 (published on 2016-05-05). It is live, using Ebola data, at http://omolumeter.com. It is mobile web-friendly. It is not yet packaged as a native app (via Cordova), nor does it yet qualify as a [PWA](https://pwa.rocks/).
 
-Currently (mid December 2014), the main development is on the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]], the low level code to read documents conformant to The Spec, trivial HTML visualizations of the data (barebones UI), and a site with Web services to supply the data (Milestone 1). Basic HTML5 offline-able (a poor man's mobile app) D3.js-based visualizations are next (Milestone 2). 
+Currently (as of 2016-06-11), the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]] is going through a major rewrite from the first "version." Essentially, it was realized that the core serialization format should be based on [CSVW](https://www.w3.org/2013/csvw/wiki/Main_Page). As this is happening the spec is being tested to see if it can handle data on multiple outbreaks from multiple CSV data sources.
 
-Once fundamental outbreak monitoring is working in Web browsers, sufficient to be comparable to other existing ebola dashboards, the Cordova packaging of the dashboard "Web Components" into mobile apps is next (Milestone 3). At that point in time the the outbreak monitoring network infrastructure will be minimally functional across multiple servers and multiple clients, and the dev build system will wired up such that development can be scaled and wide spread engagement with deploy targets can begin.
+Most specifically, an effort is underway to define an [[Indicator Ontology]] so the machine readable mark up can be generated for terms like the following: "all deaths in the last 7 days," or "cumulative suspected cases to date, in children."
 
-Next step would be adding outbreak detection algorithms for monitoring as well as notification machinery, including Atom feeds and email. Twitter integration would follow after that.
-
-For details on the status of work, the kanban is on HuBoard:
-https://huboard.com/JohnTigue/outbreak_time_series/
+The [outbreak_time_series_data](https://github.com/JohnTigue/outbreak_time_series_data) git repository is only trivially populated. Once "v2" of the Spec is further along, that would be the appropriate time to populate that repository.
 
 ## Further information
 A good non-technical summary of how this project started and its status in December 2014 is the [[AODG Report 1 from John Tigue]].
@@ -65,9 +63,7 @@ If you want to get right to coding against some outbreak data, there is JavaScri
 
  
 ### Contributors: coders and epidemiological domain experts
-Right now (as of 2016-06-11) an effort has begun to define an [[Indicator Ontology]] so the machine readable mark up can be generated for terms like the following: "all deaths in the last 7 days," or "cumulative suspected cases to date, in children."
-
-Does this sound interesting? Well, get some caffeine and check out the [[To Do List]] for an overview where things are, and aren't. Of course, [the issue tracker](https://github.com/JohnTigue/EbolaMapper/issues) is where the nitty gritty details get hashed out.
+Does any of this sound interesting? Well, get some caffeine and check out the [[To Do List]] for an overview where things are, and aren't. Of course, [the issue tracker](https://github.com/JohnTigue/EbolaMapper/issues) is where the nitty gritty details get hashed out.
 <!--
 # Uses
 - Deploy to your Web site   

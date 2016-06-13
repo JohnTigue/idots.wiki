@@ -1,8 +1,8 @@
-see [[White Label]]
+This document describes how to deploy Omolumeter. For customizing the look (colors, fonts, etc.) see also [[White Labeling]]. Since Omolumeter is licensed such that anyone is free to do anything with the source code, modifying the code is an avenue to endless possibilities; this document is for the simpler deploy use cases.
 
-## Configuring EbolaMapper's data source
-**TBD [issue #3](https://github.com/JohnTigue/EbolaMapper/issues/3)**  
-Perhaps even a default relative file URL so folks can just drop a properly named data file in the same directory as ebolamapper.html and be off and running without even looking in any HTML or JS files.
+## Configuring Omolumeter's data source
+**TBD [issue #3](https://github.com/JohnTigue/outbreak_time_series/issues/3)**  
+Perhaps even a default relative file URL so folks can just drop a properly named data file in the same directory as omolumeter and be off and running without even looking in any HTML or JS files. Make it a directory s.t. directory listing can provide multiple files? But that leaves open much potential complication (does the server has Collection Indexing on? Which servers?).
 
 ## Widget congifs
 ### URL paramaters
@@ -30,5 +30,4 @@ Config/deploy related information i.e. client things.
 **TBD**
 Notes about configuring HTTP servers such as Content-Type issues.  
 - [ ] how to use your own data files and/or Web services.
-
-For APIs see [[Outbreak Time Series Specification Overview]]
+- CORS

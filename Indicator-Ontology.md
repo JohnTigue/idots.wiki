@@ -42,5 +42,7 @@ In CSVW, having a schema of well defined indicators enables expressing assertion
   - this is the combo of a subject and attribute, then what about it? count, percentage, cfr (is CFR it's own dimension?)
 - what about this one?
   - "cumulative deaths, of which % from last 3 weeks
-  - otss_basic_reproductive_number TODO: can this really change per interval? Rather, is this a prop of something else, say the metadata?
+  - otss_basic_reproductive_number 
+
+**TODO** Can `otss_basic_reproductive_number` really change per interval? I guess it could if the pathogen evolves. Perhaps this is a property of something else, say the outbreak rather than a specific interval? Perhaps what should happen is that the ontology is a spec unto its own. Then OTSS uses it in two places: on individual intervals or on the outbreak's metadata
 

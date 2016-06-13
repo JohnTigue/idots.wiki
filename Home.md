@@ -1,4 +1,6 @@
-This is the start page of the wiki for the **Outbreak Time Series** project. 
+The goal of this project is to make infectious disease **outbreak data a first-class object-type in a web-native, machine readable fashion.**  For further elaboration of the project goals, see [[Goals]].
+
+This is the start page of the wiki for the **Outbreak Time Series** project, which is housed in this git repository. 
 
 ## Table of Contents
 - [Introduction](#introduction)
@@ -6,12 +8,19 @@ This is the start page of the wiki for the **Outbreak Time Series** project.
 - [Status, schedule, and road map](#status)
 - [Further information](#further-information)
 
+
+
 ## Introduction<a name='introduction'></a>
-A decent introductory description of the **Outbreak Time Series Project** is: a collection of open source Web page widgets (a.k.a. "Web Components"), mobile apps (the "Web Components" packaged via Cordova, a.k.a. PhoneGap), and related tools for visualizing epidemiological outbreaks. The first use of the software was for the 2014 Ebola Outbreak in West Africa (software development started during that outbreak but was not a widely deployable state during the event).
+This project has two main deliverables:  
 
-Arguably more important than pretty visualizations, this project also defines the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]], a simple spec for expressing outbreak timelines through APIs over the Web, as well as over other network protocols such as email or file systems.
+1. A web-friendly, machine-readable data standard for infection disease outbreak time lines
+2. Open source software which visualizes such time line data
 
-The "why" of **Outbreak Time Series Spec** is discussed on [[the Goals page|Goals]].
+To further the goal, this project is producing web software which visualizes outbreak data found on the web. The best example of that is the [[Omolumeter]], which is deployed live at http://omolumeter.com.
+
+Additionally, a web site data service is maintained containing [a library of outbreak time series](https://github.com/JohnTigue/outbreak_time_series_data). The Outbreak Time Series Service API is freely usable by web-apps across the web. The data is also maintained in the [outbreak_time_series_data](https://github.com/JohnTigue/outbreak_time_series_data) git repository. The library contains curated/compiled data on various outbreaks. (Note: [git repository changes can be digitally signed](https://ariejan.net/2014/06/04/gpg-sign-your-git-commits/) by, say, governmental organizations, NGOs, etc.)
+
+The curate data is drawn from existing published data found on the web. That data is transformed (if necessary) to comply with the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]]. So, existing data from around the web is cached and cleaned up, with sources credited. Hopefully, eventually the original sources will eventually publish (and sign) their data in a fashion the complies with the Outbreak Time Series Specification.
 
 ## Scope<a name='scope'></a>
 Together the visualization tools and the data spec can be deployed over non-exotic Web and Internet infrastructure technologies to create a global epidemiological outbreak monitoring network, Internet style without the architectural weakness of a centralized authority so that the network can continue to work in times of extreme crisis.
@@ -36,8 +45,6 @@ A lot of work has gone into this project but at this time (mid December 2014) ac
 
 Currently (mid December 2014), the main development is on the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]], the low level code to read documents conformant to The Spec, trivial HTML visualizations of the data (barebones UI), and a site with Web services to supply the data (Milestone 1). Basic HTML5 offline-able (a poor man's mobile app) D3.js-based visualizations are next (Milestone 2). 
 
-**The goal is to have Milestone 2 completed by January 9th, 2015.** Specifically, that means a world class ebola dashboard running on gomno.org, which will also be the site serving [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]] data feeds of the 2014 Ebola Outbreak in West Africa. Additional proof of the architecture will involve having the **Outbreak Time Series Widgets** dashboard white labeled at other sites. 
-
 Once fundamental outbreak monitoring is working in Web browsers, sufficient to be comparable to other existing ebola dashboards, the Cordova packaging of the dashboard "Web Components" into mobile apps is next (Milestone 3). At that point in time the the outbreak monitoring network infrastructure will be minimally functional across multiple servers and multiple clients, and the dev build system will wired up such that development can be scaled and wide spread engagement with deploy targets can begin.
 
 Next step would be adding outbreak detection algorithms for monitoring as well as notification machinery, including Atom feeds and email. Twitter integration would follow after that.
@@ -56,9 +63,10 @@ To learn more about the Outbreak Time Series Specification, start with the [[Out
 
 If you want to get right to coding against some outbreak data, there is JavaScript code to help in the [[outbreak_time_series_reader module]].
 
-If JavaScript is not your thing and you really just want raw JSON data over HTTP, then [GOMNO](https://github.com/johntigue/gomno-server) has data feeds of current and archival outbreaks.
  
-### How you can help
+### Contributors: coders and epidemiological domain experts
+Right now (as of 2016-06-11) an effort has begun to define an [[Indicator Ontology]] so the machine readable mark up can be generated for terms like the following: "all deaths in the last 7 days," or "cumulative suspected cases to date, in children."
+
 Does this sound interesting? Well, get some caffeine and check out the [[To Do List]] for an overview where things are, and aren't. Of course, [the issue tracker](https://github.com/JohnTigue/EbolaMapper/issues) is where the nitty gritty details get hashed out.
 <!--
 # Uses

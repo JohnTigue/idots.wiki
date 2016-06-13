@@ -1,5 +1,8 @@
-https://twitter.com/johntigue/status/739849334049513473
+The goal of this project is to make outbreak data a first class object type in a web-native, machine readable fashion. The Spec enables that. The proof of any spec is the reference implementation, which in this case is [[Omolumeter]].
 
+It is completely unacceptable that in 2016 even [MIT researchers have to scrounge for data on outbreaks](https://maimunamajumder.wordpress.com/2016/06/05/ddd-zika-in-colombia/):
+>Unfortunately, one of the issues we’ve faced during the ongoing Central and South American Zika outbreak has been a dearth of official case count data. In recent weeks, this has been partially mitigated thanks to this interactive, case count visualization PAHO released a little while ago. However, it’s worth noting that these data aren’t in a machine-readable format (and scraping from interactive visualizations can often be more challenging than doing so from PDFs). 
+  
 [[Omolumeter]] is the proof-of-concept, front-end, Web browser-based, white label widgetry for [single page apps](http://en.wikipedia.org/wiki/Single-page_application) (optionally iframe embeddable) that can read and visualize outbreak data found on the Web.
 
 Turns out a major task of this project is to define the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]], curate some outbreak data, and the provide/host the data as a Web service at gomno.org

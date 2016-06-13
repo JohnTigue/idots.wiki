@@ -8,8 +8,7 @@ Another property seems to be `deaths` versus `cases`. There are populations and 
 
 This page is currently broken out from the Specs in order to provide easy focus on just the ontology during its development, without having to wade into formal specification language of a work in progress.
 
-The [[Outbreak Time Series Specification]] (the Spec) will use this ontology. This page may well get folded into the Spec. Alternatively, there is precedence in web standards to have "well known vocabularies" as separate specs, both of which get released simultaneous. The idea being that the core spec is designed to be extensible (read: folks are going to want indicators that are not covered in this "well known vocabulary" spec, but (surprise, surprise) this vocabulary spec works perfectly with the blank-but-extensible main spec.
-
+The [[Outbreak Time Series Specification]] (the Spec) will use this ontology. This page may well get folded into the Spec. Alternatively, there is precedence in web standards to have "well known vocabularies" as separate specs, both of which get released simultaneous. The idea being that the core spec is designed to be extensible. Inevitably, there will be a need for indicators that are not covered in this "well known vocabulary" spec. So make the core extensible, and separately use those extension mechanism to inject a vocabulary of frequently seen indicators, as defined in this vocabulary spec for an ontology of common epidemiological indicators.
 
 ## Target audience and author
 The target audience for this document is epidemiology domain experts who would like to contribute to the discussion of this ontology. By separating this page from the Spec, such experts can quickly read this page and easily leave comments. If you are such a person, please just hit the edit button and type away in this wiki page. This page is under version control; any changes can be rolled back, so not to worry. If you do not have and do not want a (free) GitHub account you cannot edit this page. In that case feel free to email comment to [John Tigue (john@tigue.com)](mailto:john@tigue.com). 
@@ -55,3 +54,6 @@ The following observed indicators are more complex:
 
 **TODO** Can `otss_basic_reproductive_number` really change per interval? I guess it could if the pathogen evolves. Perhaps this is a property of something else, say the outbreak rather than a specific interval? Perhaps what should happen is that the ontology is a spec unto its own. Then OTSS uses it in two places: on individual intervals or on the outbreak's metadata
 
+## Other data definitions needed
+Diseases need short formal names to be referred to by internally within the CSV & JSON, and optionally in the end-user UI.
+- [ ] Is there a standard naming schema where labels like `ZIKV` and `EBOV` are coming from? (3 letters and a `V`)? Is there a URI scheme?

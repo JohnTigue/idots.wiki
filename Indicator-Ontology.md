@@ -1,0 +1,41 @@
+This wiki page is about defining an ontology of outbreak indicators. Such an ontology is a deliverable of this Outbreak Time Series project. Examples of indicators include:
+- all deaths in the last 7 days
+- cumulative suspected cases to date, in women
+- cumulative deaths, percentage of which are from the last 3 weeks
+
+The [[Outbreak Time Series Specification]] (the Spec) will use this ontology; indeed this page may well get folded into the Spec. This page is currently separate in order to provide focus on the ontology during its development. 
+
+The target audience for this document is epidemiology domain experts who would like to contribute to the discussion of this ontology. By separating this page from the Spec, such experts can quickly read this page and easily leave comments. If you are such a person, please just hit the edit button and type away in this wiki page. This page is under version control; any changes can be rolled back, so not to worry. If you do not have and do not want a (free) GitHub account you cannot edit this page. Feel free to email comment to [John Tigue (john@tigue.com)](mailto:john@tigue.com). 
+
+I (John Tigue) am not an expert in the epidemiology field so please feel free to provide feedback which differs radically from is presented here. (Heck, I don't even know if "indicators" is the right term.) I am simply a programmer with standards body experience who saw a place where he could contribute by driving the definition of a spec and building software (visualization, translators, validators, etc.) that works with the spec.
+
+## Meta terminology: ontology versus schema
+This ontology is an abstract concept design for consumption by human minds; the ontology provides common understanding between humans. The Spec is designed for consumption by machines. The ontology is to be encoded in the Spec as a schema. 
+
+For more background on the distinction made here between ontology and schema, see [Ontologies and Database Schema: What’s the Difference?](https://www.semanticscholar.org/paper/Ontology-and-database-schema-What-s-the-difference-Uschold/b44fa4592b69183c1965d0075dea1a3bc58dfbfe/pdf)
+
+In programmer terminology when information is enters or exits a running programs, the thing exchanged is called a serialization. A serialization is often called a document, for example "Outbreak Time Series conformant documents." A serialization may be the contents of a file on a file system, or it may be the payload of an HTTP message sent over the web.
+ 
+Documents conformant to the Spec contain data typed by the schema. The Spec uses [CSVW](https://www.w3.org/2013/csvw/wiki/Main_Page) for the schema. Serialized, this is a small-ish JSON file. The main data of an outbreak time series is a CSV file. So, the ontology defined here is simple a way of saying something like "column 3 of that CSV contains cumulative suspected cases to date."
+
+## Indicators types
+- Subject
+  - cases
+  - deaths
+- Confidence
+  - suspected
+  - probable
+  - confirmed
+  - all (which is a reall lame label for a level of confidence
+- age/lag
+  - [ ] notice how these define repeated structures just at different delays
+  - now
+  - 1 interval (or 7 day?)
+  - 3 interval (or 21 days)
+  - incubation periods ago?
+- something
+  - this is the combo of a subject and attribute, then what about it? count, percentage, cfr (is CFR it's own dimension?)
+- what about this one?
+  - "cumulative deaths, of which % from last 3 weeks
+  - otss_basic_reproductive_number TODO: can this really change per interval? Rather, is this a prop of something else, say the metadata?
+

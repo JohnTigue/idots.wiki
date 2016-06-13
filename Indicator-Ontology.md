@@ -15,7 +15,7 @@ There is no official standards body which is defining this specification. This i
 ## Meta terminology: ontology versus schema
 This ontology is an abstract concept design for consumption by human minds; the ontology provides common understanding between humans. The Spec is designed for consumption by machines. The ontology is to be encoded in the Spec as a schema. 
 
-For more background on the distinction made here between ontology and schema, see [Ontologies and Database Schema: What’s the Difference?](https://www.semanticscholar.org/paper/Ontology-and-database-schema-What-s-the-difference-Uschold/b44fa4592b69183c1965d0075dea1a3bc58dfbfe/pdf)
+For more background on the distinction made here between ontology and schema, see [Ontologies and Database Schema: What’s the Difference?](https://www.semanticscholar.org/paper/Ontology-and-database-schema-What-s-the-difference-Uschold/b44fa4592b69183c1965d0075dea1a3bc58dfbfe/pdf). Simply take "database schema" in those slides to mean CSVW schema. The goal of this project is to make outbreak data a first class object type in a web-native, machine readable fashion.
 
 ## Goal
 In programmer terminology when information is enters or exits a running programs, the thing exchanged is called a serialization. A serialization is often called a document, for example "Outbreak Time Series conformant documents." A serialization may be the contents of a file on a file system, or it may be the payload of an HTTP message sent over the web.

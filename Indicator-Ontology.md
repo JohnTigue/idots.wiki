@@ -5,10 +5,10 @@ This wiki page is about defining an ontology of outbreak indicators. Such an ont
 
 The [[Outbreak Time Series Specification]] (the Spec) will use this ontology; indeed this page may well get folded into the Spec. This page is currently broken out from the Specs in order to provide easy focus on just the ontology during its development, without having to wade into formal specification language of a work in progress.
 
-## Author and target audience
+## Target audience and author
 The target audience for this document is epidemiology domain experts who would like to contribute to the discussion of this ontology. By separating this page from the Spec, such experts can quickly read this page and easily leave comments. If you are such a person, please just hit the edit button and type away in this wiki page. This page is under version control; any changes can be rolled back, so not to worry. If you do not have and do not want a (free) GitHub account you cannot edit this page. In that case feel free to email comment to [John Tigue (john@tigue.com)](mailto:john@tigue.com). 
 
-I (John Tigue) am not an expert in the epidemiology field so please feel free to provide feedback which differs radically from is presented here. (Heck, I don't even know if "indicators" is the right term.) I am simply a programmer with standards body experience who saw a place where he could contribute by driving the definition of a spec and building software (visualization, translators, validators, etc.) that works with the spec.
+The original author of this document is John Tigue; hopefully others will contribute. I (John Tigue) am not an expert in the epidemiology field so please feel free to provide feedback which differs radically from is presented here. (Heck, I don't even know if "indicators" is the right term.) I am simply a programmer with standards body experience who saw a place where he could contribute by driving the definition of a spec and building software (visualization, translators, validators, etc.) that works with the spec.
 
 There is no official standards body which is defining this specification. This is a completely informal process at this time. If this project proves valuable, the end definition of success would be to transfer the work to a standards body. At that time John Tigue simply becomes the spec editor and reference implementation coder. The reference implementation is called [[Omolumeter]]. 
 

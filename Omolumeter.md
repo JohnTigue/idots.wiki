@@ -13,7 +13,10 @@ The above are the most basic visualizations. The next visualizations to be added
 - Static map
 - Animated time map
 
-After the above, the Spec (in-development) will have been exercised enough in term of reading from Spec-compliant documents. That will inform the spec. E.g. does the JSON translate into an elegant JavaScript object model (read: JavaScript API), etc. The other dimension that the Spec needs to be exercised is in mapping to existing CSVs via CSVW schema. And surely it will turn out that various CSVs will need to be proxied on omolumeter.com, probably with some data translation (read: limitations of Spec, or simply things the Spec should not do simply because there is a legacy of such having happened). Or, even just having CORS set up such that omolumter.com can be an API server to arbitrary web browser clients with Spec visualizers running in pages hosted on any website on the web.
+## Future development
+After the above, the Spec (in-development) will have been exercised enough in term of reading from Spec-compliant documents. That will inform the spec. E.g. does the JSON translate into an elegant JavaScript object model (read: JavaScript API), etc. 
+
+The other dimension that the Spec needs to be exercised is in mapping to existing CSVs via CSVW schema. And surely it will turn out that various CSVs will need to be proxied on omolumeter.com, probably with some data translation (read: limitations of Spec, or simply things the Spec should not do simply because there is a legacy of such having happened). Or, even just having CORS set up such that omolumter.com can be an API server to arbitrary web browser clients with Spec visualizers running in pages hosted on any website on the web.
 
 Finally, after all the above, it will be time to make the existing Omolumeter visualization much more sophisticated data analysis and explanation machinery, specific to this one task: get more eyeballs seeing outbreaks. 
 

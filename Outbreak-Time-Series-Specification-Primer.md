@@ -48,6 +48,8 @@ Note that the latter, fancier rendering also displays some information that is n
 
 GitHub's GeoJSON renderer does not doing anything with the `outbreak_time_series_metadata` but the metadata does not interfere with that GeoJSON renderer. The rendered on GOMNO does know what to do with the `outbreak_time_series_metadata`. That is to say the Outbreak Time Series Specification's JSON serialization builds upon the GeoJSON spec.
 
+
+
 ## NEXT REWRITE
 
 `otss_basic_reproductive_number` can possibly be used for forecasting:

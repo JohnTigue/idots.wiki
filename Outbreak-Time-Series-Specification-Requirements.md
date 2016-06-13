@@ -4,7 +4,7 @@ This document enumerates requirements and use cases for the Outbreak Time Series
 ### Simplest cases must be realizable
 For example, the following should be compliant with the spec: a user (agent) has a single URL (or, more generally, URI); it should be able to fetch a single CSV file which contains data about a single outbreak. This should work as a HTTP or in the case of a file system a filename should be loadable into, say, a spreadsheet program. 
 
-A person who knows how to load a CSV file into a spreadsheet programs should be able to understand the information in a Spec-compliant document. Of course by starting from a CSV rather than the CSVW JSON, information is lost but it would be desirable for the case to be enabled, if not for editing purposes then at least for quick comprehension of the value of the Spec.
+A person who knows how to load a CSV file into a spreadsheet programs should be able to understand the information in a Spec-compliant document. Of course by starting from a CSV rather than the CSVW JSON, information is lost but it would be desirable for this case to be enabled, if not for editing purposes then at least for quick comprehension of the value of the Spec.
 
 The next more complicated case would be a single URI to a CSVW JSON metadata file. Continuing with the complications: a single URI to a CSVW metadata file might contain a list of multiple CSVs (a [CSVW Table Group](https://www.w3.org/TR/tabular-data-model/#table-groups)), etc.
 
@@ -15,20 +15,15 @@ The W3C has completed the work on [CSV on the Web](https://www.w3.org/standards/
 
 Hopefully, CSVW can be used to map existing infectious disease data on the web, some of which is CSV. CSVW can map those columns to the Outbreak Time Series Specification data model. 
  
-### The core data schema must work in many data store types
-The data should be able to be easily represented in SQL, NOSQL, and big data clusters.
-
 ### Work with existing epidemiology tools
 For example, tools such as [GleamViz](http://www.gleamviz.org/) can already export outbreak time series to a set of CSV files. This spec should enable the repurposing of those CSV within web visualizations. From the GleamViz perspective, the `outbreak_time_series` web apps will provide a web UI player for epidemic simulations run in GleamViz (which is a desktop client, without any web UI).
 
 ### Work with GeoJSON and TopoJSON
-The data model should be such that a trivial transformation of the JSON serialization to GeoJSON can make the data model be rendered in GeoJSON web-apps. Indeed, from a GeoJSON perspective the data model looks like a sequence of simple GeoJSON maps – one map for each `time_interval` reported on. 
+The data model should be such that a trivial transformation of the JSON serialization to [GeoJSON](http://geojson.org/geojson-spec.html) can make the data model be rendered in GeoJSON web-apps. Indeed, from a GeoJSON perspective the data model looks like a sequence of simple GeoJSON maps – one map for each `time_interval` reported on. 
 
-GeoJSON has an openend extension mechanism, `properties`. This is a place where Outbreak Time Series data can be attached.  So, each of the sequence of GeoJSON maps contains all the data for that time_interval. This way an infection's course could be animated simply by visually rendering one GeoJSON map after the next, like movie frames.
+GeoJSON has an openend extension mechanism, `properties`. This is a place where Outbreak Time Series data can be attached.  So, each of the sequence of GeoJSON maps contains all the data for that time_interval. This way an infection's course could be animated simply by visually rendering one GeoJSON map after the next, like movie frames. (Conceptually is easier said than realized performantly in software. For actually doing such a thing, there might need to be some post-processing of the data, but the mental model is more important than implementation details.)
 
-http://geojson.org/geojson-spec.html
-
-(The work is designed to work with GeoJSON. It should be tested to work with TopoJSON but that should be a no-brainer
+(The work is designed to work with GeoJSON. It should be tested to work with TopoJSON but that should be a no-brainer.)
 
 ### Be able to work via file:// URLs
 This is so that that consumers of Outbreak Time Series API data, e.g. [[Omolumeter]], can be distributed via, say, USB sticks. In a `file://` context URL query terms do not serve to qualify what data should be loaded from the file. This also means that HTTP POST must not be a dependency.
@@ -87,3 +82,7 @@ That would be an array of outbreaks. Should that be addressed now?
 outbreaks: [] 
 }
 ```
+
+### The core data schema must work in many data store types
+The data should be able to be easily stored in spreadsheets, SQL, NOSQL, and big data clusters, depending on the size of the data. (The sort of data the Spec address is not "big data" so this is not a very important requirement.)
+

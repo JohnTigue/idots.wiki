@@ -42,7 +42,7 @@ Potential users of **Outbreak Time Series Spec** include:
 - Local individuals: those special individuals on the ground in the heat of things who get things started all by their lonesome.
 
 ## Status, schedule, and road map <a name='status'></a>
-Omolumeter, the primary demo app, is a version 0.4.5 (published on 2016-05-05). It is live, using Ebola data, at http://omolumeter.com. It is mobile web-friendly. It is not yet packaged as a native app (via Cordova), nor does it yet qualify as a [PWA](https://pwa.rocks/).
+Omolumeter, the primary demo app, is at version 0.4.5 (published on 2016-05-05). It is live, using Ebola data, at http://omolumeter.com. It is mobile web-friendly. It is not yet packaged as a native app (via Cordova), nor does it yet qualify as a [PWA](https://pwa.rocks/).
 
 Currently (as of 2016-06-11), the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]] is going through a major rewrite from the first "version." Essentially, it was realized that the core serialization format should be based on [CSVW](https://www.w3.org/2013/csvw/wiki/Main_Page). As this is happening the spec is being tested to see if it can handle data on multiple outbreaks from multiple CSV data sources.
 

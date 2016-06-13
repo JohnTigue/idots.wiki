@@ -3,7 +3,7 @@ This wiki page is about defining an ontology of outbreak indicators. Such an ont
 - cumulative suspected cases to date, in women
 - cumulative deaths, percentage of which are from the last 3 weeks
 
-The [[Outbreak Time Series Specification]] (the Spec) will use this ontology; indeed this page may well get folded into the Spec. This page is currently separate in order to provide focus on the ontology during its development. 
+The [[Outbreak Time Series Specification]] (the Spec) will use this ontology; indeed this page may well get folded into the Spec. This page is currently broken out from the Specs in order to provide easy focus on just the ontology during its development, without having to wade into formal specification language of a work in progress.
 
 ## Author and target audience
 The target audience for this document is epidemiology domain experts who would like to contribute to the discussion of this ontology. By separating this page from the Spec, such experts can quickly read this page and easily leave comments. If you are such a person, please just hit the edit button and type away in this wiki page. This page is under version control; any changes can be rolled back, so not to worry. If you do not have and do not want a (free) GitHub account you cannot edit this page. In that case feel free to email comment to [John Tigue (john@tigue.com)](mailto:john@tigue.com). 

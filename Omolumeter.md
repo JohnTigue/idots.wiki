@@ -15,7 +15,10 @@ The above are the most basic visualizations. The next visualizations to be added
 
 After the above, the Spec (in-development) will have been exercised enough in term of reading from Spec-compliant documents. That will inform the spec. E.g. does the JSON translate into an elegant JavaScript object model (read: JavaScript API), etc. The other dimension that the Spec needs to be exercised is in mapping to existing CSVs via CSVW schema. And surely it will turn out that various CSVs will need to be proxied on omolumeter.com, probably with some data translation (read: limitations of Spec, or simply things the Spec should not do simply because there is a legacy of such having happened). Or, even just having CORS set up such that omolumter.com can be an API server to arbitrary web browser clients with Spec visualizers running in pages hosted on any website on the web.
 
+Finally, after all the above, it will be time to make the existing Omolumeter visualization much more sophisticated data analysis and explanation machinery, specific to this one task: get more eyeballs seeing outbreaks. 
 
-- Data source comparison view of epicurves
+For example, the [Epicurves](http://omolumeter.com/epicurves) view should have a config dialog for selecting which countries to plot; currently that is hardwired to the top three highest deaths countries. Speaking of hardwired, only by-country data is viewable. Clearly this should be expanded to states, counties, city, and other arbitrary administrative units or even custom regions.
+
+Currently only one data source is plotting on the epicurves. It would be very interesting to plot numbers simultaneously from multiple sources. This is the sort of thing that a standard data interchange format makes much easier than is currently possible on the web.
 
 

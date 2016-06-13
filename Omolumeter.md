@@ -1,1 +1,4 @@
 Omolumeter (pronounced OMO·lum·eter) is the main end user experience of this project. It is liberally licensed open source, the code for which is in [this repository](https://github.com/JohnTigue/outbreak_time_series/tree/master/src/apps/omolumeter). The Omolumeter code is deployed at [omolumeter.com](http://omolumeter.com), but can very easily be incorporated into other web sites as all that is required is to host some static files. Please do so and feel free to reach out for help. Contact [John Tigue](mailto:john@tigue.com) via email to discuss this.
+
+In techno-babble: 
+>Omolumeter is the proof-of-concept, front-end, Web browser-based, white label widgetry for [single page apps](http://en.wikipedia.org/wiki/Single-page_application) (optionally iframe embeddable) that can parse and visualize outbreak data found on the Web.

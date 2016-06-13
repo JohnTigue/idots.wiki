@@ -13,6 +13,11 @@ In February 2014, the first case reports of the West Africa ebola outbreak surfa
 
 What if someone in Guinea could have started engagingly publishing their own data back in February 2014? What if MSF had been able to cheaply and easily deploy compelling visualizations on their Website? Open data, well defined by a simple [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]], published simply on the Web and visualized by liberally licensed ([gratis and libre](http://en.wikipedia.org/wiki/Gratis_versus_libre)), pre-built tools would have helped.
 
+It is expected that more and more infectious disease outbreaks will occur in the near future.
+<a href='https://www.theguardian.com/culture/gallery/2016/jun/11/winners-2016-agar-art-competition-photos'>
+![](https://raw.githubusercontent.com/JohnTigue/ebola-viz-twumbshots/gh-pages/not-golden-ratio/twelve-year-of-yuck.png)</a>
+(via [The Guardian](https://www.theguardian.com/culture/gallery/2016/jun/11/winners-2016-agar-art-competition-photos))
+
 ## Map data
 As the recent financial support contributed by MSF and the Red Cross to [HOT's](http://hot.openstreetmap.org/) recent [MissingMaps.org](http://www.economist.com/news/international/21632520-rich-countries-are-deluged-data-developing-ones-are-suffering-drought) project demonstrates, the need for quality maps needs to be solved proactively for future outbreak and other disaster responses. Clearly, HOT is a successful open source community yet in the venture capital fuled software start-up context such open source projects are actually funded by commercial interests. Now with the added fuel, MissingMaps.org's work will proceed much more quickly. But now ask: what tools will global and local parties use that track an outbreak, using the OSM maps? 
 

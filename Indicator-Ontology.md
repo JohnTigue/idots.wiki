@@ -19,7 +19,9 @@ For more background on the distinction made here between ontology and schema, se
 
 In programmer terminology when information is enters or exits a running programs, the thing exchanged is called a serialization. A serialization is often called a document, for example "Outbreak Time Series conformant documents." A serialization may be the contents of a file on a file system, or it may be the payload of an HTTP message sent over the web.
  
-Documents conformant to the Spec contain data typed by the schema. The Spec uses [CSVW](https://www.w3.org/2013/csvw/wiki/Main_Page) for the schema. Serialized, this is a small-ish JSON file. The main data of an outbreak time series is a CSV file. So, the ontology defined here is simple a way of saying something like "column 3 of that CSV contains cumulative suspected cases to date."
+Documents conformant to the Spec contain data typed by the schema. The Spec uses [CSVW](https://www.w3.org/2013/csvw/wiki/Main_Page) for the schema. Serialized, this is a small-ish JSON file. The main data of an outbreak time series is a CSV file. So, the ontology defined here is simple a way of saying something like "column 3 of that CSV contains cumulative suspected cases to date." 
+
+In CSVW, having a schema of well defined indicators enables expressing assertions such as "column 7 of that CSV contains the same information as that other CSV." The Spec is written such that the set of indicators is not fix; there is an extension mechanism for indicators not defined in this ontology. In this way, the goal is to create a standard that can be easily used across the web on multiple web sites for the exchange of outbreak data.
 
 ## Indicators types
 - Subject

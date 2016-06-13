@@ -17,6 +17,7 @@ This ontology is an abstract concept design for consumption by human minds; the 
 
 For more background on the distinction made here between ontology and schema, see [Ontologies and Database Schema: What’s the Difference?](https://www.semanticscholar.org/paper/Ontology-and-database-schema-What-s-the-difference-Uschold/b44fa4592b69183c1965d0075dea1a3bc58dfbfe/pdf)
 
+## Goal
 In programmer terminology when information is enters or exits a running programs, the thing exchanged is called a serialization. A serialization is often called a document, for example "Outbreak Time Series conformant documents." A serialization may be the contents of a file on a file system, or it may be the payload of an HTTP message sent over the web.
  
 Documents conformant to the Spec contain data typed by the schema. The Spec uses [CSVW](https://www.w3.org/2013/csvw/wiki/Main_Page) for the schema. Serialized, this is a small-ish JSON file. The main data of an outbreak time series is a CSV file. So, the ontology defined here is simple a way of saying something like "column 3 of that CSV contains cumulative suspected cases to date." 
@@ -24,6 +25,7 @@ Documents conformant to the Spec contain data typed by the schema. The Spec uses
 In CSVW, having a schema of well defined indicators enables expressing assertions such as "column 7 of that CSV contains the same information as that other CSV." The Spec is written such that the set of indicators is not fix; there is an extension mechanism for indicators not defined in this ontology. In this way, the goal is to create a standard that can be easily used across the web on multiple web sites for the exchange of outbreak data.
 
 ## Indicators types
+The follow dimenions are basic and easy to classify:
 - Subject
   - cases
   - deaths
@@ -32,17 +34,18 @@ In CSVW, having a schema of well defined indicators enables expressing assertion
   - probable
   - confirmed
   - all (which is a reall lame label for a level of confidence
-- age/lag
+- Lag, temporal offset
   - [ ] notice how these define repeated structures just at different delays
-  - now
-  - 1 interval (or 7 day?)
-  - 3 interval (or 21 days)
+  - now (default
+  - X intervals (or Y day?) Ebola data has 7 days and 21 days
   - incubation periods ago?
-- something
-  - this is the combo of a subject and attribute, then what about it? count, percentage, cfr (is CFR it's own dimension?)
-- what about this one?
-  - "cumulative deaths, of which % from last 3 weeks
-  - otss_basic_reproductive_number 
+
+The following observed indicators are more complex:
+- CFR
+  - this is the combo of a subject and attribute; has details
+    - count, percentage, cfr (is CFR it's own dimension?)
+- "cumulative deaths, of which % from last 3 weeks
+- otss_basic_reproductive_number 
 
 **TODO** Can `otss_basic_reproductive_number` really change per interval? I guess it could if the pathogen evolves. Perhaps this is a property of something else, say the outbreak rather than a specific interval? Perhaps what should happen is that the ontology is a spec unto its own. Then OTSS uses it in two places: on individual intervals or on the outbreak's metadata
 

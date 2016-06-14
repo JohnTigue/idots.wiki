@@ -1,11 +1,14 @@
-This is a high level summary of what needs to be done. For nitty-gritty details see [the issues tracker](https://github.com/JohnTigue/EbolaMapper/issues).
+This is a high level summary of what needs to be done. For nitty-gritty details see [the issues tracker](https://github.com/JohnTigue/outbreak_time_series/issues).
 
 If you want to jump in and help then these topics are sorted roughly with the lower intensity and possibly more entertaining tasks listed first.
 
-## Cataloging of ebola visualizations found on the Web
-If you find any cool visualizations, we are maintaining a gallery. Please link to them at [[Gallery of Ebola Visualizations Found Across the Web]].
+## Cataloging of outbreak visualizations found on the Web
+If you find any interesting visualizations, a gallery is maintained. Please link to them at [[Gallery of Ebola Visualizations Found Across the Web]].
 
 If you have any comments about this the issue is [#4](https://github.com/JohnTigue/EbolaMapper/issues/4).
+
+## Indicator ontology
+An effort is underway to define an [[Indicator Ontology]] so the machine readable encodings can be generated for terms such as the following: "all deaths in the last 7 days," or "cumulative suspected cases to date, in children." The Spec needs a vocabulary of domain objects, the domain being infectious disease monitoring.
 
 ## Apply these tools to the current ebola outbreak <a name='ebola-mapper' ></a>
 If you have D3.js experience, please consider cranking out more beautiful and informative **EbolaMapper** visualizations. Please code against the Outbreak module. It provides a simple model of outbreak data read via the Outbreak API. The real value of the Outbreak module is that it reads both JSON and CSV.

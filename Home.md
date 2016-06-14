@@ -23,7 +23,12 @@ Additionally, a web site data service is maintained containing [a library of out
 The curate data is drawn from existing published data found on the web. That data is transformed (if necessary) to comply with the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]]. So, existing data from around the web is cached and cleaned up, with sources credited. Hopefully, eventually the original sources will eventually publish (and sign) their data in a fashion the complies with the Outbreak Time Series Specification.
 
 ## Scope<a name='scope'></a>
-Together the visualization tools and the data spec can be deployed over non-exotic Web and Internet infrastructure technologies to create a global epidemiological outbreak monitoring network, Internet style without the architectural weakness of a centralized authority so that the network can continue to work in times of extreme crisis. A crisis might be solely one of trust; that should be accounted for.
+Together the visualization tools and the data spec can be deployed over non-exotic Web and Internet infrastructure technologies in order to create a "global epidemiological outbreak monitoring network".
+The scope is purely digital: there is nothing physical or biological within scope. This is only about data collection, collation, and distribution as enabled by data standards for outbreak data, and software which works with that standard.
+
+The architecture of this "global epidemiological outbreak monitoring network" is Internet-style without the architectural weakness of a centralized authority. Such a network can continue to work in times of extreme crisis. A crisis might be solely one of trust; that should be accounted for. 
+
+If unfamiliar with software development tools, it might be surprising just how simple it would be to create a "global epidemiological outbreak monitoring network." It just boils down to a Git (read: distributed version control technology), digital signatures, and a data standard based on CSV files.
 
 Note that the scope of the project is intentionally limited to **population level information only**; out of scope are issues like contact tracing, the use of private phone data, or anything that involves "personally identifiable information" (PII), even if such information is anonymized. 
 

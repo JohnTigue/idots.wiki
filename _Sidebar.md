@@ -18,7 +18,7 @@
 - **[[outbreak_time_series_reader|outbreak_time_series_reader module]]**
 - **Features**
   - **[[Data Ingestion]]**
-  - **[[Exporting Data|Exporting from outbreak_mapper]]**
+  - **[[Exporting Data|Exporting from Omolumeter]]**
   - **[[Internet and InterNOT]]**
   - **[[Localization]]**
   - **[[Offline Mode]]**

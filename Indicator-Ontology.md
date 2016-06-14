@@ -40,7 +40,7 @@ Documents conformant to the Spec contain data typed by the schema. The Spec uses
 In CSVW, having a schema of well defined indicators enables expressing assertions such as "column 7 of that CSV contains the same information as that other CSV." The Spec is written such that the set of indicators is not fix; there is an extension mechanism for indicators not defined in this ontology. In this way, the goal is to create a standard that can be easily used across the web on multiple web sites for the exchange of outbreak data.
 
 ## Indicators types
-These can quickly get quite numerous in labels. For example, [the WHO's Ebola data](https://data.humdata.org/dataset/ebola-cases-2014) has about 30 different indicators in one document. Nonetheless, there do seem to be a handful of dimensions to the labels. So, the goal is to define each dimension as a property with known values.
+These can quickly get quite numerous in labels. For example, [the WHO's Ebola data](https://data.humdata.org/dataset/ebola-cases-2014) has about 30 different indicators in one document. Nonetheless, there do seem to be just a handful of dimensions to the labels. So, the goal is to define each dimension as a property with known values. Hopefully the combinatorics will suffice to cover most common indicator types/lables, and the Spec has an extension mechanism for unforeseen indicator types.
 
 The follow dimensions are basic and easy to classify:
 - Subject

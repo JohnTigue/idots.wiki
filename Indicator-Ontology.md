@@ -65,10 +65,10 @@ The following observed indicators are more complex:
 **TODO** Can `otss_basic_reproductive_number` really change per interval? I guess it could if the pathogen evolves. Perhaps this is a property of something else, say the outbreak rather than a specific interval? Perhaps what should happen is that the ontology is a spec unto its own. Then OTSS uses it in two places: on individual intervals or on the outbreak's metadata
 
 ## Other data definitions needed
-Diseases need short formal names to be referred to by internally within the CSV & JSON, and optionally in the end-user UI.
-- [ ] Is there a standard naming schema where labels like `ZIKV` and `EBOV` are coming from? (3 letters and a `V`)? Is there a URI scheme?
+The Spec needs short formal names for diseases so as to refer to them internally within the CSV & JSON, and optionally in the end-user UI.
+- [ ] What standard naming schema are labels like `ZIKV` and `EBOV` are coming from? (Three letters and a `V`? Acronyms? Is there a URI scheme?)
 
 ## References
-- [CDC, EID journal, Author Resource Center, Scientific Nomenclature](http://wwwnc.cdc.gov/eid/page/scientific-nomenclature)
+- [Scientific Nomenclature](http://wwwnc.cdc.gov/eid/page/scientific-nomenclature) from CDC, EID journal, Author Resource Center
 - [The International Code of Virus Classification and Nomenclature
 February 2013](http://ictvonline.org/codeofvirusclassification_2012.asp)

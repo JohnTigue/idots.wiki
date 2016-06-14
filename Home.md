@@ -36,7 +36,7 @@ Nor is this project about fulfilling roles such as what [Oxford's SEEG](http://s
 
 These tools were initially developed during the 2014 Ebola Outbreak in West Africa. As such they are specifically designed to work in situations where connectivity to the Internet is limited or intermittent. This is actually **one of the features that differentiates this project from other excellent visualizations tools**, which usually require a connection to dynamic content Web servers (although that should improve over time). Additionally, this data and software can be transferred and run via, say, USB flash drives.
 
-The project has been mindfully designed with an eye for multiple use, that is there is nothing Ebola 2014 specific under the hood although that crisis is what engendered this effort. As such the software will be at the ready for the next outbreak which will happen within three or four year (according to folks who know about such things). Hopefully this will help accelerate the crisis response next time.
+The project has been mindfully designed with an eye for multiple uses, that is there is nothing Ebola 2014 specific baked into this, although that crisis is what engendered this effort. The next outbreak which will happen within three or four years, seemingly. [The pace of outbreaks is increasing over the years](https://www.linkedin.com/pulse/you-thought-ebola-zika-were-scaryjust-wait-rohde-sv-sm-mb-ascp-). Let's get the  data standards and free software stuff out of the way ahead of the next one.
 
 ### Users
 Potential users of **Outbreak Time Series Spec** include:

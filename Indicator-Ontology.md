@@ -3,6 +3,16 @@ This wiki page is about defining an ontology of outbreak indicators. Such an ont
 - cumulative suspected cases to date, in women
 - cumulative deaths, percentage of which are from the last 3 weeks
 
+## Table of Contents
+- Introduction
+- Target audience and author
+- Meta terminology: ontology versus schema
+- Goal
+- Indicators types
+- Other data definitions needed
+- References
+
+## Introduction
 So, the task this page is addressing is to map out and name well various topics embedded in such indicator names. For example, seemingly `confidence` is a dimension/property with values `suspected`, `probable`, and `confirmed`.
 Another property seems to be `deaths` versus `cases`. There are populations and sub-populations. Etc.
 
@@ -57,3 +67,8 @@ The following observed indicators are more complex:
 ## Other data definitions needed
 Diseases need short formal names to be referred to by internally within the CSV & JSON, and optionally in the end-user UI.
 - [ ] Is there a standard naming schema where labels like `ZIKV` and `EBOV` are coming from? (3 letters and a `V`)? Is there a URI scheme?
+
+## References
+- [CDC, EID journal, Author Resource Center, Scientific Nomenclature](http://wwwnc.cdc.gov/eid/page/scientific-nomenclature)
+- [The International Code of Virus Classification and Nomenclature
+February 2013](http://ictvonline.org/codeofvirusclassification_2012.asp)

@@ -1,4 +1,4 @@
-**Overview**
+**[[Overview|Home]]**
 - **[[Motivation]]**
 - **[[Goals]]**
 - **[[Terminology]]**
@@ -23,7 +23,7 @@
   - **[[Localization]]**
   - **[[Offline Mode]]**
   - **[[P2P]]**
-- **Deploying**
+- **[[Deploying]]**
   - **[[Deployment HOWTO]]**
   - **[[White Labeling]]**
 

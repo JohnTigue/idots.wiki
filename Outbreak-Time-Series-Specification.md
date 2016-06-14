@@ -71,9 +71,10 @@ Lines listings involve PII such as name or identification number. Line listings 
 ## Referenced standards<a name='#referenced-standards'></a>
 The following standards are used in this specification.
 - CSV
-  - [RFC 4180: Common Format and MIME Type for Comma-Separated Values (CSV) Files](http://tools.ietf.org/html/rfc4180)
   - [Model for Tabular Data and Metadata on the Web](https://www.w3.org/TR/2015/REC-tabular-data-model-20151217/)
   - [Metadata Vocabulary for Tabular Data](https://www.w3.org/TR/2015/REC-tabular-metadata-20151217/)
+  - [Tabular Data Package](http://dataprotocols.org/tabular-data-package/)
+  - [RFC 4180: Common Format and MIME Type for Comma-Separated Values (CSV) Files](http://tools.ietf.org/html/rfc4180)
 - JSON
   - [RFC 7158: The JavaScript Object Notation (JSON) Data Interchange Format](http://tools.ietf.org/html/rfc7158)
   - [RFC 4627: The application/json Media Type for JavaScript Object Notation (JSON)](http://www.ietf.org/rfc/rfc4627.txt)

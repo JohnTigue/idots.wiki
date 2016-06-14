@@ -43,7 +43,7 @@ In CSVW, having a schema of well defined indicators enables expressing assertion
 These can quickly get quite numerous in labels. For example, [the WHO's Ebola data](https://data.humdata.org/dataset/ebola-cases-2014) has about 30 different indicators in one document. Nonetheless, there do seem to be just a handful of dimensions to the labels. So, the goal is to define each dimension as a property with known values. Hopefully the combinatorics will suffice to cover most common indicator types/lables, and the Spec has an extension mechanism for unforeseen indicator types.
 
 The follow dimensions are basic and easy to classify:
-- Subject
+- Subject ("Subject" is a lame name. What is the formal name? I just don't know.)
   - cases
   - deaths
 - Confidence

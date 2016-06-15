@@ -28,23 +28,31 @@ The scope is purely digital: there is nothing physical or biological within scop
 
 The architecture of this "global epidemiological outbreak monitoring network" is Internet-style without the architectural weakness of a centralized authority. Such a network can continue to work in times of extreme crisis. A crisis might be solely one of trust; that should be accounted for. 
 
-If unfamiliar with software development tools, it might be surprising just how simple it would be to create a "global epidemiological outbreak monitoring network." It just boils down to Git (read: distributed version control technology), digital signatures, and a outbreak time series data standard based on CSV files. So, this project essentially is an exercise in creating as little new technology as possible ("Paging Dr. Christensen!"): just a well defined structure atop the CSV format, with the help of CSVW. That and some front-end visualization software (read: some HTML and JavaScript).
+If unfamiliar with software development tools, it might be surprising just how simple it would be to create a "global epidemiological outbreak monitoring network." It just boils down to Git (read: distributed version control technology), digital signatures, and a outbreak time series data standard based on CSV files. So, this project essentially is an exercise in creating as little new technology as possible ([[ala Clay Christensen|Innovation#innovators-dilemma]]): 
 
-Note that the scope of the project is intentionally limited to **population level information only**; out of scope are issues like contact tracing, the use of private phone data, or anything that involves "personally identifiable information" (PII), even if such information is anonymized. 
+1. Define a simple structure atop the CSV format, with the help of CSVW JSON. 
+2. Define a way to take a collection of those CSV and JSON files and package them up in, say, a ZIP file or an HTTP cache.
+3. Produce some Web software (read: HTML and JavaScript) that can read the above well defined, simple data structure.
 
-Nor is this project about fulfilling roles such as what [Oxford's SEEG](http://seeg.zoo.ox.ac.uk/who-cc-in-geospatial-disease-modelling) is becoming. SEEG closely collaborates with the WHO and has private agreements with multiple governments to centralize potentially sensitive information. Think of those a backend services; **Outbreak Time Series Spec** is very much an edge-of-network front end, Internet focused effort designed to work even when the is no connection to the global network.
+The above file packaging structure (item 2) amounts to simply having a file naming patterns, including directory names. A HTTP cache could be in a Web server or it could be in a client web-app's [Service Worker](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API) cache for when mobile devices are not connected to a wireless data network.
 
-These tools were initially developed during the 2014 Ebola Outbreak in West Africa. As such they are specifically designed to work in situations where connectivity to the Internet is limited or intermittent. This is actually **one of the features that differentiates this project from other excellent visualizations tools**, which usually require a connection to dynamic content Web servers (although that should improve over time). Additionally, this data and software can be transferred and run via, say, USB flash drives.
+### Scope: any infectious disease
+This project initially started during the 2014 Ebola Outbreak in West Africa. As such the data standard and software are specifically designed to work in situations where connectivity to the Internet is limited, intermittent, or nonexistent. This is actually **one of the features that differentiates this project from other excellent visualizations tools**, which usually require a connection to dynamic content Web servers (although that should improve over time). Additionally, this data and software can be transferred and run via, say, USB flash drives.
 
-The project has been mindfully designed with an eye for multiple uses, that is there is nothing Ebola 2014 specific baked into this, although that crisis is what engendered this effort. The next outbreak which will happen within three or four years, seemingly. [The pace of outbreaks is increasing over the years](https://www.linkedin.com/pulse/you-thought-ebola-zika-were-scaryjust-wait-rohde-sv-sm-mb-ascp-). Let's get the  data standards and free software stuff out of the way ahead of the next one.
+The project has been mindfully designed with an eye for multiple uses. Although the Ebola 2014 crisis is what engendered this project, there is nothing Ebola 2014 specific baked into this effort. The next outbreak will happen within three or four years, seemingly. [The pace of outbreaks is increasing over the years](https://www.linkedin.com/pulse/you-thought-ebola-zika-were-scaryjust-wait-rohde-sv-sm-mb-ascp-). Let's get the  Web data standards and free software stuff out of the way.
 
-### Users
+### Scope: users
 Potential users of **Outbreak Time Series Spec** include:
 - Researchers exchanging and/or distributing outbreak data.
 - [News organizations large and small](http://theconversation.com/a-tale-of-two-epidemics-media-reporting-on-ebola-34803)
 - Governments large and small
 - NGOs who need highly engaging tools with which to promote their causes
 - Local individuals: those special individuals on the ground in the heat of things who get things started all by their lonesome.
+
+### Scope: out of scope
+Note that the scope of the project is intentionally limited to **population level information only**; out of scope are issues like contact tracing, the use of private phone data, or anything that involves "personally identifiable information" (PII), even if such information is anonymized. 
+
+Nor is this project about fulfilling roles such as what Oxford's SEEG is working on with the [Malaria Atlas Project](http://seeg.zoo.ox.ac.uk/who-cc-in-geospatial-disease-modelling). SEEG closely collaborates with the WHO and has private agreements with multiple governments to centralize potentially sensitive information. That is more of a backend services going through official channels. The Outbreak Time Series Spec is very much an edge-of-network front end, Web focused effort designed to work even when the is no connection to the global network.
 
 ## Status <a name='status'></a>
 Omolumeter, the primary demo app, is at version 0.4.5 (published on 2016-05-05). It is live, using Ebola data, at http://omolumeter.com. It is mobile web-friendly. It is not yet packaged as a native app (via Cordova), nor does it yet qualify as a [PWA](https://pwa.rocks/). The next enhancement is to add geographical maps.

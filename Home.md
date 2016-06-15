@@ -8,19 +8,17 @@ The goal of this project is to enable **the expression of infectious disease out
 - [Status](#status)
 - [Further information](#further-information)
 
-
-
 ## Introduction<a name='introduction'></a>
 The core objective of this project is to make infectious disease outbreak data a first-class object type in the World Web Web (the Web). The "first-class" distinction implies data _in_ the Web, rather than simply _through_ the Web: data expressed via Web-native standards that work well both "on line" and "off line." 
 
 This project has two main deliverables:  
 
-1. A web-friendly, machine-readable data standard for infection disease outbreak time series, known as the Outbreak Time Series Specification
+1. A web-friendly, machine-readable data standard for infection disease outbreak time series, known as [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]]
 2. Open source software which visualizes such time series data
 
 To further the goal of expressing infectious disease outbreak data via Web-native standards, this project is producing Web software which visualizes outbreak data found on the web. The best example of that is the [[Omolumeter]], which is deployed live at http://omolumeter.com. The Outbreak Time Series Specification (the Spec) defines a data interchange format and the Omolumeter covers the case where data is exchanged from a static Web server to a separate web-app which visualizes the data.
 
-Additionally, a web site data service is maintained containing [a library of outbreak time series](https://github.com/JohnTigue/outbreak_time_series_data). The Outbreak Time Series Service API (the [[Outbreak API]])is freely usable by web-apps across the web. The data is also maintained in the [outbreak_time_series_data](https://github.com/JohnTigue/outbreak_time_series_data) git repository. The library contains curated/compiled data on various outbreaks. (Note: [git repository changes can be digitally signed](https://ariejan.net/2014/06/04/gpg-sign-your-git-commits/) by, say, governmental organizations, NGOs, etc.)
+Additionally, a web site data service is maintained containing [a library of outbreak time series](https://github.com/JohnTigue/outbreak_time_series_data). The Outbreak Time Series Service API (the [[Outbreak API]]) is freely usable by web-apps across the web. The data is also maintained in the [outbreak_time_series_data](https://github.com/JohnTigue/outbreak_time_series_data) git repository. The library contains curated/compiled data on various outbreaks. (Note: [git repository changes can be digitally signed](https://ariejan.net/2014/06/04/gpg-sign-your-git-commits/) by, say, governmental organizations, NGOs, etc.)
 
 The curate data is drawn from existing published data found on the web. That data is transformed (if necessary) to comply with the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]]. So, existing data from around the web is cached and cleaned up, with sources credited. Hopefully, eventually the original sources will eventually publish (and sign) their data in a fashion the complies with the Outbreak Time Series Specification.
 

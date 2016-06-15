@@ -56,8 +56,6 @@ Not all of the above indicators are guaranteed to be in an Outbreak Time Series 
 
 This simple information is sufficient for high level outbreak dashboards and similar visualization to be created. 
 
-*TODO*: what about, for e.g., "cases suspected per 1000" and "cases confirmed per 1000"? The "per 1000" is a different dimension of attribute typing, no?
-
 ## Scope <a name='scope'></a>
 The following sections describe what is in scope and what is out of scope of this specification. 
 ### In scope

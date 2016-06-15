@@ -42,6 +42,20 @@ In CSVW, having a schema of well defined indicators enables expressing assertion
 
   - [Disease Ontology 2015 update: an expanded and updated database of human diseases for linking biomedical knowledge through disease data)](http://nar.oxfordjournals.org/content/early/2014/10/27/nar.gku1011.full.pdf?keytype=ref&ijkey=Ul8AlMyerFSf0rP)
 
+- [Augmenting Spatio-Textual Search With an Infectious Disease Ontology](https://www.cs.umd.edu/~hjs/pubs/IIMAS-lieberman-2008.pdf)
+>For our application, we used a disease ontology,
+a database of infectious diseases and associated metadata.
+An important challenge that we address in our system is the
+automatic integration of ontology information with document
+content. For our system, we adapted the ontology used by The
+Institute for Genomic Research (TIGR) as part of their Gemina
+project (http://gemina.tigr.org). This ontology is
+ordered in a hierarchical manner with diseases arranged in
+order of increasing specificity of disease descriptions. The
+ontology provides standardized disease names, as well as
+commonly-used synonyms for the disease as used in medical
+literature.
+
 ## Indicators types
 
    The follow dimenions are basic and easy to classify:

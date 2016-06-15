@@ -9,6 +9,8 @@ The Outbreak Time Series Specification is licensed under The Apache License, Ver
 ## Status
 Currently (as of 2016-06-15) this document is going through a major rewrite. v0.0.1 had CSV, JSON, and XML as equivalent serializations. v0.1.0, which is what the current rewrite is heading towards, has [CSVW](https://www.w3.org/2013/csvw/wiki/Main_Page) as the core primary serialization. CSVW is CSV plus a bit of metadata in JSON. The CSVW spec has mechanisms for algorithmically generating JSON and XML(RDF). The abstract model defined herein is not changed between v0.0.1 and v0.1.0.
 
+Additionally, the vocabulary of well-known indicators is being factored out to a separate specification, which is being tracked on the [[Indicator Ontology]] page.
+
 For further overview information, see [[Outbreak Time Series Specification Overview]].
 
 ## Table of Contents

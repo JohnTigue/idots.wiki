@@ -1,0 +1,1 @@
+Outbreak API is simple the Swagger definition of an URL tree. Everything thing is read-only GET. The URL tree is an library of outbreak time series. It simply defines in Swagger the same structure of interlinked files as found in the core Outbreak Time Series Specification, with the constraint that all linked data files are the same URL tree.  

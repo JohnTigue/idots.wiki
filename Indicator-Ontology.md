@@ -29,8 +29,20 @@ Documents conformant to the Spec contain data typed by the schema. The Spec uses
 
 In CSVW, having a schema of well defined indicators enables expressing assertions such as "column 7 of that CSV contains the same information as that other CSV." The Spec is written such that the set of indicators is not fix; there is an extension mechanism for indicators not defined in this ontology. In this way, the goal is to create a standard that can be easily used across the web on multiple web sites for the exchange of outbreak data.
 
+## Potentially relevant privious art
+- [Global Health Observatory metadata](http://apps.who.int/gho/data/node.metadata)
+  - [Disease Cause Codelist](http://apps.who.int/gho/data/node.metadata.DISEASECAUSE?lang=en)
+  - [Indicator Categories Codelist](http://apps.who.int/gho/data/node.metadata.GHOCAT?lang=en)
+    - INFECT: Infectious Diseases
+    - INFECTTBL: Infectious diseases table  
+- http://www.violinet.org/vaccineontology/
+- [DOIDs](http://disease-ontology.org/about/)
+  - [Disease Ontology: a backbone for disease semantic integration](http://nar.oxfordjournals.org/content/40/D1/D940.full.pdf?keytype=ref&ijkey=oOOVAj4zMzRpayq)
+  - [Disease Ontology 2015 update: an expanded and updated database of human diseases for linking biomedical knowledge through disease data)](http://nar.oxfordjournals.org/content/early/2014/10/27/nar.gku1011.full.pdf?keytype=ref&ijkey=Ul8AlMyerFSf0rP)
+
 ## Indicators types
-The follow dimenions are basic and easy to classify:
+
+   The follow dimenions are basic and easy to classify:
 - Subject
   - cases
   - deaths

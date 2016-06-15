@@ -11,7 +11,7 @@ The goal of this project is to enable **the expression of infectious disease out
 
 
 ## Introduction<a name='introduction'></a>
-The core objective of this project is to make infectious disease outbreak data a first-class object type in Web. The "first-class" distinction implies data _in_ the Web, rather than simply _through_ the Web: data expressed via Web-native standards, that also works "off line." This project has two main deliverables:  
+The core objective of this project is to make infectious disease outbreak data a first-class object type in the World Web Web (the Web). The "first-class" distinction implies data _in_ the Web, rather than simply _through_ the Web: data expressed via Web-native standards that work well both "on line" and "off line." This project has two main deliverables:  
 
 1. A web-friendly, machine-readable data standard for infection disease outbreak time series, known as the Outbreak Time Series Specification
 2. Open source software which visualizes such time series data

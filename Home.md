@@ -1,6 +1,6 @@
-The goal of this project is to enable **the expression of infectious disease outbreak data in a Web-native, machine readable fashion.**  For further elaboration of the project goals, see [[Goals]].
+This is the start page of the wiki for the **Outbreak Time Series Project** which is archived in this git repository. 
 
-This is the start page of the wiki for the **Outbreak Time Series** project, which is housed in this git repository. 
+The goal of this project is to enable **the expression of infectious disease outbreak data in a Web-native, machine readable fashion.**  For further elaboration of the project goals, see [[Goals]].
 
 ## Table of Contents
 - [Introduction](#introduction)
@@ -11,7 +11,7 @@ This is the start page of the wiki for the **Outbreak Time Series** project, whi
 
 
 ## Introduction<a name='introduction'></a>
-The core objective of this project is to make outbreak data a first-class object type in Web. The "first-class" distinction implies data _in_ the Web, rather than simply _through_ the Web: data expressed via Web-native standards, that also works "off line." This project has two main deliverables:  
+The core objective of this project is to make infectious disease outbreak data a first-class object type in Web. The "first-class" distinction implies data _in_ the Web, rather than simply _through_ the Web: data expressed via Web-native standards, that also works "off line." This project has two main deliverables:  
 
 1. A web-friendly, machine-readable data standard for infection disease outbreak time series, known as the Outbreak Time Series Specification
 2. Open source software which visualizes such time series data

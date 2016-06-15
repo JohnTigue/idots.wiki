@@ -1,4 +1,5 @@
-This is an informal introduction to [[Outbreak Time Series Specification]], which in this document will be referred as "The Spec". This is probably **the** wiki page to start with in order to quickly comprehend the Spec's scope. The Spec was intentionally designed to be small and simple, so there is not that much to cover. All the concepts are rather intuitive.
+This is an informal introduction to [[Outbreak Time Series Specification]], which in this document is referred as "The Spec". This is probably the best wiki page to start with in order to quickly understand what value the Spec provides. This is a minimally technical introduction to a technical data standard. On the other hand, the Spec was intentionally designed to be small in focus and simple to implement (read: just a standardize way to mark-up CSV files which contain information about an infection disease outbreak, specifically the time series of deaths and cases), so there is not that much to cover. All the concepts are rather intuitive.
+
 
 # Table of contents
 - [Introduction](#introduction)

@@ -86,3 +86,7 @@ outbreaks: []
 ### The core data schema must work in many data store types
 The data should be able to be easily stored in spreadsheets, SQL, NOSQL, and big data clusters, depending on the size of the data. (The sort of data the Spec address is not "big data" so this is not a very important requirement.)
 
+
+### Example tabular data on the web that should be mappable
+- [Influenza Laboratory Surveillance Information, Latest Week](http://gamapserver.who.int/gareports/Default.aspx?ReportNo=2)
+  - Data source: FluNet ( www.who.int/flunet ), Global Influenza Surveillance and Response System (GISRS)

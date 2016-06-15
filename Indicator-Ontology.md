@@ -1,18 +1,8 @@
-This wiki page is about defining an ontology of outbreak indicators. Such an ontology is a deliverable of this Outbreak Time Series project. Examples of indicators include:
-- all deaths in the last 7 days
-- cumulative suspected cases to date, in women
-- cumulative deaths, percentage of which are from the last 3 weeks
+This wiki page is about defining an ontology of outbreak indicators. Such an ontology is a deliverable of this Outbreak Time Series project. Examples of the kind of indicators the ontology should address include:
+- "All deaths in the last 7 days"
+- "Cumulative suspected cases to date, in women"
+- "Cumulative deaths, percentage of which are from the last 3 weeks"
 
-## Table of Contents
-- Introduction
-- Target audience and author
-- Meta terminology: ontology versus schema
-- Goal
-- Indicators types
-- Other data definitions needed
-- References
-
-## Introduction
 So, the task this page is addressing is to map out and name well various topics embedded in such indicator names. For example, seemingly `confidence` is a dimension/property with values `suspected`, `probable`, and `confirmed`.
 Another property seems to be `deaths` versus `cases`. There are populations and sub-populations. Etc.
 
@@ -40,10 +30,8 @@ Documents conformant to the Spec contain data typed by the schema. The Spec uses
 In CSVW, having a schema of well defined indicators enables expressing assertions such as "column 7 of that CSV contains the same information as that other CSV." The Spec is written such that the set of indicators is not fix; there is an extension mechanism for indicators not defined in this ontology. In this way, the goal is to create a standard that can be easily used across the web on multiple web sites for the exchange of outbreak data.
 
 ## Indicators types
-These can quickly get quite numerous in labels. For example, [the WHO's Ebola data](https://data.humdata.org/dataset/ebola-cases-2014) has about 30 different indicators in one document. Nonetheless, there do seem to be just a handful of dimensions to the labels. So, the goal is to define each dimension as a property with known values. Hopefully the combinatorics will suffice to cover most common indicator types/lables, and the Spec has an extension mechanism for unforeseen indicator types.
-
-The follow dimensions are basic and easy to classify:
-- Subject ("Subject" is a lame name. What is the formal name? I just don't know.)
+The follow dimenions are basic and easy to classify:
+- Subject
   - cases
   - deaths
 - Confidence
@@ -67,10 +55,5 @@ The following observed indicators are more complex:
 **TODO** Can `otss_basic_reproductive_number` really change per interval? I guess it could if the pathogen evolves. Perhaps this is a property of something else, say the outbreak rather than a specific interval? Perhaps what should happen is that the ontology is a spec unto its own. Then OTSS uses it in two places: on individual intervals or on the outbreak's metadata
 
 ## Other data definitions needed
-The Spec needs short formal names for diseases so as to refer to them internally within the CSV & JSON, and optionally in the end-user UI.
-- [ ] What standard naming schema are labels like `ZIKV` and `EBOV` are coming from? (Three letters and a `V`? Acronyms? Is there a URI scheme?)
-
-## References
-- [Scientific Nomenclature](http://wwwnc.cdc.gov/eid/page/scientific-nomenclature) from CDC, EID journal, Author Resource Center
-- [The International Code of Virus Classification and Nomenclature
-February 2013](http://ictvonline.org/codeofvirusclassification_2012.asp)
+Diseases need short formal names to be referred to by internally within the CSV & JSON, and optionally in the end-user UI.
+- [ ] Is there a standard naming schema where labels like `ZIKV` and `EBOV` are coming from? (3 letters and a `V`)? Is there a URI scheme?

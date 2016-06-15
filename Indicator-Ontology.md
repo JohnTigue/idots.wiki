@@ -78,7 +78,8 @@ The following observed indicators are more complex:
   - this is the combo of a subject and attribute; has details
     - count, percentage, cfr (is CFR it's own dimension?)
 - "cumulative deaths, of which % from last 3 weeks
-- otss_basic_reproductive_number 
+- What about, for e.g., "cases suspected per 1000" and "cases confirmed per 1000"? The "per 1000" is a different dimension of attribute typing, no?
+- `otss_basic_reproductive_number`
 
 **TODO** Can `otss_basic_reproductive_number` really change per interval? I guess it could if the pathogen evolves. Perhaps this is a property of something else, say the outbreak rather than a specific interval? Perhaps what should happen is that the ontology is a spec unto its own. Then OTSS uses it in two places: on individual intervals or on the outbreak's metadata
 

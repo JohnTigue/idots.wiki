@@ -13,10 +13,10 @@ This is the start page of the wiki for the **Outbreak Time Series** project, whi
 ## Introduction<a name='introduction'></a>
 This project has two main deliverables:  
 
-1. A web-friendly, machine-readable data standard for infection disease outbreak time lines
+1. A web-friendly, machine-readable data standard (the Spec) for infection disease outbreak time series
 2. Open source software which visualizes such time line data
 
-To further the goal, this project is producing web software which visualizes outbreak data found on the web. The best example of that is the [[Omolumeter]], which is deployed live at http://omolumeter.com.
+To further the goal, this project is producing web software which visualizes outbreak data found on the web. The best example of that is the [[Omolumeter]], which is deployed live at http://omolumeter.com. The Spec defines a data interchange format and the Omolumeter covers the case where data is exchanged from a static Web server to a separate web-app which visualizes the data.
 
 Additionally, a web site data service is maintained containing [a library of outbreak time series](https://github.com/JohnTigue/outbreak_time_series_data). The Outbreak Time Series Service API is freely usable by web-apps across the web. The data is also maintained in the [outbreak_time_series_data](https://github.com/JohnTigue/outbreak_time_series_data) git repository. The library contains curated/compiled data on various outbreaks. (Note: [git repository changes can be digitally signed](https://ariejan.net/2014/06/04/gpg-sign-your-git-commits/) by, say, governmental organizations, NGOs, etc.)
 

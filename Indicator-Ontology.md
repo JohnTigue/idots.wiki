@@ -38,6 +38,8 @@ In CSVW, having a schema of well defined indicators enables expressing assertion
 - http://www.violinet.org/vaccineontology/
 - [DOIDs](http://disease-ontology.org/about/)
   - [Disease Ontology: a backbone for disease semantic integration](http://nar.oxfordjournals.org/content/40/D1/D940.full.pdf?keytype=ref&ijkey=oOOVAj4zMzRpayq)
+    - "user may retrieve metadata for a specific DO term by making use of our REST metadata API by constructing a HTTP request in the following format: http://www.disease-ontology.org/api/metadata/<DOID>"
+
   - [Disease Ontology 2015 update: an expanded and updated database of human diseases for linking biomedical knowledge through disease data)](http://nar.oxfordjournals.org/content/early/2014/10/27/nar.gku1011.full.pdf?keytype=ref&ijkey=Ul8AlMyerFSf0rP)
 
 ## Indicators types

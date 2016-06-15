@@ -1,4 +1,4 @@
-The goal of this project is to make infectious disease **outbreak data a first-class object-type in a web-native, machine readable fashion.**  For further elaboration of the project goals, see [[Goals]].
+The goal of this project is to enable **the expression of infectious disease outbreak data in a Web-native, machine readable fashion.**  For further elaboration of the project goals, see [[Goals]].
 
 This is the start page of the wiki for the **Outbreak Time Series** project, which is housed in this git repository. 
 
@@ -11,14 +11,14 @@ This is the start page of the wiki for the **Outbreak Time Series** project, whi
 
 
 ## Introduction<a name='introduction'></a>
-This project has two main deliverables:  
+The core objective of this project is to make outbreak data a first-class object type in Web. The "first-class" distinction implies data _in_ the Web, rather than simply _through_ the Web: data expressed via Web-native standards, that also works "off line." This project has two main deliverables:  
 
 1. A web-friendly, machine-readable data standard for infection disease outbreak time series, known as the Outbreak Time Series Specification
 2. Open source software which visualizes such time series data
 
-To further the goal of expressing infectious disease outbreak data via Web-native standards, this project is producing web software which visualizes outbreak data found on the web. The best example of that is the [[Omolumeter]], which is deployed live at http://omolumeter.com. The Outbreak Time Series Specification (the Spec) defines a data interchange format and the Omolumeter covers the case where data is exchanged from a static Web server to a separate web-app which visualizes the data.
+To further the goal of expressing infectious disease outbreak data via Web-native standards, this project is producing Web software which visualizes outbreak data found on the web. The best example of that is the [[Omolumeter]], which is deployed live at http://omolumeter.com. The Outbreak Time Series Specification (the Spec) defines a data interchange format and the Omolumeter covers the case where data is exchanged from a static Web server to a separate web-app which visualizes the data.
 
-Additionally, a web site data service is maintained containing [a library of outbreak time series](https://github.com/JohnTigue/outbreak_time_series_data). The Outbreak Time Series Service API is freely usable by web-apps across the web. The data is also maintained in the [outbreak_time_series_data](https://github.com/JohnTigue/outbreak_time_series_data) git repository. The library contains curated/compiled data on various outbreaks. (Note: [git repository changes can be digitally signed](https://ariejan.net/2014/06/04/gpg-sign-your-git-commits/) by, say, governmental organizations, NGOs, etc.)
+Additionally, a web site data service is maintained containing [a library of outbreak time series](https://github.com/JohnTigue/outbreak_time_series_data). The Outbreak Time Series Service API (the [[Outbreak API]])is freely usable by web-apps across the web. The data is also maintained in the [outbreak_time_series_data](https://github.com/JohnTigue/outbreak_time_series_data) git repository. The library contains curated/compiled data on various outbreaks. (Note: [git repository changes can be digitally signed](https://ariejan.net/2014/06/04/gpg-sign-your-git-commits/) by, say, governmental organizations, NGOs, etc.)
 
 The curate data is drawn from existing published data found on the web. That data is transformed (if necessary) to comply with the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]]. So, existing data from around the web is cached and cleaned up, with sources credited. Hopefully, eventually the original sources will eventually publish (and sign) their data in a fashion the complies with the Outbreak Time Series Specification.
 
@@ -47,13 +47,13 @@ Potential users of **Outbreak Time Series Spec** include:
 - Local individuals: those special individuals on the ground in the heat of things who get things started all by their lonesome.
 
 ## Status <a name='status'></a>
-Omolumeter, the primary demo app, is at version 0.4.5 (published on 2016-05-05). It is live, using Ebola data, at http://omolumeter.com. It is mobile web-friendly. It is not yet packaged as a native app (via Cordova), nor does it yet qualify as a [PWA](https://pwa.rocks/).
+Omolumeter, the primary demo app, is at version 0.4.5 (published on 2016-05-05). It is live, using Ebola data, at http://omolumeter.com. It is mobile web-friendly. It is not yet packaged as a native app (via Cordova), nor does it yet qualify as a [PWA](https://pwa.rocks/). The next enhancement is to add geographical maps.
 
-Currently (as of 2016-06-11), the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]] is going through a major rewrite from the first "version." Essentially, it was realized that the core serialization format should be based on [CSVW](https://www.w3.org/2013/csvw/wiki/Main_Page). As this is happening the spec is being tested to see if it can handle data on multiple outbreaks from multiple CSV data sources.
+Currently (as of 2016-06-11), the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]] is going through a major rewrite from v0.0.1 to v0.1.0. Essentially, it was realized that the core serialization format should be based on [CSVW](https://www.w3.org/2013/csvw/wiki/Main_Page). As this is happening the spec is being tested to see if it can handle data on multiple outbreaks from multiple CSV data sources.
 
 Most specifically, an effort is underway to define an [[Indicator Ontology]] so the machine readable encodings can be generated for terms such as the following: "all deaths in the last 7 days," or "cumulative suspected cases to date, in children." The Spec needs a vocabulary of domain objects, the domain being infectious disease monitoring.
 
-The [outbreak_time_series_data](https://github.com/JohnTigue/outbreak_time_series_data) git repository is only trivially populated. Once "v2" of the Spec is further along, that would be the appropriate time to populate that repository.
+The [outbreak_time_series_data](https://github.com/JohnTigue/outbreak_time_series_data) git repository is only trivially populated. Once v0.1.0 of the Spec is further along, that would be the appropriate time to populate that repository.
 
 ## Further information
 A good non-technical summary of how this project started and its status in December 2014 is the [[AODG Report 1 from John Tigue]].

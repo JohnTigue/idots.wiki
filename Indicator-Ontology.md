@@ -82,7 +82,8 @@ The following observed indicators are more complex:
 
 **TODO** Can `otss_basic_reproductive_number` really change per interval? I guess it could if the pathogen evolves. Perhaps this is a property of something else, say the outbreak rather than a specific interval? Perhaps what should happen is that the ontology is a spec unto its own. Then OTSS uses it in two places: on individual intervals or on the outbreak's metadata
 
-## Other data definitions needed
+## Related definitions needed by the Spec
 Diseases need short formal names to be referred to by internally within the CSV & JSON, and optionally in the end-user UI.
 - [ ] Is there a standard naming schema where labels like `ZIKV` and `EBOV` are coming from? (3 letters and a `V`)? Is there a URI scheme? 
   - DOID's seem awfully promising. "DOID:1234"
+- What about labels like "MERS-CoV" what coding is that?

@@ -51,7 +51,7 @@ Omolumeter, the primary demo app, is at version 0.4.5 (published on 2016-05-05).
 
 Currently (as of 2016-06-11), the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]] is going through a major rewrite from the first "version." Essentially, it was realized that the core serialization format should be based on [CSVW](https://www.w3.org/2013/csvw/wiki/Main_Page). As this is happening the spec is being tested to see if it can handle data on multiple outbreaks from multiple CSV data sources.
 
-Most specifically, an effort is underway to define an [[Indicator Ontology]] so the machine readable mark up can be generated for terms like the following: "all deaths in the last 7 days," or "cumulative suspected cases to date, in children."
+Most specifically, an effort is underway to define an [[Indicator Ontology]] so the machine readable encodings can be generated for terms such as the following: "all deaths in the last 7 days," or "cumulative suspected cases to date, in children." The Spec needs a vocabulary of domain objects, the domain being infectious disease monitoring.
 
 The [outbreak_time_series_data](https://github.com/JohnTigue/outbreak_time_series_data) git repository is only trivially populated. Once "v2" of the Spec is further along, that would be the appropriate time to populate that repository.
 

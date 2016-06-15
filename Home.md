@@ -23,18 +23,25 @@ Additionally, a RESTful Web data service is maintained containing [a library of 
 The curate data is drawn from existing published data found on the web. That data is transformed (if necessary) to comply with the [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]]. Transformation way well not be needed as the Spec is designed to be able to map and link to existing CSV data on the Web, data which may well not have been generated with knowledge of the Spec. So, existing data from around the web is cached and cleaned up, with sources credited. Hopefully, the original sources will eventually publish (and sign) their data in a fashion the complies with the Outbreak Time Series Specification.
 
 ## Scope<a name='scope'></a>
-Together the visualization tools and the data spec can be deployed over non-exotic Web and Internet infrastructure technologies in order to create a "global epidemiological outbreak monitoring network".
-The scope is purely digital: there is nothing physical or biological within scope. This is only about data collection, collation, and distribution as enabled by data standards for outbreak data, and software which works with that standard.
+Together the visualization tools and the data spec can be deployed over non-exotic Web and Internet infrastructure technologies in order to create what could be labeled "a global infectious disease outbreak monitoring network," if one were feeling hyperbolic.
 
-The architecture of this "global epidemiological outbreak monitoring network" is Internet-style without the architectural weakness of a centralized authority. Such a network can continue to work in times of extreme crisis. A crisis might be solely one of trust; that should be accounted for. 
+The scope of this project is purely digital: there is nothing physical or biological within scope. This is only about data collection, collation, and distribution as enabled by data standards for outbreak data, and software which works with that standard.
 
-If unfamiliar with software development tools, it might be surprising just how simple it would be to create a "global epidemiological outbreak monitoring network." It just boils down to Git (read: distributed version control technology), digital signatures, and a outbreak time series data standard based on CSV files. So, this project essentially is an exercise in creating as little new technology as possible ([[ala Clay Christensen|Innovation#innovators-dilemma]]): 
+The architecture of the monitoring network referred to is Internet-style, without the architectural weakness of a centralized authority. Such a network can continue to function in times of crisis. A crisis might be solely one of trust. This project addresses that use case: anyone could publish to the network, while optionally signing the data.
 
-1. Define a simple structure atop the CSV format, with the help of CSVW JSON. 
+In other words, realizing "a global infectious disease outbreak monitoring network" could be boiled down to surprising little novel technology. The novel parts are just a Web data standard and some software to work with data compliant with the standard. The rest of the components of the solution are simply reused existing off-the-shelf free and open technologies. Those components include:
+- Git (read: distributed version control technology)
+- digital signatures
+- Existing disease ontologies
+- Various Web standards: CSVW, packaging and naming standards, etc.
+
+This project aims to create as little new technology as required ([[ala Clay Christensen|Innovation#innovators-dilemma]]): 
+
+1. Define a simple outbreak time series data model atop the CSV format, with the help of CSVW JSON. 
 2. Define a way to take a collection of those CSV and JSON files and package them up in, say, a ZIP file or an HTTP cache.
 3. Produce some Web software (read: HTML and JavaScript) that can read the above well defined, simple data structure.
 
-The above file packaging structure (item 2) amounts to simply having a file naming patterns, including directory names. A HTTP cache could be in a Web server or it could be in a client web-app's [Service Worker](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API) cache for when mobile devices are not connected to a wireless data network.
+The above file packaging structure (item 2) amounts to simply having naming patterns for files and directory names. A HTTP cache could be in a Web server or it could be in a client web-app's [Service Worker](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API) cache for when mobile devices are not connected to a wireless data network.
 
 ### Scope: any infectious disease
 This project initially started during the 2014 Ebola Outbreak in West Africa. As such the data standard and software are specifically designed to work in situations where connectivity to the Internet is limited, intermittent, or nonexistent. This is actually **one of the features that differentiates this project from other excellent visualizations tools**, which usually require a connection to dynamic content Web servers (although that should improve over time). Additionally, this data and software can be transferred and run via, say, USB flash drives.

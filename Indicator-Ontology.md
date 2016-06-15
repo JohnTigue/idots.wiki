@@ -70,4 +70,5 @@ The following observed indicators are more complex:
 
 ## Other data definitions needed
 Diseases need short formal names to be referred to by internally within the CSV & JSON, and optionally in the end-user UI.
-- [ ] Is there a standard naming schema where labels like `ZIKV` and `EBOV` are coming from? (3 letters and a `V`)? Is there a URI scheme?
+- [ ] Is there a standard naming schema where labels like `ZIKV` and `EBOV` are coming from? (3 letters and a `V`)? Is there a URI scheme? 
+  - DOID's seem awfully promising. "DOID:1234"

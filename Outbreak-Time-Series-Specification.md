@@ -1,6 +1,10 @@
 Outbreak Time Series Specification describes a model for epidemiological outbreak data. The core of the specification is a simple three-level abstract model describing the What, Where, When, and Who of an outbreak. The abstract model is mapped to specific serializations in JSON, CSV, and XML. The abstract model enables a one-to-one mapping between the JSON, CSV, and XML serializations.
 
-The model is intentionally designed to not include any [personally identifiable information (PII)](http://en.wikipedia.org/wiki/Personally_identifiable_information) about individuals; only populations are described.
+The model is intentionally designed to not include any [personally identifiable information (PII)](http://en.wikipedia.org/wiki/Personally_identifiable_information) about individuals; only populations are described. Of course, perversely, populations of size one could be defined; nonetheless, this specification is not designed for such use cases.
+
+The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in [RFC 2119](http://www.ietf.org/rfc/rfc2119.txt).
+
+The Outbreak Time Series Specification is licensed under The Apache License, Version 2.0.
 
 For further overview information, see [[Outbreak Time Series Specification Overview]].
 

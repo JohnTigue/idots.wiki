@@ -1,5 +1,6 @@
-This is an informal introduction to [[Outbreak Time Series Specification]], which in this document is referred as "The Spec". This is probably the best wiki page to start with in order to quickly understand what value the Spec provides. This is a minimally technical introduction to a technical data standard. On the other hand, the Spec was intentionally designed to be small in focus and simple to implement (read: just a standardize way to mark-up CSV files which contain information about an infection disease outbreak, specifically the time series of deaths and cases), so there is not that much to cover. All the concepts are rather intuitive.
+This is an informal introduction to [[Outbreak Time Series Specification]], which in this document is referred as "The Spec". This is probably the best wiki page to start with in order to quickly understand what the Spec covers and the value the Spec provides. 
 
+This is a minimally technical introduction to a technical data standard. On the other hand, the Spec was intentionally designed to be small in focus and simple to implement; it is essentially just a standardize way to mark-up CSV files which contain information about an infection disease outbreak time series of deaths and case etc.). As such, there is not too much to cover, especially if intentionally not diving into the technical nitty-gritty. All the concepts are rather intuitive.
 
 # Table of contents
 - [Introduction](#introduction)
@@ -12,6 +13,9 @@ This is an informal introduction to [[Outbreak Time Series Specification]], whic
 - [CSV](#csv)
 
 ## Introduction <a name='introduction'></a>
+The briefest, most informal description of what the Spec provides might be:
+> An Outbreak Time Series is an infectious disease's microblog: "Today I killed 100 in Nottatown; I also caused 1500 cases. Over in Whereastan, I killed..." But instead of the disease speaking, the Spec enables discussing the same activity but as observed by possibly multiple sources. Infectious diseases don't know how to microblog, but someone(s) should write that down anyway, digitally in a way that is easy to share and compare.
+
 The core information of an outbreak time series is the table of disease metric recordings over time i.e. one simple table. One might wonder if such a simple thing even needs a standardization. Nonetheless, with just a bit more structured and well-defined "metadata" (as provided by the Spec) then the task can be automated thereby enabling the automatic exchange of infectious disease time series information. 
 
 It is simple enough for a single person to receive data about an infectious disease and quickly do ["ETL"](https://en.wikipedia.org/wiki/Extract,_transform,_load). Usually that info would come as a CSV or a spreadsheet.  

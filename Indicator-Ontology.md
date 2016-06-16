@@ -22,9 +22,11 @@ There is no official standards body which is defining this specification. This i
 ## Meta terminology: ontology versus schema
 This ontology is an abstract concept design for consumption by human minds; the ontology provides common understanding between humans. The Spec is designed for consumption by machines. The ontology is to be encoded in the Spec as a schema. 
 
-For more background on the distinction made here between ontology and schema, see [Ontologies and Database Schema: What’s the Difference?](https://www.semanticscholar.org/paper/Ontology-and-database-schema-What-s-the-difference-Uschold/b44fa4592b69183c1965d0075dea1a3bc58dfbfe/pdf). Simply take "database schema" in those slides to mean CSVW schema. The goal of this project is to make outbreak data a first class object type in a web-native, machine readable fashion.
+For more background on the distinction made here between ontology and schema, see [Ontologies and Database Schema: What’s the Difference?](https://www.semanticscholar.org/paper/Ontology-and-database-schema-What-s-the-difference-Uschold/b44fa4592b69183c1965d0075dea1a3bc58dfbfe/pdf). Simply take "database schema" in those slides to mean CSVW schema. 
 
 ## Goal
+The goal of this project is to make outbreak time series data become first class objects of the Web, encoded in a machine readable fashion based on the Web's native data standards such as JSON and CSVW. The specific task of this page is to build a data type for identities of infectious disease outbreak indicators such as `cases_confirmed`, `deaths_suspected`, `deaths_probable`, etc.
+
 In programmer terminology when information is enters or exits a running programs, the thing exchanged is called a serialization. A serialization is often called a document, for example "Outbreak Time Series conformant documents." A serialization may be the contents of a file on a file system, or it may be the payload of an HTTP message sent over the web.
  
 Documents conformant to the Spec contain data typed by the schema. The Spec uses [CSVW](https://www.w3.org/2013/csvw/wiki/Main_Page) for the schema. Serialized, this is a small-ish JSON file. The main data of an outbreak time series is a CSV file. So, the ontology defined here is simple a way of saying something like "column 3 of that CSV contains cumulative suspected cases to date." 

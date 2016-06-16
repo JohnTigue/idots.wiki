@@ -56,18 +56,29 @@ ontology provides standardized disease names, as well as
 commonly-used synonyms for the disease as used in medical
 literature.
 
-## Indicators types
+## Early work from the Spec
+v0.0.1 of the Spec was pre-defining the following:
+- `otss_cases_all`
+- `otss_cases_probable`
+- `otss_cases_suspected`
+- `otss_cases_confirmed`
+- `otss_deaths_all`
+- `otss_deaths_probable`
+- `otss_deaths_suspected`
+- `otss_deaths_confirmed`
+- `otss_basic_reproductive_number` 
 
-   The follow dimenions are basic and easy to classify:
+## Indicators: types and attribute dimensions
+The follow dimensions are basic and easy to classify:
 - Subject
   - cases
   - deaths
-- Confidence
+- Veracity
   - suspected
   - probable
   - confirmed
-  - **TODO** discarded... that's not a confidence descriptor so what is it? 
-  - all (which is a reall lame label for a level of confidence
+  - discarded **TODO** Is this one actually an value of another dimension? 
+  - all (lame label, and what does it even mean?)
 - Lag, temporal offset
   - [ ] notice how these define repeated structures just at different delays
   - now (default

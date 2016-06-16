@@ -15,6 +15,8 @@ The target audience for this document is epidemiology domain experts who would l
 
 The original author of this document is John Tigue; hopefully others will contribute. I (John Tigue) am not an expert in the epidemiology field so please feel free to provide feedback which differs radically from is presented here. (Heck, I don't even know if "indicators" is the right term.) I am simply a programmer with standards body experience who saw a place where he could contribute by driving the definition of a spec and building software (visualization, translators, validators, etc.) that works with the spec.
 
+Any existing definitional standards should be used. For example, the [Disease Ontology](http://disease-ontology.org/) is being used. Is there some already worked out ontology for indicators? That should be used. Please speak up if you know of any thing. Maybe even a good text book?
+
 There is no official standards body which is defining this specification. This is a completely informal process at this time. If this project proves valuable, the end definition of success would be to transfer the work to a standards body. At that time John Tigue simply becomes the spec editor and reference implementation coder. The reference implementation is called [[Omolumeter]]. 
 
 ## Meta terminology: ontology versus schema

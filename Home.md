@@ -1,4 +1,4 @@
-This is the start page of the wiki for the **Outbreak Time Series Project** which is archived in this git repository. 
+This is the start page of the wiki for the **Outbreak Time Series Specification Project**, the artifacts of which are archived in this git repository. 
 
 The goal of this project is to enable the expression of **infectious disease outbreak time series data in a Web-native, machine readable fashion.**  The intent is to make outbreak time series data become first class objects of the Web, via encodings based on the Web's native data standards such as JSON and CSVW. In other words, the goal is to **define a Web-friendly data interchange mechanism for outbreak time series based on CSV files.** For further elaboration of the project goals, see [[Goals]].
 

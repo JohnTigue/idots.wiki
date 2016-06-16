@@ -66,6 +66,7 @@ literature.
   - suspected
   - probable
   - confirmed
+  - **TODO** discarded... that's not a confidence descriptor so what is it? 
   - all (which is a reall lame label for a level of confidence
 - Lag, temporal offset
   - [ ] notice how these define repeated structures just at different delays

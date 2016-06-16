@@ -69,6 +69,10 @@ v0.0.1 of the Spec was pre-defining the following:
 - `otss_basic_reproductive_number` 
 
 ## Indicators: types and attribute dimensions
+As seen in the above list, even a small set of indicator names shows some internal structure that should be teased out. One dimension seems to be [cases, deaths] and another dimension seems to have values [probable, suspected, confirmed]. Is the latter the same dimension that has values "all" and "discarded" or is there another dimension at play? Etc. What dimensions need to be modeled in the indicator ontological?
+
+These indicators can add up quickly. One [WHO CSV file on Ebola 2014](https://github.com/JohnTigue/outbreak_time_series_data/blob/master/disease/disease_by_infectious_agent/viral_infectious_disease/Ebola_hemorrhagic_fever/who.by_county.2016_03_20.csv) had about thirty indicators.
+
 The follow dimensions are basic and easy to classify:
 - Subject
   - cases

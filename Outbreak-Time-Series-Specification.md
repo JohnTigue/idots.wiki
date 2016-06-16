@@ -1,4 +1,6 @@
-The Outbreak Time Series Specification (the Spec) describes a model for epidemiological outbreak data. The core of the specification is a simple three-level abstract model describing the What, Where, When, and Who of an outbreak. The Spec defines a serialization of the abstract model to CSV and JSON compliant to the W3C's CSV for the Web Recommendation (CSVW). The CSVW serialization can be further translated to pure JSON and/or XML serializations.
+The Outbreak Time Series Specification (the Spec) describes a model for infectious disease outbreak time series data. The core of the specification is a simple three-level abstract model describing the What, Where, When, and Who of an outbreak time series. The Spec is designed to works well with existing Web infrastructure and standards.
+
+The Spec defines a serialization of the abstract model to CSV and JSON, compliant with the W3C's CSV for the Web Recommendations ([CSVW](https://www.w3.org/2013/csvw/wiki/Main_Page)). The CSVW serialization can be further translated to pure JSON and/or XML serializations.
 
 The model is intentionally designed to not include any [personally identifiable information (PII)](http://en.wikipedia.org/wiki/Personally_identifiable_information) about individuals; only populations are described. Of course, perversely, populations of size one could be defined; nonetheless, this specification is not designed for such use cases.
 

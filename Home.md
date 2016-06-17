@@ -9,11 +9,11 @@ The goal of this project is to enable the expression of **infectious disease out
 - [Further information](#further-information)
 
 ## Introduction<a name='introduction'></a>
-The core objective of this project is to make infectious disease outbreak data a first-class object type in the World Web Web (the Web). The "first-class" distinction implies data _in_ the Web, rather than simply _through_ the Web: data expressed via Web-native standards that work well both "on line" and "off line." 
+The core objective of this project is to make infectious disease outbreak data a first-class object type in the World Wide Web (the Web). The "first-class" distinction implies data _in_ the Web, rather than simply _through_ the Web: data expressed via Web-native standards that work well both "on line" and "off line." 
 
 This project has two main deliverables:  
 
-1. A web-friendly, machine-readable data standard for infection disease outbreak time series, known as [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]]
+1. A web-friendly, machine-readable data standard for infectious disease outbreak time series, known as [[Outbreak Time Series Specification|Outbreak Time Series Specification Overview]]
 2. Open source software which visualizes such time series data
 
 To further the goal of expressing infectious disease outbreak data via Web-native standards, this project is producing Web software which visualizes outbreak data found on the web. The best example of that is the [[Omolumeter]], which is deployed live at http://omolumeter.com. The Outbreak Time Series Specification (the Spec) defines a data interchange format and the Omolumeter covers the case where data is exchanged from a static Web server to a separate web-app which visualizes the data.

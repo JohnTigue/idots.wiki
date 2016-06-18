@@ -2,7 +2,7 @@ This is an informal introduction to [[Outbreak Time Series Specification]], whic
 
 This is a minimally technical introduction to a technical data standard. On the other hand, the Spec was intentionally designed to be small in focus and simple to implement; it is essentially just a standardize way to mark-up CSV files which contain information about an infection disease outbreak time series of deaths and case etc.). As such, there is not too much to cover, especially if intentionally not diving into the technical nitty-gritty. All the concepts are rather intuitive.
 
-# Table of contents
+## Table of contents
 - [Introduction](#introduction)
 - [Mental model](#mental_model)
 - [Examples of tools that can use The Spec](#enabled-tools)
@@ -10,7 +10,9 @@ This is a minimally technical introduction to a technical data standard. On the 
   - [Bulls-eye plots](#bulls_eye_plots)
 - [Quick API overview](#quick_api_overview)
   - [Populations](#populations)
-- [CSV](#csv)
+- [Other related standards](#other_standards)
+  - [CSV](#csv)
+  - [HXL](#hxl)
 
 ## Introduction <a name='introduction'></a>
 The briefest, most informal description of what the Spec provides might be:
@@ -188,11 +190,16 @@ attributes: {}
 - `deaths_confirmed`
 - `basic_reproductive_number` (which, of course, will usually not be an integer)
 
-## CSV <a name='csv'></a>
+## Other related standards](#other_standards)
+### CSV <a name='csv'/>
 As [Rob Baker(@rrbaker)](https://twitter.com/rrbaker) at USAID [tweeted](https://twitter.com/rrbaker/status/530760280448704512):
 >A main takeaway from #iccmnyc: stop building closed off, complex shit. Help an org turn their Excel files into APIs.
 
-Although this tutorial has used JSON as the format with which to introduce the concepts of the Outbreak Time Series Specification, CSV and XML serializations are also described in The Spec. The CSV case is important because of the above quote from Rob Baker. If you are coming to this project from a Web dev perspective, it may be surprising just how much the humanitarian community works in spreadsheets. So, to service their modus operandi CSV exported from spreadsheets has to be supported as an format of this Spec. See the HXL docs for just [how important it is to have CVS in the mix](http://hxlstandard.org/questions/approach/). Note the [attitude of HXL](http://hxlstandard.org/standard/tagging/):
+Although this tutorial has used JSON as the format with which to introduce the concepts of the Outbreak Time Series Specification, CSV and XML serializations are also described in The Spec. The CSV case is important because of the above quote from Rob Baker. 
+
+If you are coming to this project from a Web dev perspective, it may be surprising just how much the humanitarian community works in spreadsheets, and that's it. Things like JSON are simply alien to the vast majority of the humanitarian community. Therefore to service interoperably with their modus operandi CSV, exported from spreadsheets has to be supported as an format of this Spec. CSVW is the way to do that. 
+
+See the HXL docs for just [how important it is to have CVS in the mix](http://hxlstandard.org/questions/approach/). Note the [attitude of HXL](http://hxlstandard.org/standard/tagging/):
 >HXL is designed for exchanging tabular-style data within the humanitarian community. Our primary audience is information-management specialists who are familiar with spreadsheets or relational databases; our second audience is computer programmers and database specialists looking to consume data produced by those information-management specialists.
 
 Gotta go to where the users are if this innovation is to diffuse. Also from the previously linked document:
@@ -230,12 +237,15 @@ D3.js has CSV reading capability built-in.
 
 (Caitlin Rivers' CSV)[https://github.com/cmrivers/ebola/blob/master/country_timeseries.csv] has column names like `Date`, `Day`, `Cases_Guinea`, `Deaths_Guinea`, ... and it goes on for each country. Note `Cases_UnitedStates` doesn't look like any standard.
 
-Here's Megginson using #HXL with exactly the tags I want:  
-http://demo.hxlstandard.org/data/rowca-gin-adm2/2014-11-11+04%3A14%3A43.241623/data
-- #adm1	#adm1_id
-- #adm2	#adm2_id
 
-Johnson and Capelo are using #HXL in [the treatment centers spreadsheet](https://docs.google.com/spreadsheets/d/1iR-JFC3CUykIHfw88Plvfoukvww6AZaf-EYYrOn_KYw/edit#gid=1656685143)
+### HXL <a name='hxl'/>
+[HXL](http://hxlstandard.org/) is a recent standard. HXL essentially creates a second header row in CVS, the cells of which contain data typing hashtags. HXL has value. The Spec does not directly use HXL. HXL is embedding the metadata in the CSV, while CSVW takes an approach where metadata for the CSV table is external to the CSV file.
+
+Nonetheless, HXLs vocabulary is useful. For example, [a demo HXL-ified CSV](http://demo.hxlstandard.org/data/rowca-gin-adm2/2014-11-11+04%3A14%3A43.241623/data) uses ISO3 Country Codes and denotes that fact with HXL hashtags:
+- `#adm1`, `#adm1_id`
+- `#adm2`, `#adm2_id`
+
+For another example, [HDX's Ebola treatment centers spreadsheet](https://docs.google.com/spreadsheets/d/1iR-JFC3CUykIHfw88Plvfoukvww6AZaf-EYYrOn_KYw/edit#gid=1656685143) uses multiple HXL hashtags that are relevant to the Sped:
 - #status	
 - #loc_id	
 - #country	
@@ -255,4 +265,4 @@ Johnson and Capelo are using #HXL in [the treatment centers spreadsheet](https:/
 - #x_verified	
 - #people_num
 
-An HXL demo: http://demo.hxlstandard.org/data/sbtf-lbr-health/map?tag=loc&org=sc-uk
+So, the HXL vocabular may well be reused in the Spec

@@ -105,6 +105,6 @@ The following observed indicators are more complex:
 
 ## Related definitions needed by the Spec
 Diseases need short formal names to be referred to by internally within the CSV & JSON, and optionally in the end-user UI.
-- [ ] Is there a standard naming schema where labels like `ZIKV` and `EBOV` are coming from? (3 letters and a `V`)? Is there a URI scheme? 
+- [ ] Is there a standard naming schema where labels like `ZIKV` and `EBOV` are coming from? (3 letters and a `V`? Not seemingly limited to 3+V, e.g. `CHIKV`)? Is there a URI scheme? 
   - DOID's seem awfully promising. "DOID:1234"
 - What about labels like "MERS-CoV" what coding is that?

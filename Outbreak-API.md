@@ -2,6 +2,12 @@ The Outbreak API is simply a RESTful API expression of the same information that
 
 The Outbreak API is defined by a [Swagger](http://swagger.io/) definition file. (Swagger is now more formally known as [The OpenAPI Specification](https://github.com/OAI/OpenAPI-Specification).)
 
+## Data subsetter 
+The core task of the OTS Spec is to model a library of DOTS. This Outbreak API also adds the constraint that the library should all be physically located in a single URL tree (read: on one web server, or in a ZIP file). 
+
+Even a single CSV file can be large though. A web-app accessing IDOTS data may be interested in only a small subset of the data in a CSV files. As such this API includes mechanism for specifying CSV subsets, which enables faster transfer of the data over the network, and reduces parse time. This is similar to the [HXL Proxy](https://proxy.hxlstandard.org/data/source) (which is supposedly [open source](https://medium.com/@Simon_B_Johnson/how-hxl-is-being-used-at-the-british-red-cross-281c0b632df6#.8fvue49go). These APIs will still return OTS Spec compliant data (JSON & CSV Resources). Subsets are defined in the API Requests using the data model as defined in the OTS Spec.
+
+## Physical URL tree
 The Outbreak API Swagger file describes the structure of an URL tree. All endpoints are read-only HTTP GET. The URL tree is a library of Outbreak Time Series. The API simply defines, in Swagger, the same logical structure of interlinked files as found in the core Outbreak Time Series Specification, with the constraint that all linked data files are physically within the same URL tree. In this way it defines a directory structure whereby a library of Outbreak Time Series documents can be packaged as, say, a ZIP file.
 
 The structure of the Outbreak API's URL tree mirrors the [Disease Ontology](http://disease-ontology.org/) tree. Some examples:

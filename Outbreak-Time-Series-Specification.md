@@ -1,4 +1,4 @@
-The Outbreak Time Series Specification (the Spec) defines a data model for infectious disease outbreak time series. The core of the specification is a simple three-level abstract model describing the Who, What, Where, and When of outbreak time series.
+The Outbreak Time Series Specification (the Spec) defines a data model, or infoset, for infectious disease outbreak time series. The core of the specification is a simple three-level abstract model describing the Who, What, Where, and When of outbreak time series.
 
 The Spec is designed to works well with existing Web infrastructure and standards, as well as common existing outbreak time series publishing techniques, which essentially amounts to CSV files marked up without a semantic standard for interoperability.
 

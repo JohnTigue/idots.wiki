@@ -30,7 +30,7 @@ Since the main envisioned use case for The Spec is the definition of APIs for We
 
 Making a distinction between The Spec and an API might seem unnecessary but The Spec has other uses besides only Web service RESTful APIs. For example, the XML schema can be used to namespace the abstract model into an Atom feed. Nonetheless, for this document the distinction between The Spec and an API is not necessary and the two will be used interchangeably.
 
-The [[Outbreak Time Series Specification]] describes an abstract model for epidemiological outbreak data. The model is mapped to 3 serializations: CSV, JSON, and XML. 
+The [[Outbreak Time Series Specification]] describes an abstract model for epidemiological outbreak data. The model is mapped to 3 serializations: CSV, JSON, and XML. CSVW includes the concept of [Transformation Definitions](https://www.w3.org/TR/2015/REC-tabular-metadata-20151217/#dfn-transformation-definition) by which the Spec's infoset can be mapped to arbitrary formats.
 
 The Spec has been design to enable conformance with minimal effort on the part of adoptors. The lowest level is arguably simply a CSV file with certain columns formatted as described in The Spec. There are also higher levels of conformance, such as say an Atom feeds with The Spec's model XML namespaced in. 
 

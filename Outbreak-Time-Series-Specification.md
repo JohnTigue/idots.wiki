@@ -157,12 +157,14 @@ http://www.dhss.delaware.gov/dph/epi/principles.html:
 #### `intervals` <a name='intervals'></a>
 `intervals` is a property of `time_series`. **Array? Object? What is best for multiple languages?**
 
-### Locations<a name='locations'></a>
+### Location<a name='locations'></a>
 Location information can be specified in two ways: by name or by coordinates.
 - By geospatial coordinates [longitude, latitude] e.g. `[-122.3239,47.5987]`  
 - By name
   - [ISO 3166](http://en.wikipedia.org/wiki/ISO_3166) specifically ISO 3166-1 numeric-3 and ISO 3166-2.
   - [ISO 3166]((http://en.wikipedia.org/wiki/ISO_3166-2)) country subdivision codes
+
+[**Note:** [HDX is calling these PCodes or p-codes](https://medium.com/@Simon_B_Johnson/how-hxl-is-being-used-at-the-british-red-cross-281c0b632df6#)]
 
 If both a name and coordinates are provided, the coordinates MUST be used over any point derived from the name. For example, if the name is an ADM2 code that code's geo-centroid MUST not be used over the explicitly provided coordinates.
 

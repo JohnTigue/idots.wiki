@@ -2,6 +2,8 @@ The Outbreak API is simply a RESTful API expression of the same information that
 
 The Outbreak API is defined by a [Swagger](http://swagger.io/) definition file. (Swagger is now more formally known as [The OpenAPI Specification](https://github.com/OAI/OpenAPI-Specification).)
 
+[**TODO:** This [Tabular Data Package](http://dataprotocols.org/tabular-data-package/) seems extremely relevant.]
+
 ## Data subsetter 
 The core task of the OTS Spec is to model a library of DOTS. This Outbreak API also adds the constraint that the library should all be physically located in a single URL tree (read: on one web server, or in a ZIP file). 
 

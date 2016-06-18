@@ -239,7 +239,7 @@ D3.js has CSV reading capability built-in.
 
 
 ### HXL <a name='hxl'/>
-[HXL](http://hxlstandard.org/) is a recent standard. HXL essentially creates a second header row in CVS, the cells of which contain data typing hashtags. HXL has value. The Spec does not directly use HXL. HXL is embedding the metadata in the CSV, while CSVW takes an approach where metadata for the CSV table is external to the CSV file.
+[Humanitarian Exchange Language (HXL)](http://hxlstandard.org/) is a recent standard. HXL essentially creates a second header row in CVS, the cells of which contain data typing hashtags. HXL has value. The Spec does not directly use HXL. HXL is embedding the metadata in the CSV, while CSVW takes an approach where metadata for the CSV table is external to the CSV file.
 
 Nonetheless, HXLs vocabulary is useful. For example, [a demo HXL-ified CSV](http://demo.hxlstandard.org/data/rowca-gin-adm2/2014-11-11+04%3A14%3A43.241623/data) uses ISO3 Country Codes and denotes that fact with HXL hashtags:
 - `#adm1`, `#adm1_id`

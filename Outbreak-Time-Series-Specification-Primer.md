@@ -1,6 +1,8 @@
 This is an informal introduction to [[Outbreak Time Series Specification]], which in this document is referred as "The Spec". This is probably the best wiki page to start with in order to quickly understand what the Spec covers and the value the Spec provides. 
 
-This is a minimally technical introduction to a technical data standard. On the other hand, the Spec was intentionally designed to be small in focus and simple to implement; it is essentially just a standardize way to mark-up CSV files which contain information about an infection disease outbreak time series of deaths and case etc.). As such, there is not too much to cover, especially if intentionally not diving into the technical nitty-gritty. All the concepts are rather intuitive.
+This is a minimally technical introduction to a technical data standard. On the other hand, the Spec was intentionally designed to be small in focus and simple to implement. As such, there is not too much to cover, especially if intentionally not diving into the technical nitty-gritty. All the concepts introduced are rather intuitive.
+
+**The Spec defines a standardizes way to mark-up CSV files which contain information about an infectious disease outbreak time series.** In the Spec, the phrase "Infectious Disease Outbreak Time Series" is abbreviated via the acronym IDOTS. In epidemiological terminology an IDOTS is the core information in ["case count data."](https://maimunamajumder.wordpress.com/2016/06/05/ddd-zika-in-colombia/) The Spec is the core deliverable of the IDOTS Project. 
 
 ## Table of contents
 - [Introduction](#introduction)

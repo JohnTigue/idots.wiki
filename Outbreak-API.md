@@ -1,6 +1,8 @@
+[**TODO:** "Outbreak API" is cute and all but it's more like a "Outbreak Time Series Library API" or IDOTS Library API.]
+
 The Outbreak API is simply a RESTful API expression of the same information that the [[Outbreak Time Series Specification]] defines, with the addition of a naming convention for files and directories (or formally, HTTP Resources and Collections) such that a collection of Outbreak Time Series can be packaged into, say, a ZIP file.
 
-The Outbreak API is defined by a [Swagger](http://swagger.io/) definition file. (Swagger is now more formally known as [The OpenAPI Specification](https://github.com/OAI/OpenAPI-Specification).)
+The Outbreak API is defined by a [Swagger definition file in the outbreak_time_series_data repo](https://github.com/JohnTigue/outbreak_time_series_data/blob/master/api/swagger/swagger.yaml). (Swagger is now more formally known as [The OpenAPI Specification](https://github.com/OAI/OpenAPI-Specification).)
 
 [**TODO:** This [Tabular Data Package](http://dataprotocols.org/tabular-data-package/) seems extremely relevant, but may well be superseded by CSVW.]
 

@@ -43,13 +43,15 @@ The Spec has been design to enable conformance with minimal effort on the part o
 In order to simplify, this tutorial will initially focus on only the JSON serialization. For the purposes of discussion the simplest cases will be introduces first. 
 
 ## Diffusion of Innovation<a name='#DoI'></a>
-[Diffusion of Innovation](https://en.wikipedia.org/wiki/Diffusion_of_innovations) describes characteristics of an innovation which are relevant to whether the innovation will be adopted by a community. The characteristics are as follows.
+[Diffusion of Innovation](https://en.wikipedia.org/wiki/Diffusion_of_innovations) describes characteristics of an innovation which are relevant to whether the innovation will be adopted throughout a social system. The characteristics are as follows.
 - relative advantage (efficiencies relative to current tools or procedures)
 - compatibility with the pre-existing system
 - complexity or difficulty to learn
 - trialability or testability
 - potential for reinvention (using the tool for initially unintended purposes)
 - observed effects
+
+In the context of the IDOTS Project, the social system is the publishers and consumers of CSV encoded IDOTS data on the Web.
 
 The IDOTS project has been designed to score high on these attributes. For example, early work on the spec was by people coming from a Web developer background; as such, JSON was the natural format and early work on the Spec was JSON centric. It turned out that the humanitarian community had more CSV centric mindset. Therefore the Spec was modified to use CSV as its core. (CSVW does involve some JSON but humanitarian end users can ignore that part.)
 

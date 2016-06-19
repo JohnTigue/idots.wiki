@@ -4,6 +4,9 @@ This is a minimally technical introduction to a technical data standard. On the 
 
 **The Spec defines a standardizes way to mark-up CSV files which contain information about an infectious disease outbreak time series.** In the Spec, the phrase "Infectious Disease Outbreak Time Series" is abbreviated via the acronym IDOTS. In epidemiological terminology an IDOTS is the core information in ["case count data."](https://maimunamajumder.wordpress.com/2016/06/05/ddd-zika-in-colombia/) The Spec is the core deliverable of the IDOTS Project. 
 
+## Status of This Document
+Currently (as of 2016-06-19) this document is going through a major rewrite. v0.0.1 had CSV, JSON, and XML as equivalent serializations. v0.1.0, which is what the current rewrite is heading towards, has CSVW as the core primary serialization. Nonetheless, it still stands as the best introduction to the IDOTS Project's Outbreak Time Series Specification.
+
 ## Table of contents
 - [Introduction](#introduction)
 - [Diffusion of Innovation](#DoI)

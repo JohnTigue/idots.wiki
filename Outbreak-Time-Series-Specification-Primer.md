@@ -42,7 +42,7 @@ The Spec has been design to enable conformance with minimal effort on the part o
 
 In order to simplify, this tutorial will initially focus on only the JSON serialization. For the purposes of discussion the simplest cases will be introduces first. 
 
-## Diffusion of Innovation<a name='#DoI'></a>
+## Diffusion of Innovation<a name='DoI'></a>
 [Diffusion of Innovation](https://en.wikipedia.org/wiki/Diffusion_of_innovations) describes characteristics of an innovation which are relevant to whether the innovation will be adopted throughout a social system. The characteristics are as follows.
 - relative advantage (efficiencies relative to current tools or procedures)
 - compatibility with the pre-existing system

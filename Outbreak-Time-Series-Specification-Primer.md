@@ -6,7 +6,8 @@ This is a minimally technical introduction to a technical data standard. On the 
 
 ## Table of contents
 - [Introduction](#introduction)
-- [Mental model](#mental_model)
+- [Diffusion of Innovation](#DoI)
+- [Data model](#mental_model)
 - [Examples of tools that can use The Spec](#enabled-tools)
   - [Predictive modeling](#predictive-modeling)
   - [Bulls-eye plots](#bulls_eye_plots)
@@ -38,7 +39,20 @@ The Spec has been design to enable conformance with minimal effort on the part o
 
 In order to simplify, this tutorial will initially focus on only the JSON serialization. For the purposes of discussion the simplest cases will be introduces first. 
 
-## Mental model <a name='mental_model'></a>
+## Diffusion of Innovation<a name='#DoI'></a>
+[Diffusion of Innovation](https://en.wikipedia.org/wiki/Diffusion_of_innovations) describes characteristics of an innovation which are relevant to whether the innovation will be adopted by a community. The characteristics are as follows.
+- relative advantage (efficiencies relative to current tools or procedures)
+- compatibility with the pre-existing system
+- complexity or difficulty to learn
+- trialability or testability
+- potential for reinvention (using the tool for initially unintended purposes)
+- observed effects
+
+The IDOTS project has been designed to score high on these attributes. For example, early work on the spec was by people coming from a Web developer background; as such, JSON was the natural format and early work on the Spec was JSON centric. It turned out that the humanitarian community had more CSV centric mindset. Therefore the Spec was modified to use CSV as its core. (CSVW does involve some JSON but humanitarian end users can ignore that part.)
+
+Regarding the "compatibility with the pre-existing system" characteristic, the Spec can be used in a fashion such that many pre-existing IDOTS CSVs can – without any modification – be considered conformant with the Spec. 
+
+## Data model <a name='mental_model'></a>
 
 The Spec mainly describes the structure of data about a single outbreak. The Spec also additionally models the concept of collections of multiple OTSS compliant documents. Collections allow for the Spec to describe a library of multiple outbreak time series. For example, a collection of multiple outbreaks of Ebola, or a collection containing time series for both Ebola and Zika. This could also enable tools which compare multiple data sources describing the same outbreak. In CSVW this concept is realized via [table groups](https://www.w3.org/TR/2015/REC-tabular-data-model-20151217/#table-groups).
 

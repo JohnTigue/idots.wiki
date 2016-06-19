@@ -93,7 +93,8 @@ The following standards are used in this specification.
   - [The GeoJSON Format Specification](http://geojson.org/geojson-spec.html)
   - [ISO 3166: Country Codes](http://www.iso.org/iso/country_codes.htm) 
   - [RFC 5165: A Uniform Resource Name (URN) Namespace for the Open Geospatial Consortium (OGC)](https://tools.ietf.org/html/rfc5165), specifically for [OGC CRS URNs](http://www.opengeospatial.org/ogcna)
-- Misc
+- Miscellaneous
+  - [RFC 3339](http://xml2rfc.ietf.org/public/rfc/html/rfc3339.html#anchor14) (seemingly supersedes [W3C's Date and Times Note](https://www.w3.org/TR/NOTE-datetime) e.g. the "T" can be replaced with a space)
   - [RFC 2119: Key words for use in RFCs to Indicate Requirement Levels](https://www.ietf.org/rfc/rfc2119.txt)
   - [Humanitarian Exchange Language](http://hxlstandard.org/) and its [standard dictionary](http://hxlstandard.org/standard/dictionary/)  
   - [RFC 5141: A Uniform Resource Name (URN) Namespace for the International Organization for Standardization (ISO)](https://tools.ietf.org/html/rfc5141)

@@ -108,6 +108,7 @@ Diseases need short formal names to be referred to by internally within the CSV 
 - Textual disease name labels 
   - [ ] What is this standard naming schema which generates name labels?
     - e.g.s: `ZIKV`, `EBOV`, `CHIKV`, `MERS-CoV`
+    - what about ZIKV versus ZIKV disease (ZVD)? Which should be the label?
     - Is there a URI scheme? 
       - DOID's seem awfully promising. "DOID:1234"
 

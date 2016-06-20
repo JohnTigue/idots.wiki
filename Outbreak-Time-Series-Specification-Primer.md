@@ -74,7 +74,7 @@ TBD, but just CSVs (data) and JSON (metadata), the latter changes infrequently s
 
 ## Data model <a name='mental_model'></a>
 
-The Spec mainly describes the structure of data about a single outbreak. The Spec also additionally models the concept of collections of multiple OTSS compliant documents. Collections allow for the Spec to describe a library of multiple outbreak time series. For example, a collection of multiple outbreaks of Ebola, or a collection containing time series for both Ebola and Zika. This could also enable tools which compare multiple data sources describing the same outbreak. In CSVW this concept is realized via [table groups](https://www.w3.org/TR/2015/REC-tabular-data-model-20151217/#table-groups).
+The Spec mainly describes the structure of data about a single outbreak. The Spec also additionally models the concept of collections of multiple Spec-compliant documents. Collections allow for the Spec to describe a library of multiple outbreak time series. For example, a collection of multiple outbreaks of Ebola, or a collection containing time series for both Ebola and Zika. This could also enable tools which compare multiple data sources describing the same outbreak. In CSVW this concept is realized via [table groups](https://www.w3.org/TR/2015/REC-tabular-data-model-20151217/#table-groups).
 
 GeoJSON is, as the name implies, a JSON-based format for encoding geographical information. A simple GeoJSON file can be conformant to The Spec. The follow is an example GeoJSON file, hosted on GitHub.
  
@@ -139,7 +139,9 @@ The benefits of this design include:
 - Hopefully deployers visualizing data conformant to **The Spec** will be able to actually use existing GeoJSON code to actually create GeoJSON (stop motion) movie visualizations.
  
 ## Examples of tools that can use The Spec <a name='enabled-tools'></a>
-This section presents some use cases enabled by OutbreakTSS.
+This section presents some use cases enabled by the Spec.
+
+Note: a situation report is simply a IDOTS with only one single interval, which is normally the "latest" numbers. The value of the Spec for situation reports is in the metadata which indicates which (single row'ed) column of the CSV is which indicator and the datatyping thereof.
 
 ### Predictive modeling <a name='predictive-modeling'></a>
 [HealthMap has an ebola case count projector](http://healthmap.org/ebola/#projection) which uses R0 (a.k.a. `basic_reproductive_number`) as the input to a predictive algorithm, [An IDEA for Short Term Outbreak Projection: Nearcasting Using the Basic Reproduction Number](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0083622). OutbreakTSS could be used to generate this via some client-side JavaScript, thereby freeing this valuable information from servers which may not be reachable from the front lines.

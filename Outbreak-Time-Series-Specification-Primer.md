@@ -43,7 +43,9 @@ The Spec has been design to enable conformance with minimal effort on the part o
 In order to simplify, this tutorial will initially focus on only the JSON serialization. For the purposes of discussion the simplest cases will be introduces first. 
 
 ## Diffusion of Innovation<a name='DoI'></a>
-[Diffusion of Innovation](https://en.wikipedia.org/wiki/Diffusion_of_innovations) describes characteristics of an innovation which are relevant to whether the innovation will be adopted throughout a social system. The characteristics are as follows.
+[Diffusion of Innovation](https://en.wikipedia.org/wiki/Diffusion_of_innovations) describes characteristics of an innovation which are relevant to whether the innovation will be adopted throughout a social system. In the context of the IDOTS Project, the social system is the publishers and consumers of CSV encoded IDOTS data on the Web.
+
+The characteristics described by Diffusion of Innovation are as follows.
 - relative advantage (efficiencies relative to current tools or procedures)
 - compatibility with the pre-existing system
 - complexity or difficulty to learn
@@ -51,11 +53,24 @@ In order to simplify, this tutorial will initially focus on only the JSON serial
 - potential for reinvention (using the tool for initially unintended purposes)
 - observed effects
 
-In the context of the IDOTS Project, the social system is the publishers and consumers of CSV encoded IDOTS data on the Web.
-
+### Relative advantage
 The IDOTS project has been designed to score high on these attributes. For example, early work on the spec was by people coming from a Web developer background; as such, JSON was the natural format and early work on the Spec was JSON centric. It turned out that the humanitarian community had more of a CSV centric mindset. Therefore the Spec was modified to use CSV as its primary serialization format. (CSVW does involve some JSON but humanitarian end users can ignore that part.)
 
+Consider the historical context of global infectious disease surveillance as described in [The Components of Surveillance](https://wiki.ecdc.europa.eu/fem/w/wiki/the-components-of-surveillance.aspx):
+>In 1965, the Director General of the World Health Organization (WHO) established the epidemiological surveillance unit in WHO's Division of Communicable Diseases. In 1968, the 21st World Health Assembly affirmed the three main features of surveillance: a) the systematic collection of pertinent data, b) the orderly consolidation and evaluation of these data, and c) the prompt dissemination of results to those who need to know-particularly those in position to take action.
+
+The Spec makes it possible for the "consolidation and evaluation" to happen fully publicly on the Web. Any organization or person can publish data compliant with the Spec. Any collection (or sub-collection) of CSV files from across the Web can be be selected for "consolidation and evaluation." In other words, the Spec makes it possible to decentralized the "consolidation and evaluation" such that there is not single, central publishing authority.
+
+### Compatibility with the pre-existing system
 Regarding the "compatibility with the pre-existing system" characteristic, the Spec can be used in a fashion such that many pre-existing IDOTS CSVs can – without any modification – be considered conformant with the Spec. For example, many pre-existing IDOTS CSVs can remain unmodified from their current state and location while CSVW metadata (the `csv-metadata.json` files) can be published (optionally at a website different than the website at which the CSV files is hosted) that links to the pre-existing CSVs. In this case the 'csv-metadata.json` can be seen to map the pre-existing CSV to the Spec's data model.
+
+### Complexity or difficulty to learn
+TBD, but just CSVs (data) and JSON (metadata), the latter changes infrequently so for front-line users it will boil down to staying in CSVs and optionally running a validator (which consults the JSON).
+
+### Trialability or testability
+### Potential for reinvention (using the tool for initially unintended purposes)
+### Observed effects
+
 
 ## Data model <a name='mental_model'></a>
 

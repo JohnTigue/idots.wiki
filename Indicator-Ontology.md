@@ -33,7 +33,8 @@ Documents conformant to the Spec contain data typed by the schema. The Spec uses
 
 In CSVW, having a schema of well defined indicators enables expressing assertions such as "column 7 of that CSV contains the same information as that other CSV." The Spec is written such that the set of indicators is not fix; there is an extension mechanism for indicators not defined in this ontology. In this way, the goal is to create a standard that can be easily used across the web on multiple web sites for the exchange of outbreak data.
 
-## Potentially relevant privious art
+## Potentially relevant previous art
+- [WHO Indicator and Measurement Registry (IMR)](http://www.who.int/gho/indicator_registry/en/)
 - [Global Health Observatory metadata](http://apps.who.int/gho/data/node.metadata)
   - [Disease Cause Codelist](http://apps.who.int/gho/data/node.metadata.DISEASECAUSE?lang=en)
   - [Indicator Categories Codelist](http://apps.who.int/gho/data/node.metadata.GHOCAT?lang=en)

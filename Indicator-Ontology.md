@@ -1,10 +1,10 @@
-This wiki page is about defining an ontology of outbreak indicators. Such an ontology is a deliverable of this Outbreak Time Series project. Examples of the kind of indicators the ontology should address include:
+This wiki page is about defining an ontology of infectious disease outbreak indicators. Such an ontology is a deliverable of this Outbreak Time Series project. Examples of the kind of indicators the ontology should address include:
 - "All deaths in the last 7 days"
 - "Cumulative suspected cases to date, in women"
 - "Cumulative deaths, percentage of which are from the last 3 weeks"
 
 So, the task this page is addressing is to map out and name well various topics embedded in such indicator names. For example, seemingly `confidence` is a dimension/property with values `suspected`, `probable`, and `confirmed`.
-Another property seems to be `deaths` versus `cases`. There are populations and sub-populations. Etc.
+Another property seems to be `deaths` versus `cases`. There are populations and sub-populations. Etc. This ontology will be mapped to RDF and serialized as CSVW table annotations, see [CSVW Namespace Vocabulary Terms](https://www.w3.org/ns/csvw) for further information on where RDF and CSVW meet.
 
 This page is currently broken out from the Specs in order to provide easy focus on just the ontology during its development, without having to wade into formal specification language of a work in progress.
 

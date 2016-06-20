@@ -39,6 +39,9 @@ In CSVW, having a schema of well defined indicators enables expressing assertion
   - [Indicator Categories Codelist](http://apps.who.int/gho/data/node.metadata.GHOCAT?lang=en)
     - INFECT: Infectious Diseases
     - INFECTTBL: Infectious diseases table  
+- WHO
+  - [WHO Historical Collection: Disease classifications and nomenclature documents](http://www.who.int/library/collections/historical/en/index1.html)
+  - [The Institutional Repository for Information Sharing (IRIS)](http://www.who.int/library/en/)
 - http://www.violinet.org/vaccineontology/
 - [DOIDs](http://disease-ontology.org/about/)
   - [Disease Ontology: a backbone for disease semantic integration](http://nar.oxfordjournals.org/content/40/D1/D940.full.pdf?keytype=ref&ijkey=oOOVAj4zMzRpayq)

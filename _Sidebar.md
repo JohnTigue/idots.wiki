@@ -20,7 +20,7 @@
   - **[[Data Ingestion]]**
   - **[[Exporting Data|Exporting from Omolumeter]]**
   - **[[Internet and InterNOT]]**
-  - **[[Localization]]**
+  - **[[Internationalization]]**
   - **[[Offline Mode]]**
   - **[[P2P]]**
 - **[[Deploying]]**

@@ -15,6 +15,10 @@ The W3C has completed the work on [CSV on the Web](https://www.w3.org/standards/
 
 Hopefully, CSVW can be used to map existing infectious disease data on the web, some of which is CSV. CSVW can map those columns to the Outbreak Time Series Specification data model. 
  
+### Enable decentralized disease monitoring networks
+The Spec should define one of the basic data formats for a global, decentralized disease monitoring network. The Spec should enable network architecture along the lines of those discussed at the
+[Decentralized Web Summit: Locking the Web Open](http://www.decentralizedweb.net/0)
+
 ### Work with existing epidemiology tools
 For example, tools such as [GleamViz](http://www.gleamviz.org/) can already export outbreak time series to a set of CSV files. This spec should enable the repurposing of those CSV within web visualizations. From the GleamViz perspective, the `outbreak_time_series` web apps will provide a web UI player for epidemic simulations run in GleamViz (which is a desktop client, without any web UI).
 

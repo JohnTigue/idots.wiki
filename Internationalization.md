@@ -7,3 +7,5 @@ How is this handled in an extensible manner?
 |----|----|---|---|
 | women_pregant | pregnant women |  ? | mujeres embarazadas |
 
+Some Spanish:
+- https://twitter.com/HelenBranswell/status/746408918071402496

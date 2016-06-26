@@ -54,11 +54,11 @@ The project has been mindfully designed with an eye for multiple uses. Although 
 
 ### Scope: users
 Potential users of **Outbreak Time Series Spec** include:
-- Researchers exchanging and/or distributing outbreak data.
-- [News organizations large and small](http://theconversation.com/a-tale-of-two-epidemics-media-reporting-on-ebola-34803)
+- Researchers exchanging and/or distributing outbreak data
+- [News organizations large and small](http://theconversation.com/a-tale-of-two-epidemics-media-reporting-on-ebola-34803): provide free quality web software for [interactive journalism](https://www.amazon.com/Interactive-Journalism-Hackers-Data-Code/dp/0252081986/) on infectious disease outbreaks
 - Governments large and small
 - NGOs who need highly engaging tools with which to promote their causes
-- Local individuals: those special individuals on the ground in the heat of things who get things started all by their lonesome.
+- Local individuals: those special individuals in the heat of things who get things started all by their lonesome
 
 ### Scope: out of scope
 Note that the scope of the project is intentionally limited to **population level information only**; out of scope are issues like contact tracing, the use of private phone data, or anything that involves "personally identifiable information" (PII), even if such information is anonymized. 

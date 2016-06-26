@@ -3,6 +3,7 @@ This page is a collection of Zika outbreak visualizations found on the Web. All 
 Click on any image below to visit the original site where the visualization can be found.
 
 Zika
+- [#outbreak_viz](https://twitter.com/hashtag/outbreak_viz): a Twitter hashtag for outbreak visualizations, not specifically Zika related, but currently (mid-2016) many tweets tagged as such are about Zika
 - [PAHO's epicurve viz](http://ais.paho.org/phip/viz/ed_zika_epicurve.asp)
 - [Simon B. Johnson](http://simonbjohnson.github.io/zika-epi-curves/)
 

@@ -176,7 +176,7 @@ For reasons of localization, [ISO 3166-1 numeric](http://en.wikipedia.org/wiki/I
 ### Populations <a name='populations' ></a>
 **(The domain term may well be "indicators" but that's an HDX label, not from the epi community.)**
 
-Example sub-populations: `male`/`female`, `<10yo`/`10yo+`, `heath_care_workers`, etc. Clearly these names are values and there is a list of know values/tags to use.
+Example sub-populations: `male`/`female`, `<10yo`/`10yo+`, `health_care_workers` (["community healthcare workers" (CHW)](https://twitter.com/HarvardGH/status/748179201262559232), etc. Clearly these names are values and there is a list of know values/tags to use.
 
 There may only be one sub-population. Usually that would be `all` but that is not required to be the case.
 

@@ -114,6 +114,9 @@ Diseases need short formal names to be referred to by internally within the CSV 
   - [ ] What is this standard naming schema which generates name labels?
     - e.g.s: `ZIKV`, `EBOV`, `CHIKV`, `MERS-CoV`, `HCV`
     - what about ZIKV versus ZIKV disease (ZVD)? Which should be the label?
-    - Is there a URI scheme? 
-      - DOID's seem awfully promising. "DOID:1234"
+
+- URI scheme for diseases
+  - Is there a URI scheme? 
+  - http://disease-ontology.org/ is being used in IDOTS for [the physical structure of an IDOTS library](https://github.com/JohnTigue/outbreak_time_series/wiki/Outbreak-API#physical-url-tree)
+  - DOID's seem awfully promising as URI parameters, e.g.: "DOID:1234" which could be `/by_DOID/1234'
 

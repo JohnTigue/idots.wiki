@@ -112,7 +112,7 @@ The following observed indicators are more complex:
 Diseases need short formal names to be referred to by internally within the CSV & JSON, and optionally in the end-user UI.
 - Textual disease name labels 
   - [ ] What is this standard naming schema which generates name labels?
-    - e.g.s: `ZIKV`, `EBOV`, `CHIKV`, `MERS-CoV`, `HCV`
+    - e.g.s: `ZIKV`, `EBOV`, `CHIKV`, `MERS-CoV`, `HCV`, `IAV` (influenza A)
     - what about ZIKV versus ZIKV disease (ZVD)? Which should be the label?
 
 - URI scheme for diseases

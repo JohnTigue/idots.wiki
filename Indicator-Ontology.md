@@ -7,7 +7,7 @@ So, the task this page is addressing is to map out and name well various topics 
 Another property seems to be `deaths` versus `cases`. There are populations and sub-populations. Etc. This ontology will be mapped to RDF and serialized as CSVW table annotations, see [CSVW Namespace Vocabulary Terms](https://www.w3.org/ns/csvw) for further information on where RDF and CSVW meet.
 
 This page is currently broken out from the Specs in order to provide easy focus on just the ontology during its development, without having to wade into formal specification language of a work in progress.
-
+s
 The [[Outbreak Time Series Specification]] (the Spec) will use this ontology. This page may well get folded into the Spec. Alternatively, there is precedence in web standards to have "well known vocabularies" as separate specs, both of which get released simultaneous. The idea being that the core spec is designed to be extensible. Inevitably, there will be a need for indicators that are not covered in this "well known vocabulary" spec. So make the core extensible, and separately use those extension mechanism to inject a vocabulary of frequently seen indicators, as defined in this vocabulary spec for an ontology of common epidemiological indicators.
 
 ## Target audience and author
@@ -85,6 +85,7 @@ The follow dimensions are basic and easy to classify:
 - Subject
   - cases
   - deaths
+  - (Perhaps this is `outcome`: death, active, recovery, where cases = active+recovery but not deaths?)
 - Veracity
   - suspected
   - probable

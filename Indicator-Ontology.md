@@ -122,7 +122,7 @@ The following observed indicators are more complex:
 
 ### Dimension: source
 [CIDRAP](http://www.cidrap.umn.edu/news-perspective/2016/07/two-new-saudi-mers-cases-noted-experts-air-road-map):
->The source of his illness is primary, meaning he did not contract the virus from another person.
+>The source of his illness is primary, meaning he did not contract the virus from another person... The other patient is a 73-year-old woman from Najran in far southern Saudi Arabia who is hospitalized in critical condition. The MOH said she had indirect contact with camels.
 
 ## Related definitional needs of the Spec <a name='others'/>
 Diseases need short formal names to be referred to by internally within the CSV & JSON, and optionally in the end-user UI.

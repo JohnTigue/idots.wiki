@@ -3,14 +3,26 @@ This wiki page is about defining an ontology of infectious disease outbreak indi
 - "Cumulative suspected cases to date, in women"
 - "Cumulative deaths, percentage of which are from the last 3 weeks"
 
+## Table of Contents
+- [Introduction](#intro)
+- [Target audience and author](#targets)
+- [Meta terminology: ontology versus schema](#terminology)
+- [Goal](#goal)
+- [Potentially relevant previous art](#prior_art)
+- [Early work from the Spec](#early_spec)
+- [Indicators: types and attribute dimensions](#indicators)
+- [Related definitional needs of the Spec](#others)
+
+
+## Introduction <a name='intro'/>
 So, the task this page is addressing is to map out and name well various topics embedded in such indicator names. For example, seemingly `confidence` is a dimension/property with values `suspected`, `probable`, and `confirmed`.
 Another property seems to be `deaths` versus `cases`. There are populations and sub-populations. Etc. This ontology will be mapped to RDF and serialized as CSVW table annotations, see [CSVW Namespace Vocabulary Terms](https://www.w3.org/ns/csvw) for further information on where RDF and CSVW meet.
 
 This page is currently broken out from the Specs in order to provide easy focus on just the ontology during its development, without having to wade into formal specification language of a work in progress.
-s
+
 The [[Outbreak Time Series Specification]] (the Spec) will use this ontology. This page may well get folded into the Spec. Alternatively, there is precedence in web standards to have "well known vocabularies" as separate specs, both of which get released simultaneous. The idea being that the core spec is designed to be extensible. Inevitably, there will be a need for indicators that are not covered in this "well known vocabulary" spec. So make the core extensible, and separately use those extension mechanism to inject a vocabulary of frequently seen indicators, as defined in this vocabulary spec for an ontology of common epidemiological indicators.
 
-## Target audience and author
+## Target audience and author <a name='targets'/>
 The target audience for this document is epidemiology domain experts who would like to contribute to the discussion of this ontology. By separating this page from the Spec, such experts can quickly read this page and easily leave comments. If you are such a person, please just hit the edit button and type away in this wiki page. This page is under version control; any changes can be rolled back, so not to worry. If you do not have and do not want a (free) GitHub account you cannot edit this page. In that case feel free to email comment to [John Tigue (john@tigue.com)](mailto:john@tigue.com). 
 
 The original author of this document is John Tigue; hopefully others will contribute. I (John Tigue) am not an expert in the epidemiology field so please feel free to provide feedback which differs radically from is presented here. (Heck, I don't even know if "indicators" is the right term.) I am simply a programmer with standards body experience who saw a place where he could contribute by driving the definition of a spec and building software (visualization, translators, validators, etc.) that works with the spec.
@@ -19,12 +31,12 @@ Any existing definitional standards should be used. For example, the [Disease On
 
 There is no official standards body which is defining this specification. This is a completely informal process at this time. If this project proves valuable, the end definition of success would be to transfer the work to a standards body. At that time John Tigue simply becomes the spec editor and reference implementation coder. The reference implementation is called [[Omolumeter]]. 
 
-## Meta terminology: ontology versus schema
+## Meta terminology: ontology versus schema <a name='terminology' />
 This ontology is an abstract concept design for consumption by human minds; the ontology provides common understanding between humans. The Spec is designed for consumption by machines. The ontology is to be encoded in the Spec as a schema. 
 
 For more background on the distinction made here between ontology and schema, see [Ontologies and Database Schema: What’s the Difference?](https://www.semanticscholar.org/paper/Ontology-and-database-schema-What-s-the-difference-Uschold/b44fa4592b69183c1965d0075dea1a3bc58dfbfe/pdf). Simply take "database schema" in those slides to mean CSVW schema. 
 
-## Goal
+## Goal <a name='goal'/>
 The goal of this project is to make outbreak time series data become first class objects of the Web, encoded in a machine readable fashion based on the Web's native data standards such as JSON and CSVW. The specific task of this page is to build a data type for identities of infectious disease outbreak indicators such as `cases_confirmed`, `deaths_suspected`, `deaths_probable`, etc.
 
 In programmer terminology when information is enters or exits a running programs, the thing exchanged is called a serialization. A serialization is often called a document, for example "Outbreak Time Series conformant documents." A serialization may be the contents of a file on a file system, or it may be the payload of an HTTP message sent over the web.
@@ -33,7 +45,7 @@ Documents conformant to the Spec contain data typed by the schema. The Spec uses
 
 In CSVW, having a schema of well defined indicators enables expressing assertions such as "column 7 of that CSV contains the same information as that other CSV." The Spec is written such that the set of indicators is not fix; there is an extension mechanism for indicators not defined in this ontology. In this way, the goal is to create a standard that can be easily used across the web on multiple web sites for the exchange of outbreak data.
 
-## Potentially relevant previous art
+## Potentially relevant prior art <a name='prior_art'/>
 - [WHO Indicator and Measurement Registry (IMR)](http://www.who.int/gho/indicator_registry/en/)
 - [Global Health Observatory metadata](http://apps.who.int/gho/data/node.metadata)
   - [Disease Cause Codelist](http://apps.who.int/gho/data/node.metadata.DISEASECAUSE?lang=en)
@@ -64,7 +76,7 @@ ontology provides standardized disease names, as well as
 commonly-used synonyms for the disease as used in medical
 literature.
 
-## Early work from the Spec
+## Early work from the Spec <a name='early_spec' />
 v0.0.1 of the Spec was pre-defining the following:
 - `otss_cases_all`
 - `otss_cases_probable`
@@ -76,7 +88,7 @@ v0.0.1 of the Spec was pre-defining the following:
 - `otss_deaths_confirmed`
 - `otss_basic_reproductive_number` 
 
-## Indicators: types and attribute dimensions
+## Indicators: types and attribute dimensions <a name='indicators'/>
 As seen in the above list, even a small set of indicator names shows some internal structure that should be teased out. One dimension seems to be [cases, deaths] and another dimension seems to have values [probable, suspected, confirmed]. Is the latter the same dimension that has values "all" and "discarded" or is there another dimension at play? Etc. What dimensions need to be modeled in the indicator ontological?
 
 These indicators can add up quickly. One [WHO CSV file on Ebola 2014](https://github.com/JohnTigue/outbreak_time_series_data/blob/master/disease/disease_by_infectious_agent/viral_infectious_disease/Ebola_hemorrhagic_fever/who.by_county.2016_03_20.csv) had about thirty indicators.
@@ -108,7 +120,11 @@ The following observed indicators are more complex:
 
 **TODO** Can `otss_basic_reproductive_number` really change per interval? I guess it could if the pathogen evolves. Perhaps this is a property of something else, say the outbreak rather than a specific interval? Perhaps what should happen is that the ontology is a spec unto its own. Then OTSS uses it in two places: on individual intervals or on the outbreak's metadata
 
-## Related definitions needed by the Spec
+### Dimension: source
+[CIDRAP](http://www.cidrap.umn.edu/news-perspective/2016/07/two-new-saudi-mers-cases-noted-experts-air-road-map):
+>The source of his illness is primary, meaning he did not contract the virus from another person.
+
+## Related definitional needs of the Spec <a name='others'/>
 Diseases need short formal names to be referred to by internally within the CSV & JSON, and optionally in the end-user UI.
 - Textual disease name labels 
   - [ ] What is this standard naming schema which generates name labels?
@@ -119,4 +135,3 @@ Diseases need short formal names to be referred to by internally within the CSV 
   - Is there a URI scheme? 
   - http://disease-ontology.org/ is being used in IDOTS for [the physical structure of an IDOTS library](https://github.com/JohnTigue/outbreak_time_series/wiki/Outbreak-API#physical-url-tree)
   - DOID's seem awfully promising as URI parameters, e.g.: "DOID:1234" which could be `/by_DOID/1234'
-

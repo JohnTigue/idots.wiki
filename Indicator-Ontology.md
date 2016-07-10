@@ -128,9 +128,12 @@ The following observed indicators are more complex:
 Diseases need short formal names to be referred to by internally within the CSV & JSON, and optionally in the end-user UI.
 - Textual disease name labels 
   - [ ] What is this standard naming schema which generates name labels?
-    - e.g.s: `ZIKV`, `EBOV`, `CHIKV`, `MERS-CoV`, `HCV`, `IAV` (influenza A)
+    - e.g.s 
+      - `IAV`: influenza A
+      - `MERS-CoV`: Middle East respiratory syndrome coronavirus (MERS-CoV) 
+      - `ZIKV`, `EBOV`, `CHIKV`, `HCV`
     - what about ZIKV versus ZIKV disease (ZVD)? Which should be the label?
-
+  
 - URI scheme for diseases
   - Is there a URI scheme? 
   - http://disease-ontology.org/ is being used in IDOTS for [the physical structure of an IDOTS library](https://github.com/JohnTigue/outbreak_time_series/wiki/Outbreak-API#physical-url-tree)

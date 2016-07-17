@@ -11,6 +11,7 @@ Currently (as of 2016-06-19) this document is going through a major rewrite. v0.
 - [Introduction](#introduction)
 - [Diffusion of Innovation](#DoI)
 - [Data model](#mental_model)
+- [Privacy concerns](#privacy_concerns)
 - [Examples of tools that can use The Spec](#enabled-tools)
   - [Predictive modeling](#predictive-modeling)
   - [Bulls-eye plots](#bulls_eye_plots)
@@ -138,6 +139,11 @@ The benefits of this design include:
 - Hopefully deployers publishing data, say a health care NGO, will be able to easily build upon existing GIS machinery in order to implement The Spec's data model i.e. create data input and publishing tools.
 - Hopefully deployers visualizing data conformant to **The Spec** will be able to actually use existing GeoJSON code to actually create GeoJSON (stop motion) movie visualizations.
  
+## Privacy concerns <a name='privacy_concerns'/>
+The Spec's model is intentionally designed to not include any [personally identifiable information (PII)](http://en.wikipedia.org/wiki/Personally_identifiable_information) about individuals; only populations are described. Perversely, populations of size one could be defined; nonetheless, this specification is not designed for such use cases.
+
+Nonetheless, the Spec intentionally lacks concepts such as index case (a.k.a. primary case or patient zero), contact tracing (a.k.a. contact listing), or line listing. This intentional avoidance of PII is explicitly stated in [the Spec](https://github.com/JohnTigue/outbreak_time_series/wiki/Outbreak-Time-Series-Specification#out_of_scope). Of course, such information would be valuable to model but is not valuable for the uses cases for which the Spec has been designed. Indeed, addressing such concepts would greatly harm the initial [diffusion of this innovation](https://en.wikipedia.org/wiki/Diffusion_of_innovations).
+
 ## Examples of tools that can use The Spec <a name='enabled-tools'></a>
 This section presents some use cases enabled by the Spec.
 

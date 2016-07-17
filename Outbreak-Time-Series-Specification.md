@@ -24,6 +24,7 @@ For further overview information, see [[Outbreak Time Series Specification Overv
 - [Referenced standards](#referenced-standards)
 - [Abstract data model](#abstract-data-model)
   - [`metadata`](#metadata)
+    - [periodicity](#periodicity)
   - [`time_series`](#time_series)
     - [`location`](#locations)
       - [`population`](#populations)
@@ -147,7 +148,7 @@ http://en.wikipedia.org/wiki/Time_series
 
 A `time_series` is a sequence of of `time_interval`s. 
 
-#### Periodicity
+#### Periodicity <a name='periodicity'/>
 Each `time_interval` period is a single unit of the `periodicity` defined in the `metadata` (**TBD**: currently this is on the outbreak.time_series.periodicity, not outbreak.metadata.periodicity)e.g. `day`, `week`, `month`, or `year`. It should not be assumed that all `time_interval`s are present in the sequence. There may be missing data in the `time_series`.
 
 For HDX data, just used `daily` and `weekly` but surely there are a nice set of periodicity values already defined in some standard (say, ISO8601 or similar). In particular, the humanitarian community likes `year_and_week` such as "week 20 of 2015 through to week 47 of 2016."

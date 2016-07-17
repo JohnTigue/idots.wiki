@@ -18,11 +18,12 @@
 - **[[outbreak_time_series_reader|outbreak_time_series_reader module]]**
 - **Features**
   - **[[Data Ingestion]]**
-  - **[[Exporting Data|Exporting from Omolumeter]]**
-  - **[[Internet and InterNOT]]**
+  - **[[Data Export|Exporting from Omolumeter]]**
   - **[[Internationalization]]**
-  - **[[Offline Mode]]**
-  - **[[P2P]]**
+  - **Networking**
+    - **[[Intermittent networking]]**
+    - **[[Offline Mode]]**
+    - **[[P2P]]**
 - **[[Deploying]]**
   - **[[Deployment HOWTO]]**
   - **[[White Labeling]]**

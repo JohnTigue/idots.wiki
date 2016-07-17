@@ -73,8 +73,9 @@ Population level outbreak summary information enumerated over a set of time seri
 
 The information this spec defines is simply the time series of summary information of an outbreak down to the level of sub-populations, information which should be publicly available and easy to propagate.
 
-### Out of scope
-Although other aspects of epidemic outbreaks could be modeled with Web-native specifications and APIs, this Outbreak Time Series Specification intentionally does not address issues which require information identifying individuals (PII). 
+### Out of scope <a name='out_of_scope' />
+Although other aspects of epidemic outbreaks could be modeled with Web-native specifications and APIs, this Outbreak Time Series Specification intentionally does not address issues which require information identifying individuals (PII). As such there is no modeling of concepts such as index case, primary case, or patient zero.
+
 #### Contact tracing
 Contact tracing is out of scope. This spec does not address contact listing and contact tracing or any other information which might identify individuals, not even anonymized individual -- only population level information is involved. The highest resolution would be an individual treatment center.
 #### Line listings

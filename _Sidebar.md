@@ -38,6 +38,7 @@
 - **[[Other Coders]]**
 
 **Visualizations**
+- **[[COVID-19|Gallery of COVI-19 Visualizations Found Across the Web]]**
 - **[[Ebola|Gallery of Ebola Visualizations Found Across the Web]]**
 - **[[Zika|Gallery of Zika Visualizations Found Across the Web]]**
 - **[[Videographics]]**

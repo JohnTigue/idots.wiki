@@ -160,8 +160,7 @@ Goal
 This collection is maintained in order to:
 
 1. Have a centralized place on the web which provides a quick survey of what other folks have created.
-2. Set the bar for what `outbreak_mapper` has to do better than.
-3. Provide a loose list of micro-features to potentially implement. 
-4. Provide eye candy to this project.
+2. Provide a loose list of micro-features to potentially implement. 
+3. Provide eye candy to this project.
 
 Visualizations on the Web can be classified as interactive or static. With the Web the distinction is not quite binary, rather is it more of a spectrum; for example, is a zoomable map really “interactive”? In the classification used on this page, the answer is no.

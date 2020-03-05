@@ -1,6 +1,4 @@
-This page is a collection of COVID-19 outbreak visualizations found on the Web. All visualizations listed on this page are **not** based on **IDOTS**. This gallery is broken down into three sections according to the level of interactivity of the visualization. 
-
-The single best example is the first one, which is from The New York Times. It would seem that the NYT's hiring of Mike "Mr. D3" Bostock is paying off handsomely.
+This page is a collection of COVID-19 outbreak visualizations found on the Web. All visualizations listed on this page are **not** based on **IDOTS**. This gallery is broken down into three sections according to the level of interactivity of the visualization, the best ones first.
 
 Click on any image below to check out the visualization.
 

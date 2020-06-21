@@ -2,6 +2,9 @@ This page is a collection of COVID-19 outbreak visualizations found on the Web. 
 
 Click on any image below to check out the visualization.
 
+**TODO:** COVID-19
+- [JHU CSSE](https://coronavirus.jhu.edu/data)
+
 <!-- For visualizations based on **outbreak_mapper** see [[Gallery of outbreak_mapper Visualizations]]. -->
 
 ## High interactivity D3 based visualizations

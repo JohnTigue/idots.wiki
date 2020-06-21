@@ -4,6 +4,7 @@ Click on any image below to check out the visualization.
 
 **TODO:** COVID-19
 - [JHU CSSE](https://coronavirus.jhu.edu/data)
+- [Tableau](https://public.tableau.com/en-us/s/covid-19-viz-gallery)
 
 <!-- For visualizations based on **outbreak_mapper** see [[Gallery of outbreak_mapper Visualizations]]. -->
 
